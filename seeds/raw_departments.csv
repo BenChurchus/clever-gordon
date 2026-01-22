@@ -1,0 +1,59 @@
+department_id,department_name,department_type,url
+81,Office of the Advocate General for Scotland,Government,https://www.gov.uk/government/organisations/office-of-the-advocate-general-for-scotland
+104,Government Equalities Office,Government,https://www.gov.uk/government/organisations/government-equalities-office
+105,Whips Office (Commons),Government,
+106,Whips Office (Lords),Government,
+107,HM Official Opposition,Government,
+3,Attorney General's Office,Government,https://www.gov.uk/government/organisations/attorney-generals-office
+1006,Department for Business and Trade ,Government,https://www.gov.uk/government/organisations/department-for-business-and-trade
+5,Cabinet Office,Government,https://www.gov.uk/government/organisations/cabinet-office
+15,"Department for Culture, Media and Sport",Government,https://www.gov.uk/government/organisations/department-for-culture-media-sport
+64,Ministry of Defence,Government,https://www.gov.uk/government/organisations/ministry-of-defence
+99,Department for Education,Government,http://www.education.gov.uk/
+1004,Department for Energy Security and Net Zero,Government,https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero
+18,"Department for Environment, Food and Rural Affairs",Government,https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs
+1002,"Foreign, Commonwealth and Development Office",Government,https://www.gov.uk/government/organisations/foreign-commonwealth-development-office
+118,Department of Health and Social Care,Government,https://www.gov.uk/government/organisations/department-of-health-and-social-care
+48,HM Household,Government,
+51,Home Office,Government,https://www.gov.uk/government/organisations/home-office
+117,"Ministry of Housing, Communities and Local Government",Government,https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government
+67,Ministry of Justice,Government,https://www.gov.uk/government/organisations/ministry-of-justice
+55,Office of the Leader of the House of Commons,Government,https://www.gov.uk/government/organisations/the-office-of-the-leader-of-the-house-of-commons
+52,Office of the Leader of the House of Lords,Government,http://www.cabinetoffice.gov.uk/content/office-leader-house-lords
+80,Northern Ireland Office,Government,https://www.gov.uk/government/organisations/northern-ireland-office
+87,Prime Minister,Government,https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street
+1005,"Department for Science, Innovation and Technology",Government,https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology
+90,Scotland Office,Government,https://www.gov.uk/government/organisations/scotland-office
+23,Department for Transport,Government,https://www.gov.uk/government/organisations/department-for-transport
+50,HM Treasury,Government,https://www.gov.uk/government/organisations/hm-treasury
+95,Wales Office,Government,https://www.gov.uk/government/organisations/wales-office
+24,Department for Work and Pensions,Government,https://www.gov.uk/government/organisations/department-for-work-pensions
+81,Office of the Advocate General for Scotland,Opposition,https://www.gov.uk/government/organisations/office-of-the-advocate-general-for-scotland
+104,Government Equalities Office,Opposition,https://www.gov.uk/government/organisations/government-equalities-office
+105,Whips Office (Commons),Opposition,
+106,Whips Office (Lords),Opposition,
+107,HM Official Opposition,Opposition,
+3,Attorney General's Office,Opposition,https://www.gov.uk/government/organisations/attorney-generals-office
+1006,Department for Business and Trade ,Opposition,https://www.gov.uk/government/organisations/department-for-business-and-trade
+5,Cabinet Office,Opposition,https://www.gov.uk/government/organisations/cabinet-office
+15,"Department for Culture, Media and Sport",Opposition,https://www.gov.uk/government/organisations/department-for-culture-media-sport
+64,Ministry of Defence,Opposition,https://www.gov.uk/government/organisations/ministry-of-defence
+99,Department for Education,Opposition,http://www.education.gov.uk/
+1004,Department for Energy Security and Net Zero,Opposition,https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero
+18,"Department for Environment, Food and Rural Affairs",Opposition,https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs
+1002,"Foreign, Commonwealth and Development Office",Opposition,https://www.gov.uk/government/organisations/foreign-commonwealth-development-office
+118,Department of Health and Social Care,Opposition,https://www.gov.uk/government/organisations/department-of-health-and-social-care
+48,HM Household,Opposition,
+51,Home Office,Opposition,https://www.gov.uk/government/organisations/home-office
+117,"Ministry of Housing, Communities and Local Government",Opposition,https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government
+67,Ministry of Justice,Opposition,https://www.gov.uk/government/organisations/ministry-of-justice
+55,Office of the Leader of the House of Commons,Opposition,https://www.gov.uk/government/organisations/the-office-of-the-leader-of-the-house-of-commons
+52,Office of the Leader of the House of Lords,Opposition,http://www.cabinetoffice.gov.uk/content/office-leader-house-lords
+80,Northern Ireland Office,Opposition,https://www.gov.uk/government/organisations/northern-ireland-office
+87,Prime Minister,Opposition,https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street
+1005,"Department for Science, Innovation and Technology",Opposition,https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology
+90,Scotland Office,Opposition,https://www.gov.uk/government/organisations/scotland-office
+23,Department for Transport,Opposition,https://www.gov.uk/government/organisations/department-for-transport
+50,HM Treasury,Opposition,https://www.gov.uk/government/organisations/hm-treasury
+95,Wales Office,Opposition,https://www.gov.uk/government/organisations/wales-office
+24,Department for Work and Pensions,Opposition,https://www.gov.uk/government/organisations/department-for-work-pensions

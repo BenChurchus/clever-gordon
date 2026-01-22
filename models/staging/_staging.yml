@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: stg_constituencies
+    description: Staged UK Parliament constituencies
+    columns:
+      - name: constituency_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+      - name: constituency_name
+        tests:
+          - not_null
+
+  - name: stg_members
+    description: Staged UK Parliament members (MPs and Lords)
+    columns:
+      - name: member_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+      - name: house
+        description: 1=Commons, 2=Lords
+        tests:
+          - not_null
+
+  - name: stg_election_results
+    description: Staged election results per constituency
+    columns:
+      - name: constituency_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+      - name: election_date
+        tests:
+          - not_null
+
+  - name: stg_posts
+    description: Staged government and opposition ministerial posts
+    columns:
+      - name: post_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_departments
+    description: Staged government and opposition departments
+    columns:
+      - name: department_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_parties
+    description: Staged active political parties
+    columns:
+      - name: party_id
+        description: Party identifier (not unique across houses)
+        tests:
+          - not_null

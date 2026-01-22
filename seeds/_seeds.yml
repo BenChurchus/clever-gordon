@@ -1,0 +1,152 @@
+version: 2
+
+seeds:
+  - name: raw_constituencies
+    description: UK Parliament constituencies from members-api.parliament.uk
+    columns:
+      - name: constituency_id
+        description: Unique identifier for the constituency
+      - name: constituency_name
+        description: Name of the constituency
+      - name: constituency_start_date
+        description: Date the constituency boundaries came into effect
+      - name: constituency_end_date
+        description: Date the constituency was abolished (null if current)
+      - name: member_id
+        description: Unique identifier for the current MP
+      - name: member_name
+        description: Display name of the current MP
+      - name: member_full_title
+        description: Full title of the current MP
+      - name: member_gender
+        description: Gender of the current MP (M/F)
+      - name: party_id
+        description: Unique identifier for the MP's party
+      - name: party_name
+        description: Full name of the party
+      - name: party_abbreviation
+        description: Short abbreviation of the party name
+
+  - name: raw_parties
+    description: UK political parties extracted from constituencies
+    columns:
+      - name: party_id
+        description: Unique identifier for the party
+      - name: party_name
+        description: Full name of the party
+      - name: party_abbreviation
+        description: Short abbreviation of the party name
+
+  - name: raw_members
+    description: Current MPs and Lords from members-api.parliament.uk
+    columns:
+      - name: member_id
+        description: Unique identifier for the member
+      - name: name_display
+        description: Display name of the member
+      - name: name_full_title
+        description: Full title including honorifics
+      - name: gender
+        description: Gender (M/F)
+      - name: party_id
+        description: ID of the member's party
+      - name: party_name
+        description: Name of the member's party
+      - name: house
+        description: House (1=Commons, 2=Lords)
+      - name: membership_from
+        description: Constituency or peerage name
+      - name: membership_start_date
+        description: Date membership started
+
+  - name: raw_election_results
+    description: Latest election results per constituency from members-api.parliament.uk
+    columns:
+      - name: constituency_id
+        description: Constituency ID
+      - name: constituency_name
+        description: Constituency name
+      - name: election_id
+        description: Election ID
+      - name: election_date
+        description: Date of the election
+      - name: election_title
+        description: Title of the election
+      - name: electorate
+        description: Total eligible voters
+      - name: turnout
+        description: Number of votes cast
+      - name: majority
+        description: Winner's majority
+      - name: result_type
+        description: Result type (e.g. Lab Hold, Con Gain)
+      - name: winner_name
+        description: Name of winning candidate
+      - name: winner_votes
+        description: Votes for winner
+      - name: winner_party_name
+        description: Winner's party name
+
+  - name: raw_active_parties
+    description: Active political parties in Commons and Lords
+    columns:
+      - name: party_id
+        description: Unique party identifier
+      - name: party_name
+        description: Full party name
+      - name: abbreviation
+        description: Party abbreviation
+      - name: house
+        description: House (1=Commons, 2=Lords)
+      - name: background_colour
+        description: Party colour (hex)
+      - name: is_independent_party
+        description: Whether this is the Independent grouping
+
+  - name: raw_state_of_parties
+    description: Current seat counts by party in Commons and Lords
+    columns:
+      - name: party_id
+        description: Party ID
+      - name: party_name
+        description: Party name
+      - name: male
+        description: Male members
+      - name: female
+        description: Female members
+      - name: total
+        description: Total members
+      - name: house
+        description: House (1=Commons, 2=Lords)
+
+  - name: raw_posts
+    description: Government and Opposition ministerial posts
+    columns:
+      - name: post_id
+        description: Unique post identifier
+      - name: post_name
+        description: Name of the post
+      - name: post_type
+        description: Government or Opposition
+      - name: hansard_name
+        description: Hansard parliamentary name
+      - name: holder_member_id
+        description: ID of current holder
+      - name: holder_name
+        description: Name of current holder
+      - name: holder_party
+        description: Party of current holder
+      - name: start_date
+        description: Date current holder started
+
+  - name: raw_departments
+    description: Government and Opposition departments
+    columns:
+      - name: department_id
+        description: Unique department identifier
+      - name: department_name
+        description: Name of the department
+      - name: department_type
+        description: Government or Opposition
+      - name: url
+        description: Department website URL

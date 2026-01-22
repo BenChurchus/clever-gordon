@@ -1,0 +1,651 @@
+constituency_id,constituency_name,constituency_start_date,constituency_end_date,member_id,member_name,member_full_title,member_gender,party_id,party_name,party_abbreviation
+4496,Aberafan Maesteg,2024-05-31T00:00:00,,4359,Stephen Kinnock,Stephen Kinnock MP,M,15,Labour,Lab
+4449,Aberdeen North,2024-05-31T00:00:00,,4357,Kirsty Blackman,Kirsty Blackman MP,F,29,Scottish National Party,SNP
+4450,Aberdeen South,2024-05-31T00:00:00,,4735,Stephen Flynn,Rt Hon Stephen Flynn MP,M,29,Scottish National Party,SNP
+4451,Aberdeenshire North and Moray East,2024-05-31T00:00:00,,5280,Seamus Logan,Seamus Logan MP,M,29,Scottish National Party,SNP
+4452,Airdrie and Shotts,2024-05-31T00:00:00,,5200,Kenneth Stevenson,Kenneth Stevenson MP,M,15,Labour,Lab
+3878,Aldershot,2024-05-31T00:00:00,,5173,Alex Baker,Alex Baker MP,F,15,Labour,Lab
+3879,Aldridge-Brownhills,2024-05-31T00:00:00,,4358,Wendy Morton,Rt Hon Wendy Morton MP,F,4,Conservative,Con
+4453,Alloa and Grangemouth,2024-05-31T00:00:00,,5196,Brian Leishman,Brian Leishman MP,M,15,Labour,Lab
+3880,Altrincham and Sale West,2024-05-31T00:00:00,,5159,Mr Connor Rand,Mr Connor Rand MP,M,15,Labour,Lab
+4497,Alyn and Deeside,2024-05-31T00:00:00,,1383,Sir Mark Tami,Rt Hon Sir Mark Tami MP,M,15,Labour,Lab
+3881,Amber Valley,2024-05-31T00:00:00,,5107,Linsey Farnsworth,Linsey Farnsworth MP,F,15,Labour,Lab
+4454,Angus and Perthshire Glens,2024-05-31T00:00:00,,4736,Dave Doogan,Dave Doogan MP,M,29,Scottish National Party,SNP
+4455,Arbroath and Broughty Ferry,2024-05-31T00:00:00,,4434,Stephen Gethins,Stephen Gethins MP,M,29,Scottish National Party,SNP
+4456,"Argyll, Bute and South Lochaber",2024-05-31T00:00:00,,4371,Brendan O'Hara,Brendan O'Hara MP,M,29,Scottish National Party,SNP
+3882,Arundel and South Downs,2024-05-31T00:00:00,,4874,Andrew Griffith,Andrew Griffith MP,M,4,Conservative,Con
+3883,Ashfield,2024-05-31T00:00:00,,4743,Lee Anderson,Lee Anderson MP,M,1036,Reform UK,RUK
+3884,Ashford,2024-05-31T00:00:00,,5247,Sojan Joseph,Sojan Joseph MP,M,15,Labour,Lab
+3885,Ashton-under-Lyne,2024-05-31T00:00:00,,4356,Angela Rayner,Rt Hon Angela Rayner MP,F,15,Labour,Lab
+3886,Aylesbury,2024-05-31T00:00:00,,5341,Laura Kyrke-Smith,Laura Kyrke-Smith MP,F,15,Labour,Lab
+4439,"Ayr, Carrick and Cumnock",2024-05-31T00:00:00,,5206,Elaine Stewart,Elaine Stewart MP,F,15,Labour,Lab
+3887,Banbury,2024-05-31T00:00:00,,5328,Sean Woodcock,Sean Woodcock MP,M,15,Labour,Lab
+4498,Bangor Aberconwy,2024-05-31T00:00:00,,5113,Claire Hughes,Claire Hughes MP,F,15,Labour,Lab
+3888,Barking,2024-05-31T00:00:00,,5180,Nesil Caliskan,Nesil Caliskan MP,F,15,Labour,Lab
+3889,Barnsley North,2024-05-31T00:00:00,,4243,Dan Jarvis,Dan Jarvis MP,M,15,Labour,Lab
+3890,Barnsley South,2024-05-31T00:00:00,,4607,Stephanie Peacock,Stephanie Peacock MP,F,15,Labour,Lab
+3891,Barrow and Furness,2024-05-31T00:00:00,,5049,Michelle Scrogham,Michelle Scrogham MP,F,15,Labour,Lab
+3892,Basildon and Billericay,2024-05-31T00:00:00,,4813,Mr Richard Holden,Rt Hon Richard Holden MP,M,4,Conservative,Con
+3893,Basingstoke,2024-05-31T00:00:00,,5248,Luke Murphy,Luke Murphy MP,M,15,Labour,Lab
+3894,Bassetlaw,2024-05-31T00:00:00,,5105,Jo White,Jo White MP,F,15,Labour,Lab
+3895,Bath,2024-05-31T00:00:00,,4602,Wera Hobhouse,Wera Hobhouse MP,F,17,Liberal Democrat,LD
+4457,Bathgate and Linlithgow,2024-05-31T00:00:00,,5179,Kirsteen Sullivan,Kirsteen Sullivan MP,F,15,Labour (Co-op),Lab
+3896,Battersea,2024-05-31T00:00:00,,4676,Marsha De Cordova,Marsha De Cordova MP,F,15,Labour,Lab
+3897,Beaconsfield,2024-05-31T00:00:00,,4759,Joy Morrissey,Joy Morrissey MP,F,4,Conservative,Con
+3898,Beckenham and Penge,2024-05-31T00:00:00,,5132,Liam Conlon,Liam Conlon MP,M,15,Labour,Lab
+3899,Bedford,2024-05-31T00:00:00,,4598,Mohammad Yasin,Mohammad Yasin MP,M,15,Labour,Lab
+4421,Belfast East,2024-05-31T00:00:00,,4360,Gavin Robinson,Rt Hon Gavin Robinson MP,M,7,Democratic Unionist Party,DUP
+4422,Belfast North,2024-05-31T00:00:00,,4823,John Finucane,John Finucane MP,M,30,Sinn Féin,SF
+4423,Belfast South and Mid Down,2024-05-31T00:00:00,,4827,Claire Hanna,Claire Hanna MP,F,31,Social Democratic & Labour Party,SDLP
+4424,Belfast West,2024-05-31T00:00:00,,4245,Paul Maskey,Paul Maskey MP,M,30,Sinn Féin,SF
+3900,Bermondsey and Old Southwark,2024-05-31T00:00:00,,4368,Neil Coyle,Neil Coyle MP,M,15,Labour,Lab
+4440,"Berwickshire, Roxburgh and Selkirk",2024-05-31T00:00:00,,4608,John Lamont,John Lamont MP,M,4,Conservative,Con
+3901,Bethnal Green and Stepney,2024-05-31T00:00:00,,4138,Rushanara Ali,Rushanara Ali MP,F,15,Labour,Lab
+3902,Beverley and Holderness,2024-05-31T00:00:00,,1482,Graham Stuart,Rt Hon Graham Stuart MP,M,4,Conservative,Con
+3903,Bexhill and Battle,2024-05-31T00:00:00,,4860,Dr Kieran Mullan,Dr Kieran Mullan MP,M,4,Conservative,Con
+3904,Bexleyheath and Crayford,2024-05-31T00:00:00,,5184,Daniel Francis,Daniel Francis MP,M,15,Labour,Lab
+3905,Bicester and Woodstock,2024-05-31T00:00:00,,5346,Calum Miller,Calum Miller MP,M,17,Liberal Democrat,LD
+3906,Birkenhead,2024-05-31T00:00:00,,4083,Alison McGovern,Alison McGovern MP,F,15,Labour,Lab
+3907,Birmingham Edgbaston,2024-05-31T00:00:00,,4603,Preet Kaur Gill,Preet Kaur Gill MP,F,15,Labour (Co-op),Lab
+3908,Birmingham Erdington,2024-05-31T00:00:00,,4938,Paulette Hamilton,Paulette Hamilton MP,F,15,Labour,Lab
+3909,Birmingham Hall Green and Moseley,2024-05-31T00:00:00,,4747,Tahir Ali,Tahir Ali MP,M,15,Labour,Lab
+3910,Birmingham Hodge Hill and Solihull North,2024-05-31T00:00:00,,1171,Liam Byrne,Rt Hon Liam Byrne MP,M,15,Labour,Lab
+3911,Birmingham Ladywood,2024-05-31T00:00:00,,3914,Shabana Mahmood,Rt Hon Shabana Mahmood KC MP,F,15,Labour,Lab
+3912,Birmingham Northfield,2024-05-31T00:00:00,,5234,Laurence Turner,Laurence Turner MP,M,15,Labour,Lab
+3913,Birmingham Perry Barr,2024-05-31T00:00:00,,5357,Ayoub Khan,Ayoub Khan MP,M,8,Independent,Ind
+3914,Birmingham Selly Oak,2024-05-31T00:00:00,,5235,Al Carns,Al Carns MP,M,15,Labour,Lab
+3915,Birmingham Yardley,2024-05-31T00:00:00,,4370,Jess Phillips,Jess Phillips MP,F,15,Labour,Lab
+3916,Bishop Auckland,2024-05-31T00:00:00,,5108,Sam Rushworth,Sam Rushworth MP,M,15,Labour,Lab
+3917,Blackburn,2024-05-31T00:00:00,,5231,Mr Adnan Hussain,Mr Adnan Hussain MP,M,8,Independent,Ind
+3918,Blackley and Middleton South,2024-05-31T00:00:00,,449,Graham Stringer,Graham Stringer MP,M,15,Labour,Lab
+3919,Blackpool North and Fleetwood,2024-05-31T00:00:00,,5232,Lorraine Beavers,Lorraine Beavers MP,F,15,Labour,Lab
+3920,Blackpool South,2024-05-31T00:00:00,,5025,Chris Webb,Chris Webb MP,M,15,Labour,Lab
+4499,Blaenau Gwent and Rhymney,2024-05-31T00:00:00,,3928,Nick Smith,Nick Smith MP,M,15,Labour,Lab
+3921,Blaydon and Consett,2024-05-31T00:00:00,,4618,Liz Twist,Liz Twist MP,F,15,Labour,Lab
+3922,Blyth and Ashington,2024-05-31T00:00:00,,4139,Ian Lavery,Ian Lavery MP,M,15,Labour,Lab
+3923,Bognor Regis and Littlehampton,2024-05-31T00:00:00,,5203,Alison Griffiths,Alison Griffiths MP,F,4,Conservative,Con
+3924,Bolsover,2024-05-31T00:00:00,,5053,Natalie Fleet,Natalie Fleet MP,F,15,Labour,Lab
+3925,Bolton North East,2024-05-31T00:00:00,,5095,Kirith Entwistle,Kirith Entwistle MP,F,15,Labour,Lab
+3926,Bolton South and Walkden,2024-05-31T00:00:00,,3924,Yasmin Qureshi,Yasmin Qureshi MP,F,15,Labour,Lab
+3927,Bolton West,2024-05-31T00:00:00,,5128,Phil Brickell,Phil Brickell MP,M,15,Labour,Lab
+3928,Bootle,2024-05-31T00:00:00,,4397,Peter Dowd,Peter Dowd MP,M,15,Labour,Lab
+3929,Boston and Skegness,2024-05-31T00:00:00,,5161,Richard Tice,Richard Tice MP,M,1036,Reform UK,RUK
+3930,Bournemouth East,2024-05-31T00:00:00,,5210,Tom Hayes,Tom Hayes MP,M,15,Labour,Lab
+3931,Bournemouth West,2024-05-31T00:00:00,,5202,Jessica Toale,Jessica Toale MP,F,15,Labour,Lab
+3932,Bracknell,2024-05-31T00:00:00,,5165,Peter Swallow,Peter Swallow MP,M,15,Labour,Lab
+3933,Bradford East,2024-05-31T00:00:00,,4394,Imran Hussain,Imran Hussain MP,M,15,Labour,Lab
+3934,Bradford South,2024-05-31T00:00:00,,4391,Judith Cummins,Judith Cummins MP,F,15,Labour,Lab
+3935,Bradford West,2024-05-31T00:00:00,,4409,Naz Shah,Naz Shah MP,F,15,Labour,Lab
+3936,Braintree,2024-05-31T00:00:00,,4366,Sir James Cleverly,Rt Hon Sir James Cleverly MP,M,4,Conservative,Con
+4500,"Brecon, Radnor and Cwm Tawe",2024-05-31T00:00:00,,5284,David Chadwick,David Chadwick MP,M,17,Liberal Democrat,LD
+3937,Brent East,2024-05-31T00:00:00,,1489,Dawn Butler,Dawn Butler MP,F,15,Labour,Lab
+3938,Brent West,2024-05-31T00:00:00,,146,Barry Gardiner,Barry Gardiner MP,M,15,Labour,Lab
+3939,Brentford and Isleworth,2024-05-31T00:00:00,,4389,Ruth Cadbury,Ruth Cadbury MP,F,15,Labour,Lab
+3940,Brentwood and Ongar,2024-05-31T00:00:00,,4613,Alex Burghart,Alex Burghart MP,M,4,Conservative,Con
+4501,Bridgend,2024-05-31T00:00:00,,4572,Chris Elmore,Chris Elmore MP,M,15,Labour,Lab
+3941,Bridgwater,2024-05-31T00:00:00,,5101,Sir Ashley Fox,Sir Ashley Fox MP,M,4,Conservative,Con
+3942,Bridlington and The Wolds,2024-05-31T00:00:00,,5169,Charlie Dewhirst,Charlie Dewhirst MP,M,4,Conservative,Con
+3943,Brigg and Immingham,2024-05-31T00:00:00,,3957,Martin Vickers,Martin Vickers MP,M,4,Conservative,Con
+3944,Brighton Kemptown and Peacehaven,2024-05-31T00:00:00,,5276,Chris Ward,Chris Ward MP,M,15,Labour,Lab
+3945,Brighton Pavilion,2024-05-31T00:00:00,,5314,Siân Berry,Siân Berry MP,F,44,Green Party,Green
+3946,Bristol Central,2024-05-31T00:00:00,,5102,Carla Denyer,Carla Denyer MP,F,44,Green Party,Green
+3947,Bristol East,2024-05-31T00:00:00,,1491,Kerry McCarthy,Kerry McCarthy MP,F,15,Labour,Lab
+3948,Bristol North East,2024-05-31T00:00:00,,5010,Damien Egan,Damien Egan MP,M,15,Labour,Lab
+3949,Bristol North West,2024-05-31T00:00:00,,4621,Darren Jones,Rt Hon Darren Jones MP,M,15,Labour,Lab
+3950,Bristol South,2024-05-31T00:00:00,,4444,Karin Smyth,Karin Smyth MP,F,15,Labour,Lab
+3951,Broadland and Fakenham,2024-05-31T00:00:00,,4739,Jerome Mayhew,Jerome Mayhew MP,M,4,Conservative,Con
+3952,Bromley and Biggin Hill,2024-05-31T00:00:00,,5209,Peter Fortune,Peter Fortune MP,M,4,Conservative,Con
+3953,Bromsgrove,2024-05-31T00:00:00,,5186,Bradley Thomas,Bradley Thomas MP,M,4,Conservative,Con
+3954,Broxbourne,2024-05-31T00:00:00,,5050,Lewis Cocking,Lewis Cocking MP,M,4,Conservative,Con
+3955,Broxtowe,2024-05-31T00:00:00,,5058,Juliet Campbell,Juliet Campbell MP,F,15,Labour,Lab
+3956,Buckingham and Bletchley,2024-05-31T00:00:00,,5193,Callum Anderson,Callum Anderson MP,M,15,Labour,Lab
+3957,Burnley,2024-05-31T00:00:00,,5135,Oliver Ryan,Oliver Ryan MP,M,15,Labour (Co-op),Lab
+3958,Burton and Uttoxeter,2024-05-31T00:00:00,,5077,Jacob Collier,Jacob Collier MP,M,15,Labour,Lab
+3959,Bury North,2024-05-31T00:00:00,,4637,Mr James Frith,Mr James Frith MP,M,15,Labour,Lab
+3960,Bury South,2024-05-31T00:00:00,,4871,Christian Wakeford,Christian Wakeford MP,M,15,Labour,Lab
+3961,Bury St Edmunds and Stowmarket,2024-05-31T00:00:00,,5163,Peter Prinsley,Peter Prinsley MP,M,15,Labour,Lab
+4502,Caerfyrddin,2024-05-31T00:00:00,,5177,Ann Davies,Ann Davies MP,F,22,Plaid Cymru,PC
+4503,Caerphilly,2024-05-31T00:00:00,,4040,Chris Evans,Chris Evans MP,M,15,Labour (Co-op),Lab
+4458,"Caithness, Sutherland and Easter Ross",2024-05-31T00:00:00,,4612,Jamie Stone,Jamie Stone MP,M,17,Liberal Democrat,LD
+3962,Calder Valley,2024-05-31T00:00:00,,5295,Josh Fenton-Glynn,Josh Fenton-Glynn MP,M,15,Labour,Lab
+3963,Camborne and Redruth,2024-05-31T00:00:00,,5208,Perran Moon,Perran Moon MP,M,15,Labour,Lab
+3964,Cambridge,2024-05-31T00:00:00,,4382,Daniel Zeichner,Daniel Zeichner MP,M,15,Labour,Lab
+3965,Cannock Chase,2024-05-31T00:00:00,,5034,Josh Newbury,Josh Newbury MP,M,15,Labour,Lab
+3966,Canterbury,2024-05-31T00:00:00,,4616,Rosie Duffield,Rosie Duffield MP,F,8,Independent,Ind
+4504,Cardiff East,2024-05-31T00:00:00,,4425,Jo Stevens,Rt Hon Jo Stevens MP,F,15,Labour,Lab
+4505,Cardiff North,2024-05-31T00:00:00,,4632,Anna McMorrin,Anna McMorrin MP,F,15,Labour,Lab
+4506,Cardiff South and Penarth,2024-05-31T00:00:00,,4264,Stephen Doughty,Stephen Doughty MP,M,15,Labour (Co-op),Lab
+4507,Cardiff West,2024-05-31T00:00:00,,5175,Mr Alex Barros-Curtis,Mr Alex Barros-Curtis MP,M,15,Labour,Lab
+3967,Carlisle,2024-05-31T00:00:00,,5094,Ms Julie Minns,Ms Julie Minns MP,F,15,Labour,Lab
+3968,Carshalton and Wallington,2024-05-31T00:00:00,,5083,Bobby Dean,Bobby Dean MP,M,17,Liberal Democrat,LD
+3969,Castle Point,2024-05-31T00:00:00,,3948,Rebecca Harris,Rebecca Harris MP,F,4,Conservative,Con
+4441,Central Ayrshire,2024-05-31T00:00:00,,5185,Alan Gemmell,Alan Gemmell MP,M,15,Labour,Lab
+3970,Central Devon,2024-05-31T00:00:00,,3935,Sir Mel Stride,Rt Hon Sir Mel Stride MP,M,4,Conservative,Con
+3971,Central Suffolk and North Ipswich,2024-05-31T00:00:00,,5303,Patrick Spencer,Patrick Spencer MP,M,8,Independent,Ind
+4508,Ceredigion Preseli,2024-05-31T00:00:00,,4630,Ben Lake,Ben Lake MP,M,22,Plaid Cymru,PC
+3972,Chatham and Aylesford,2024-05-31T00:00:00,,5220,Tristan Osborne,Tristan Osborne MP,M,15,Labour,Lab
+3973,Cheadle,2024-05-31T00:00:00,,5090,Tom Morrison,Tom Morrison MP,M,17,Liberal Democrat,LD
+3974,Chelmsford,2024-05-31T00:00:00,,5073,Marie Goldman,Marie Goldman MP,F,17,Liberal Democrat,LD
+3975,Chelsea and Fulham,2024-05-31T00:00:00,,5344,Ben Coleman,Ben Coleman MP,M,15,Labour,Lab
+3976,Cheltenham,2024-05-31T00:00:00,,5055,Max Wilkinson,Max Wilkinson MP,M,17,Liberal Democrat,LD
+3977,Chesham and Amersham,2024-05-31T00:00:00,,4918,Sarah Green,Sarah Green MP,F,17,Liberal Democrat,LD
+3978,Chester North and Neston,2024-05-31T00:00:00,,4976,Samantha Dixon,Samantha Dixon MP,F,15,Labour,Lab
+3979,Chester South and Eddisbury,2024-05-31T00:00:00,,5241,Aphra Brandreth,Aphra Brandreth MP,F,4,Conservative,Con
+3980,Chesterfield,2024-05-31T00:00:00,,3952,Mr Toby Perkins,Mr Toby Perkins MP,M,15,Labour,Lab
+3981,Chichester,2024-05-31T00:00:00,,5335,Jess Brown-Fuller,Jess Brown-Fuller MP,F,17,Liberal Democrat,LD
+3982,Chingford and Woodford Green,2024-05-31T00:00:00,,152,Sir Iain Duncan Smith,Rt Hon Sir Iain Duncan Smith MP,M,4,Conservative,Con
+3983,Chippenham,2024-05-31T00:00:00,,5239,Sarah Gibson,Sarah Gibson MP,F,17,Liberal Democrat,LD
+3984,Chipping Barnet,2024-05-31T00:00:00,,5282,Dan Tomlinson,Dan Tomlinson MP,M,15,Labour,Lab
+3985,Chorley,2024-05-31T00:00:00,,467,Sir Lindsay Hoyle,Rt Hon Sir Lindsay Hoyle MP,M,47,Speaker,Spk
+3986,Christchurch,2024-05-31T00:00:00,,242,Sir Christopher Chope,Sir Christopher Chope MP,M,4,Conservative,Con
+3987,Cities of London and Westminster,2024-05-31T00:00:00,,5257,Rachel Blake,Rachel Blake MP,F,15,Labour (Co-op),Lab
+3988,City of Durham,2024-05-31T00:00:00,,4753,Mary Kelly Foy,Mary Kelly Foy MP,F,15,Labour,Lab
+3989,Clacton,2024-05-31T00:00:00,,5091,Nigel Farage,Nigel Farage MP,M,1036,Reform UK,RUK
+3990,Clapham and Brixton Hill,2024-05-31T00:00:00,,4764,Bell Ribeiro-Addy,Bell Ribeiro-Addy MP,F,15,Labour,Lab
+4509,Clwyd East,2024-05-31T00:00:00,,5181,Becky Gittins,Becky Gittins MP,F,15,Labour,Lab
+4510,Clwyd North,2024-05-31T00:00:00,,5104,Gill German,Gill German MP,F,15,Labour,Lab
+4459,Coatbridge and Bellshill,2024-05-31T00:00:00,,5183,Frank McNally,Frank McNally MP,M,15,Labour,Lab
+3991,Colchester,2024-05-31T00:00:00,,5042,Pam Cox,Pam Cox MP,F,15,Labour,Lab
+3992,Colne Valley,2024-05-31T00:00:00,,5317,Paul Davies,Paul Davies MP,M,15,Labour,Lab
+3993,Congleton,2024-05-31T00:00:00,,5324,Sarah Russell,Sarah Russell MP,F,15,Labour,Lab
+3994,Corby and East Northamptonshire,2024-05-31T00:00:00,,5315,Lee Barron,Lee Barron MP,M,15,Labour,Lab
+3995,Coventry East,2024-05-31T00:00:00,,1579,Mary Creagh,Mary Creagh MP,F,15,Labour,Lab
+3996,Coventry North West,2024-05-31T00:00:00,,4779,Taiwo Owatemi,Taiwo Owatemi MP,F,15,Labour,Lab
+3997,Coventry South,2024-05-31T00:00:00,,4786,Zarah Sultana,Zarah Sultana MP,F,1115,Your Party,YP
+4460,Cowdenbeath and Kirkcaldy,2024-05-31T00:00:00,,5240,Melanie Ward,Melanie Ward MP,F,15,Labour,Lab
+3998,Cramlington and Killingworth,2024-05-31T00:00:00,,5029,Emma Foody,Emma Foody MP,F,15,Labour (Co-op),Lab
+3999,Crawley,2024-05-31T00:00:00,,5345,Peter Lamb,Peter Lamb MP,M,15,Labour,Lab
+4000,Crewe and Nantwich,2024-05-31T00:00:00,,5273,Connor Naismith,Connor Naismith MP,M,15,Labour,Lab
+4001,Croydon East,2024-05-31T00:00:00,,5119,Natasha Irons,Natasha Irons MP,F,15,Labour,Lab
+4002,Croydon South,2024-05-31T00:00:00,,4503,Chris Philp,Rt Hon Chris Philp MP,M,4,Conservative,Con
+4003,Croydon West,2024-05-31T00:00:00,,4631,Sarah Jones,Sarah Jones MP,F,15,Labour,Lab
+4461,Cumbernauld and Kirkintilloch,2024-05-31T00:00:00,,5309,Katrina Murray,Katrina Murray MP,F,15,Labour,Lab
+4004,Dagenham and Rainham,2024-05-31T00:00:00,,5272,Margaret Mullane,Margaret Mullane MP,F,15,Labour,Lab
+4005,Darlington,2024-05-31T00:00:00,,5037,Lola McEvoy,Lola McEvoy MP,F,15,Labour,Lab
+4006,Dartford,2024-05-31T00:00:00,,5223,Jim Dickson,Jim Dickson MP,M,15,Labour,Lab
+4007,Daventry,2024-05-31T00:00:00,,4032,Stuart Andrew,Rt Hon Stuart Andrew MP,M,4,Conservative,Con
+4008,Derby North,2024-05-31T00:00:00,,5143,Catherine Atkinson,Catherine Atkinson MP,F,15,Labour,Lab
+4009,Derby South,2024-05-31T00:00:00,,5176,Baggy Shanker,Baggy Shanker MP,M,15,Labour (Co-op),Lab
+4010,Derbyshire Dales,2024-05-31T00:00:00,,5342,John Whitby,John Whitby MP,M,15,Labour,Lab
+4011,Dewsbury and Batley,2024-05-31T00:00:00,,5268,Iqbal Mohamed,Iqbal Mohamed MP,M,8,Independent,Ind
+4012,Didcot and Wantage,2024-05-31T00:00:00,,5318,Olly Glover,Olly Glover MP,M,17,Liberal Democrat,LD
+4013,Doncaster Central,2024-05-31T00:00:00,,5178,Sally Jameson,Sally Jameson MP,F,15,Labour (Co-op),Lab
+4014,Doncaster East and the Isle of Axholme,2024-05-31T00:00:00,,5233,Lee Pitcher,Lee Pitcher MP,M,15,Labour,Lab
+4015,Doncaster North,2024-05-31T00:00:00,,1510,Ed Miliband,Rt Hon Ed Miliband MP,M,15,Labour,Lab
+4016,Dorking and Horley,2024-05-31T00:00:00,,5198,Chris Coghlan,Chris Coghlan MP,M,17,Liberal Democrat,LD
+4017,Dover and Deal,2024-05-31T00:00:00,,5266,Mike Tapp,Mike Tapp MP,M,15,Labour,Lab
+4018,Droitwich and Evesham,2024-05-31T00:00:00,,4407,Nigel Huddleston,Nigel Huddleston MP,M,4,Conservative,Con
+4019,Dudley,2024-05-31T00:00:00,,5274,Sonia Kumar,Sonia Kumar MP,F,15,Labour,Lab
+4020,Dulwich and West Norwood,2024-05-31T00:00:00,,4510,Helen Hayes,Helen Hayes MP,F,15,Labour,Lab
+4462,Dumfries and Galloway,2024-05-31T00:00:00,,5358,John Cooper,John Cooper MP,M,4,Conservative,Con
+4463,"Dumfriesshire, Clydesdale and Tweeddale",2024-05-31T00:00:00,,1512,David Mundell,Rt Hon David Mundell MP,M,4,Conservative,Con
+4464,Dundee Central,2024-05-31T00:00:00,,4403,Chris Law,Chris Law MP,M,29,Scottish National Party,SNP
+4465,Dunfermline and Dollar,2024-05-31T00:00:00,,5275,Graeme Downie,Graeme Downie MP,M,15,Labour,Lab
+4021,Dunstable and Leighton Buzzard,2024-05-31T00:00:00,,5141,Alex Mayer,Alex Mayer MP,F,15,Labour,Lab
+4511,Dwyfor Meirionnydd,2024-05-31T00:00:00,,4521,Liz Saville Roberts,Rt Hon Liz Saville Roberts MP,F,22,Plaid Cymru,PC
+4022,Ealing Central and Acton,2024-05-31T00:00:00,,4511,Dr Rupa Huq,Dr Rupa Huq MP,F,15,Labour,Lab
+4023,Ealing North,2024-05-31T00:00:00,,4797,James Murray,Rt Hon James Murray MP,M,15,Labour (Co-op),Lab
+4024,Ealing Southall,2024-05-31T00:00:00,,5075,Deirdre Costigan,Deirdre Costigan MP,F,15,Labour,Lab
+4025,Earley and Woodley,2024-05-31T00:00:00,,5267,Yuan Yang,Yuan Yang MP,F,15,Labour,Lab
+4026,Easington,2024-05-31T00:00:00,,3973,Grahame Morris,Grahame Morris MP,M,15,Labour,Lab
+4425,East Antrim,2024-05-31T00:00:00,,1593,Sammy Wilson,Rt Hon Sammy Wilson MP,M,7,Democratic Unionist Party,DUP
+4027,East Grinstead and Uckfield,2024-05-31T00:00:00,,4513,Mims Davies,Mims Davies MP,F,4,Conservative,Con
+4028,East Ham,2024-05-31T00:00:00,,163,Sir Stephen Timms,Rt Hon Sir Stephen Timms MP,M,15,Labour,Lab
+4029,East Hampshire,2024-05-31T00:00:00,,3969,Damian Hinds,Rt Hon Damian Hinds MP,M,4,Conservative,Con
+4466,East Kilbride and Strathaven,2024-05-31T00:00:00,,5079,Joani Reid,Joani Reid MP,F,15,Labour,Lab
+4426,East Londonderry,2024-05-31T00:00:00,,1409,Mr Gregory Campbell,Mr Gregory Campbell MP,M,7,Democratic Unionist Party,DUP
+4442,East Renfrewshire,2024-05-31T00:00:00,,5076,Blair McDougall,Blair McDougall MP,M,15,Labour,Lab
+4030,East Surrey,2024-05-31T00:00:00,,4806,Claire Coutinho,Rt Hon Claire Coutinho MP,F,4,Conservative,Con
+4031,East Thanet,2024-05-31T00:00:00,,5123,Ms Polly Billington,Ms Polly Billington MP,F,15,Labour,Lab
+4032,East Wiltshire,2024-05-31T00:00:00,,4858,Danny Kruger,Danny Kruger MP,M,1036,Reform UK,RUK
+4033,East Worthing and Shoreham,2024-05-31T00:00:00,,5222,Tom Rutland,Tom Rutland MP,M,15,Labour,Lab
+4034,Eastbourne,2024-05-31T00:00:00,,5086,Josh Babarinde,Josh Babarinde MP,M,17,Liberal Democrat,LD
+4035,Eastleigh,2024-05-31T00:00:00,,5040,Liz Jarvis,Liz Jarvis MP,F,17,Liberal Democrat,LD
+4467,Edinburgh East and Musselburgh,2024-05-31T00:00:00,,5245,Chris Murray,Chris Murray MP,M,15,Labour,Lab
+4468,Edinburgh North and Leith,2024-05-31T00:00:00,,5188,Tracy Gilbert,Tracy Gilbert MP,F,15,Labour,Lab
+4469,Edinburgh South,2024-05-31T00:00:00,,3966,Ian Murray,Rt Hon Ian Murray MP,M,15,Labour,Lab
+4470,Edinburgh South West,2024-05-31T00:00:00,,5212,Dr Scott Arthur,Dr Scott Arthur MP,M,15,Labour,Lab
+4471,Edinburgh West,2024-05-31T00:00:00,,4634,Christine Jardine,Christine Jardine MP,F,17,Liberal Democrat,LD
+4036,Edmonton and Winchmore Hill,2024-05-31T00:00:00,,4515,Kate Osamor,Kate Osamor MP,F,15,Labour (Co-op),Lab
+4037,Ellesmere Port and Bromborough,2024-05-31T00:00:00,,4418,Justin Madders,Justin Madders MP,M,15,Labour,Lab
+4038,Eltham and Chislehurst,2024-05-31T00:00:00,,165,Clive Efford,Clive Efford MP,M,15,Labour,Lab
+4039,Ely and East Cambridgeshire,2024-05-31T00:00:00,,5182,Charlotte Cane,Charlotte Cane MP,F,17,Liberal Democrat,LD
+4040,Enfield North,2024-05-31T00:00:00,,4822,Feryal Clark,Feryal Clark MP,F,15,Labour,Lab
+4041,Epping Forest,2024-05-31T00:00:00,,4853,Dr Neil Hudson,Dr Neil Hudson MP,M,4,Conservative,Con
+4042,Epsom and Ewell,2024-05-31T00:00:00,,5336,Helen Maguire,Helen Maguire MP,F,17,Liberal Democrat,LD
+4043,Erewash,2024-05-31T00:00:00,,5044,Adam Thompson,Adam Thompson MP,M,15,Labour,Lab
+4044,Erith and Thamesmead,2024-05-31T00:00:00,,4820,Ms Abena Oppong-Asare,Ms Abena Oppong-Asare MP,F,15,Labour,Lab
+4045,Esher and Walton,2024-05-31T00:00:00,,5299,Monica Harding,Monica Harding MP,F,17,Liberal Democrat,LD
+4046,Exeter,2024-05-31T00:00:00,,5064,Steve Race,Steve Race MP,M,15,Labour,Lab
+4047,Exmouth and Exeter East,2024-05-31T00:00:00,,5347,David Reed,David Reed MP,M,4,Conservative,Con
+4472,Falkirk,2024-05-31T00:00:00,,5110,Euan Stainbank,Euan Stainbank MP,M,15,Labour,Lab
+4048,Fareham and Waterlooville,2024-05-31T00:00:00,,4475,Suella Braverman,Rt Hon Suella Braverman KC MP,F,4,Conservative,Con
+4049,Farnham and Bordon,2024-05-31T00:00:00,,5351,Gregory Stafford,Gregory Stafford MP,M,4,Conservative,Con
+4050,Faversham and Mid Kent,2024-05-31T00:00:00,,4527,Helen Whately,Helen Whately MP,F,4,Conservative,Con
+4051,Feltham and Heston,2024-05-31T00:00:00,,4253,Seema Malhotra,Seema Malhotra MP,F,15,Labour (Co-op),Lab
+4427,Fermanagh and South Tyrone,2024-05-31T00:00:00,,5261,Pat Cullen,Pat Cullen MP,F,30,Sinn Féin,SF
+4052,Filton and Bradley Stoke,2024-05-31T00:00:00,,5306,Claire Hazelgrove,Claire Hazelgrove MP,F,15,Labour,Lab
+4053,Finchley and Golders Green,2024-05-31T00:00:00,,5204,Sarah Sackman,Sarah Sackman MP,F,15,Labour,Lab
+4054,Folkestone and Hythe,2024-05-31T00:00:00,,5067,Tony Vaughan,Tony Vaughan KC MP,M,15,Labour,Lab
+4055,Forest of Dean,2024-05-31T00:00:00,,5323,Matt Bishop,Matt Bishop MP,M,15,Labour,Lab
+4428,Foyle,2024-05-31T00:00:00,,4846,Colum Eastwood,Colum Eastwood MP,M,31,Social Democratic & Labour Party,SDLP
+4056,Frome and East Somerset,2024-05-31T00:00:00,,5286,Anna Sabine,Anna Sabine MP,F,17,Liberal Democrat,LD
+4057,Fylde,2024-05-31T00:00:00,,5072,Mr Andrew Snowden,Mr Andrew Snowden MP,M,4,Conservative,Con
+4058,Gainsborough,2024-05-31T00:00:00,,345,Sir Edward Leigh,Rt Hon Sir Edward Leigh MP,M,4,Conservative,Con
+4059,Gateshead Central and Whickham,2024-05-31T00:00:00,,5031,Mark Ferguson,Mark Ferguson MP,M,15,Labour,Lab
+4060,Gedling,2024-05-31T00:00:00,,5146,Michael Payne,Michael Payne MP,M,15,Labour,Lab
+4061,Gillingham and Rainham,2024-05-31T00:00:00,,5215,Naushabah Khan,Naushabah Khan MP,F,15,Labour,Lab
+4473,Glasgow East,2024-05-31T00:00:00,,5170,John Grady,John Grady MP,M,15,Labour,Lab
+4474,Glasgow North,2024-05-31T00:00:00,,5251,Martin Rhodes,Martin Rhodes MP,M,15,Labour,Lab
+4475,Glasgow North East,2024-05-31T00:00:00,,5137,Maureen Burke,Maureen Burke MP,F,15,Labour,Lab
+4476,Glasgow South,2024-05-31T00:00:00,,5189,Gordon McKee,Gordon McKee MP,M,15,Labour,Lab
+4477,Glasgow South West,2024-05-31T00:00:00,,5213,Dr Zubir Ahmed,Dr Zubir Ahmed MP,M,15,Labour,Lab
+4478,Glasgow West,2024-05-31T00:00:00,,5190,Patricia Ferguson,Patricia Ferguson MP,F,15,Labour,Lab
+4062,Glastonbury and Somerton,2024-05-31T00:00:00,,4995,Sarah Dyke,Sarah Dyke MP,F,17,Liberal Democrat,LD
+4479,Glenrothes and Mid Fife,2024-05-31T00:00:00,,5253,Richard Baker,Richard Baker MP,M,15,Labour,Lab
+4063,Gloucester,2024-05-31T00:00:00,,5349,Alex McIntyre,Alex McIntyre MP,M,15,Labour,Lab
+4064,Godalming and Ash,2024-05-31T00:00:00,,1572,Sir Jeremy Hunt,Rt Hon Sir Jeremy Hunt MP,M,4,Conservative,Con
+4065,Goole and Pocklington,2024-05-31T00:00:00,,373,David Davis,Rt Hon David Davis MP,M,4,Conservative,Con
+4480,Gordon and Buchan,2024-05-31T00:00:00,,5311,Harriet Cross,Harriet Cross MP,F,4,Conservative,Con
+4066,Gorton and Denton,2024-05-31T00:00:00,,1506,Andrew Gwynne,Andrew Gwynne MP,M,8,Independent,Ind
+4067,Gosport,2024-05-31T00:00:00,,4008,Dame Caroline Dinenage,Dame Caroline Dinenage MP,F,4,Conservative,Con
+4512,Gower,2024-05-31T00:00:00,,4623,Tonia Antoniazzi,Tonia Antoniazzi MP,F,15,Labour,Lab
+4068,Grantham and Bourne,2024-05-31T00:00:00,,4850,Gareth Davies,Gareth Davies MP,M,4,Conservative,Con
+4069,Gravesham,2024-05-31T00:00:00,,5269,Dr Lauren Sullivan,Dr Lauren Sullivan MP,F,15,Labour,Lab
+4070,Great Grimsby and Cleethorpes,2024-05-31T00:00:00,,4464,Melanie Onn,Melanie Onn MP,F,15,Labour,Lab
+4071,Great Yarmouth,2024-05-31T00:00:00,,5158,Rupert Lowe,Rupert Lowe MP,M,8,Independent,Ind
+4072,Greenwich and Woolwich,2024-05-31T00:00:00,,4520,Matthew Pennycook,Matthew Pennycook MP,M,15,Labour,Lab
+4073,Guildford,2024-05-31T00:00:00,,5313,Zöe Franklin,Zöe Franklin MP,F,17,Liberal Democrat,LD
+4074,Hackney North and Stoke Newington,2024-05-31T00:00:00,,172,Ms Diane Abbott,Rt Hon Diane Abbott MP,F,8,Independent,Ind
+4075,Hackney South and Shoreditch,2024-05-31T00:00:00,,1524,Dame Meg Hillier,Dame Meg Hillier MP,F,15,Labour (Co-op),Lab
+4076,Halesowen,2024-05-31T00:00:00,,5238,Alex Ballinger,Alex Ballinger MP,M,15,Labour,Lab
+4077,Halifax,2024-05-31T00:00:00,,5224,Kate Dearden,Kate Dearden MP,F,15,Labour (Co-op),Lab
+4078,Hamble Valley,2024-05-31T00:00:00,,4803,Paul Holmes,Paul Holmes MP,M,4,Conservative,Con
+4481,Hamilton and Clyde Valley,2024-05-31T00:00:00,,5136,Imogen Walker,Imogen Walker MP,F,15,Labour,Lab
+4079,Hammersmith and Chiswick,2024-05-31T00:00:00,,1516,Andy Slaughter,Andy Slaughter MP,M,15,Labour,Lab
+4080,Hampstead and Highgate,2024-05-31T00:00:00,,4518,Tulip Siddiq,Tulip Siddiq MP,F,15,Labour,Lab
+4081,"Harborough, Oadby and Wigston",2024-05-31T00:00:00,,4679,Neil O'Brien,Neil O'Brien MP,M,4,Conservative,Con
+4082,Harlow,2024-05-31T00:00:00,,5237,Chris Vince,Chris Vince MP,M,15,Labour (Co-op),Lab
+4083,Harpenden and Berkhamsted,2024-05-31T00:00:00,,5201,Victoria Collins,Victoria Collins MP,F,17,Liberal Democrat,LD
+4084,Harrogate and Knaresborough,2024-05-31T00:00:00,,5032,Tom Gordon,Tom Gordon MP,M,17,Liberal Democrat,LD
+4085,Harrow East,2024-05-31T00:00:00,,4005,Bob Blackman,Bob Blackman MP,M,4,Conservative,Con
+4086,Harrow West,2024-05-31T00:00:00,,177,Gareth Thomas,Gareth Thomas MP,M,15,Labour (Co-op),Lab
+4087,Hartlepool,2024-05-31T00:00:00,,5045,Mr Jonathan Brash,Mr Jonathan Brash MP,M,15,Labour,Lab
+4088,Harwich and North Essex,2024-05-31T00:00:00,,40,Sir Bernard Jenkin,Sir Bernard Jenkin MP,M,4,Conservative,Con
+4089,Hastings and Rye,2024-05-31T00:00:00,,5192,Helena Dollimore,Helena Dollimore MP,F,15,Labour (Co-op),Lab
+4090,Havant,2024-05-31T00:00:00,,4484,Alan Mak,Alan Mak MP,M,4,Conservative,Con
+4091,Hayes and Harlington,2024-05-31T00:00:00,,178,John McDonnell,Rt Hon John McDonnell MP,M,15,Labour,Lab
+4092,Hazel Grove,2024-05-31T00:00:00,,5070,Lisa Smart,Lisa Smart MP,F,17,Liberal Democrat,LD
+4093,Hemel Hempstead,2024-05-31T00:00:00,,5348,David Taylor,David Taylor MP,M,15,Labour,Lab
+4094,Hendon,2024-05-31T00:00:00,,5360,David Pinto-Duschinsky,David Pinto-Duschinsky MP,M,15,Labour,Lab
+4095,Henley and Thame,2024-05-31T00:00:00,,5296,Freddie van Mierlo,Freddie van Mierlo MP,M,17,Liberal Democrat,LD
+4096,Hereford and South Herefordshire,2024-05-31T00:00:00,,3991,Jesse Norman,Rt Hon Jesse Norman MP,M,4,Conservative,Con
+4097,Herne Bay and Sandwich,2024-05-31T00:00:00,,87,Sir Roger Gale,Rt Hon Sir Roger Gale MP,M,4,Conservative,Con
+4098,Hertford and Stortford,2024-05-31T00:00:00,,5187,Josh Dean,Josh Dean MP,M,15,Labour,Lab
+4099,Hertsmere,2024-05-31T00:00:00,,4441,Sir Oliver Dowden,Rt Hon Sir Oliver Dowden MP,M,4,Conservative,Con
+4100,Hexham,2024-05-31T00:00:00,,5081,Joe Morris,Joe Morris MP,M,15,Labour,Lab
+4101,Heywood and Middleton North,2024-05-31T00:00:00,,5084,Mrs Elsie Blundell,Mrs Elsie Blundell MP,F,15,Labour,Lab
+4102,High Peak,2024-05-31T00:00:00,,5115,Jon Pearce,Jon Pearce MP,M,15,Labour,Lab
+4103,Hinckley and Bosworth,2024-05-31T00:00:00,,4781,Dr Luke Evans,Dr Luke Evans MP,M,4,Conservative,Con
+4104,Hitchin,2024-05-31T00:00:00,,5000,Alistair Strathern,Alistair Strathern MP,M,15,Labour,Lab
+4105,Holborn and St Pancras,2024-05-31T00:00:00,,4514,Sir Keir Starmer,Rt Hon Sir Keir Starmer MP,M,15,Labour,Lab
+4106,Honiton and Sidmouth,2024-05-31T00:00:00,,4942,Richard Foord,Richard Foord MP,M,17,Liberal Democrat,LD
+4107,Hornchurch and Upminster,2024-05-31T00:00:00,,4647,Julia Lopez,Julia Lopez MP,F,4,Conservative,Con
+4108,Hornsey and Friern Barnet,2024-05-31T00:00:00,,4523,Catherine West,Catherine West MP,F,15,Labour,Lab
+4109,Horsham,2024-05-31T00:00:00,,5329,John Milne,John Milne MP,M,17,Liberal Democrat,LD
+4110,Houghton and Sunderland South,2024-05-31T00:00:00,,4046,Bridget Phillipson,Rt Hon Bridget Phillipson MP,F,15,Labour,Lab
+4111,Hove and Portslade,2024-05-31T00:00:00,,4505,Peter Kyle,Rt Hon Peter Kyle MP,M,15,Labour,Lab
+4112,Huddersfield,2024-05-31T00:00:00,,5289,Harpreet Uppal,Harpreet Uppal MP,F,15,Labour,Lab
+4113,Huntingdon,2024-05-31T00:00:00,,5089,Ben Obese-Jecty,Ben Obese-Jecty MP,M,4,Conservative,Con
+4114,Hyndburn,2024-05-31T00:00:00,,5117,Sarah Smith,Sarah Smith MP,F,15,Labour,Lab
+4115,Ilford North,2024-05-31T00:00:00,,4504,Wes Streeting,Rt Hon Wes Streeting MP,M,15,Labour,Lab
+4116,Ilford South,2024-05-31T00:00:00,,5227,Jas Athwal,Jas Athwal MP,M,15,Labour,Lab
+4482,Inverclyde and Renfrewshire West,2024-05-31T00:00:00,,5129,Martin McCluskey,Martin McCluskey MP,M,15,Labour,Lab
+4483,"Inverness, Skye and West Ross-shire",2024-05-31T00:00:00,,5362,Mr Angus MacDonald,Mr Angus MacDonald MP,M,17,Liberal Democrat,LD
+4117,Ipswich,2024-05-31T00:00:00,,5131,Jack Abbott,Jack Abbott MP,M,15,Labour (Co-op),Lab
+4118,Isle of Wight East,2024-05-31T00:00:00,,5255,Joe Robertson,Joe Robertson MP,M,4,Conservative,Con
+4119,Isle of Wight West,2024-05-31T00:00:00,,5144,Mr Richard Quigley,Mr Richard Quigley MP,M,15,Labour,Lab
+4120,Islington North,2024-05-31T00:00:00,,185,Jeremy Corbyn,Rt Hon Jeremy Corbyn MP,M,8,Independent,Ind
+4121,Islington South and Finsbury,2024-05-31T00:00:00,,1536,Emily Thornberry,Rt Hon Emily Thornberry MP,F,15,Labour,Lab
+4122,Jarrow and Gateshead East,2024-05-31T00:00:00,,4783,Kate Osborne,Kate Osborne MP,F,15,Labour,Lab
+4123,Keighley and Ilkley,2024-05-31T00:00:00,,4861,Robbie Moore,Robbie Moore MP,M,4,Conservative,Con
+4124,Kenilworth and Southam,2024-05-31T00:00:00,,1560,Sir Jeremy Wright,Rt Hon Sir Jeremy Wright KC MP,M,4,Conservative,Con
+4125,Kensington and Bayswater,2024-05-31T00:00:00,,5229,Joe Powell,Joe Powell MP,M,15,Labour,Lab
+4126,Kettering,2024-05-31T00:00:00,,5331,Rosie Wrighting,Rosie Wrighting MP,F,15,Labour,Lab
+4444,Kilmarnock and Loudoun,2024-05-31T00:00:00,,5043,Lillian Jones,Lillian Jones MP,F,15,Labour,Lab
+4127,Kingston and Surbiton,2024-05-31T00:00:00,,188,Ed Davey,Rt Hon Ed Davey MP,M,17,Liberal Democrat,LD
+4128,Kingston upon Hull East,2024-05-31T00:00:00,,4030,Karl Turner,Karl Turner MP,M,15,Labour,Lab
+4129,Kingston upon Hull North and Cottingham,2024-05-31T00:00:00,,1533,Dame Diana Johnson,Rt Hon Dame Diana Johnson MP,F,15,Labour,Lab
+4130,Kingston upon Hull West and Haltemprice,2024-05-31T00:00:00,,4645,Emma Hardy,Emma Hardy MP,F,15,Labour,Lab
+4131,Kingswinford and South Staffordshire,2024-05-31T00:00:00,,4384,Mike Wood,Mike Wood MP,M,4,Conservative,Con
+4132,Knowsley,2024-05-31T00:00:00,,5038,Anneliese Midgley,Anneliese Midgley MP,F,15,Labour,Lab
+4429,Lagan Valley,2024-05-31T00:00:00,,5125,Sorcha Eastwood,Sorcha Eastwood MP,F,1,Alliance,APNI
+4133,Lancaster and Wyre,2024-05-31T00:00:00,,4436,Cat Smith,Cat Smith MP,F,15,Labour,Lab
+4134,Leeds Central and Headingley,2024-05-31T00:00:00,,4658,Alex Sobel,Alex Sobel MP,M,15,Labour (Co-op),Lab
+4135,Leeds East,2024-05-31T00:00:00,,4493,Richard Burgon,Richard Burgon MP,M,15,Labour,Lab
+4136,Leeds North East,2024-05-31T00:00:00,,415,Fabian Hamilton,Fabian Hamilton MP,M,15,Labour,Lab
+4137,Leeds North West,2024-05-31T00:00:00,,5260,Katie White,Katie White MP,F,15,Labour,Lab
+4138,Leeds South,2024-05-31T00:00:00,,413,Hilary Benn,Rt Hon Hilary Benn MP,M,15,Labour,Lab
+4139,Leeds South West and Morley,2024-05-31T00:00:00,,5166,Mark Sewards,Mark Sewards MP,M,15,Labour,Lab
+4140,Leeds West and Pudsey,2024-05-31T00:00:00,,4031,Rachel Reeves,Rt Hon Rachel Reeves MP,F,15,Labour,Lab
+4141,Leicester East,2024-05-31T00:00:00,,5068,Shivani Raja,Shivani Raja MP,F,4,Conservative,Con
+4142,Leicester South,2024-05-31T00:00:00,,5120,Shockat Adam,Shockat Adam MP,M,8,Independent,Ind
+4143,Leicester West,2024-05-31T00:00:00,,4026,Liz Kendall,Rt Hon Liz Kendall MP,F,15,Labour,Lab
+4144,Leigh and Atherton,2024-05-31T00:00:00,,4673,Jo Platt,Jo Platt MP,F,15,Labour (Co-op),Lab
+4145,Lewes,2024-05-31T00:00:00,,5265,James MacCleary,James MacCleary MP,M,17,Liberal Democrat,LD
+4146,Lewisham East,2024-05-31T00:00:00,,4698,Janet Daby,Janet Daby MP,F,15,Labour,Lab
+4147,Lewisham North,2024-05-31T00:00:00,,4491,Vicky Foxcroft,Vicky Foxcroft MP,F,15,Labour,Lab
+4148,Lewisham West and East Dulwich,2024-05-31T00:00:00,,4620,Ellie Reeves,Rt Hon Ellie Reeves MP,F,15,Labour,Lab
+4149,Leyton and Wanstead,2024-05-31T00:00:00,,5054,Mr Calvin Bailey,Mr Calvin Bailey MP,M,15,Labour,Lab
+4150,Lichfield,2024-05-31T00:00:00,,5126,Dave Robertson,Dave Robertson MP,M,15,Labour,Lab
+4151,Lincoln,2024-05-31T00:00:00,,5148,Mr Hamish Falconer,Mr Hamish Falconer MP,M,15,Labour,Lab
+4152,Liverpool Garston,2024-05-31T00:00:00,,483,Maria Eagle,Rt Hon Maria Eagle MP,F,15,Labour,Lab
+4153,Liverpool Riverside,2024-05-31T00:00:00,,4824,Kim Johnson,Kim Johnson MP,F,15,Labour,Lab
+4154,Liverpool Walton,2024-05-31T00:00:00,,4651,Dan Carden,Dan Carden MP,M,15,Labour,Lab
+4155,Liverpool Wavertree,2024-05-31T00:00:00,,4828,Paula Barker,Paula Barker MP,F,15,Labour,Lab
+4156,Liverpool West Derby,2024-05-31T00:00:00,,4831,Ian Byrne,Ian Byrne MP,M,15,Labour,Lab
+4484,Livingston,2024-05-31T00:00:00,,5167,Gregor Poynton,Gregor Poynton MP,M,15,Labour,Lab
+4513,Llanelli,2024-05-31T00:00:00,,1541,Dame Nia Griffith,Dame Nia Griffith MP,F,15,Labour,Lab
+4485,Lothian East,2024-05-31T00:00:00,,632,Mr Douglas Alexander,Rt Hon Douglas Alexander MP,M,15,Labour (Co-op),Lab
+4157,Loughborough,2024-05-31T00:00:00,,5259,Dr Jeevun Sandher,Dr Jeevun Sandher MP,M,15,Labour,Lab
+4158,Louth and Horncastle,2024-05-31T00:00:00,,4399,Victoria Atkins,Rt Hon Victoria Atkins MP,F,4,Conservative,Con
+4159,Lowestoft,2024-05-31T00:00:00,,5156,Jess Asato,Jess Asato MP,F,15,Labour,Lab
+4160,Luton North,2024-05-31T00:00:00,,4777,Sarah Owen,Sarah Owen MP,F,15,Labour,Lab
+4161,Luton South and South Bedfordshire,2024-05-31T00:00:00,,4873,Rachel Hopkins,Rachel Hopkins MP,F,15,Labour,Lab
+4162,Macclesfield,2024-05-31T00:00:00,,5287,Tim Roca,Tim Roca MP,M,15,Labour,Lab
+4163,Maidenhead,2024-05-31T00:00:00,,5343,Mr Joshua Reynolds,Mr Joshua Reynolds MP,M,17,Liberal Democrat,LD
+4164,Maidstone and Malling,2024-05-31T00:00:00,,4018,Helen Grant,Helen Grant MP,F,4,Conservative,Con
+4165,Makerfield,2024-05-31T00:00:00,,5060,Josh Simons,Josh Simons MP,M,15,Labour,Lab
+4166,Maldon,2024-05-31T00:00:00,,39,Sir John Whittingdale,Rt Hon Sir John Whittingdale MP,M,4,Conservative,Con
+4167,Manchester Central,2024-05-31T00:00:00,,4263,Lucy Powell,Rt Hon Lucy Powell MP,F,15,Labour (Co-op),Lab
+4168,Manchester Rusholme,2024-05-31T00:00:00,,4671,Afzal Khan,Afzal Khan MP,M,15,Labour,Lab
+4169,Manchester Withington,2024-05-31T00:00:00,,4456,Jeff Smith,Jeff Smith MP,M,15,Labour,Lab
+4170,Mansfield,2024-05-31T00:00:00,,5194,Steve Yemm,Steve Yemm MP,M,15,Labour,Lab
+4171,Melksham and Devizes,2024-05-31T00:00:00,,5214,Brian Mathew,Brian Mathew MP,M,17,Liberal Democrat,LD
+4172,Melton and Syston,2024-05-31T00:00:00,,4362,Edward Argar,Rt Hon Edward Argar MP,M,4,Conservative,Con
+4173,Meriden and Solihull East,2024-05-31T00:00:00,,4818,Saqib Bhatti,Saqib Bhatti MP,M,4,Conservative,Con
+4514,Merthyr Tydfil and Aberdare,2024-05-31T00:00:00,,4501,Gerald Jones,Gerald Jones MP,M,15,Labour,Lab
+4515,Mid and South Pembrokeshire,2024-05-31T00:00:00,,5121,Henry Tufnell,Henry Tufnell MP,M,15,Labour,Lab
+4174,Mid Bedfordshire,2024-05-31T00:00:00,,5100,Blake Stephenson,Blake Stephenson MP,M,4,Conservative,Con
+4175,Mid Buckinghamshire,2024-05-31T00:00:00,,4778,Greg Smith,Greg Smith MP,M,4,Conservative,Con
+4176,Mid Cheshire,2024-05-31T00:00:00,,5195,Andrew Cooper,Andrew Cooper MP,M,15,Labour,Lab
+4177,Mid Derbyshire,2024-05-31T00:00:00,,5256,Jonathan Davies,Jonathan Davies MP,M,15,Labour,Lab
+4178,Mid Dorset and North Poole,2024-05-31T00:00:00,,5327,Vikki Slade,Vikki Slade MP,F,17,Liberal Democrat,LD
+4486,Mid Dunbartonshire,2024-05-31T00:00:00,,5157,Susan Murray,Susan Murray MP,F,17,Liberal Democrat,LD
+4179,Mid Leicestershire,2024-05-31T00:00:00,,5330,Mr Peter Bedford,Mr Peter Bedford MP,M,4,Conservative,Con
+4180,Mid Norfolk,2024-05-31T00:00:00,,4020,George Freeman,George Freeman MP,M,4,Conservative,Con
+4181,Mid Sussex,2024-05-31T00:00:00,,5283,Alison Bennett,Alison Bennett MP,F,17,Liberal Democrat,LD
+4430,Mid Ulster,2024-05-31T00:00:00,,5153,Mr Cathal Mallaghan,Mr Cathal Mallaghan MP,M,30,Sinn Féin,SF
+4182,Middlesbrough and Thornaby East,2024-05-31T00:00:00,,4269,Andy McDonald,Andy McDonald MP,M,15,Labour,Lab
+4183,Middlesbrough South and East Cleveland,2024-05-31T00:00:00,,5147,Luke Myer,Luke Myer MP,M,15,Labour,Lab
+4445,Midlothian,2024-05-31T00:00:00,,5114,Kirsty McNeill,Kirsty McNeill MP,F,15,Labour (Co-op),Lab
+4184,Milton Keynes Central,2024-05-31T00:00:00,,5139,Emily Darlington,Emily Darlington MP,F,15,Labour,Lab
+4185,Milton Keynes North,2024-05-31T00:00:00,,5118,Chris Curtis,Chris Curtis MP,M,15,Labour,Lab
+4186,Mitcham and Morden,2024-05-31T00:00:00,,193,Dame Siobhain McDonagh,Dame Siobhain McDonagh MP,F,15,Labour,Lab
+4516,Monmouthshire,2024-05-31T00:00:00,,5291,Catherine Fookes,Catherine Fookes MP,F,15,Labour,Lab
+4517,Montgomeryshire and Glyndŵr,2024-05-31T00:00:00,,5221,Steve Witherden,Steve Witherden MP,M,15,Labour,Lab
+4487,"Moray West, Nairn and Strathspey",2024-05-31T00:00:00,,5277,Graham Leadbitter,Graham Leadbitter MP,M,29,Scottish National Party,SNP
+4187,Morecambe and Lunesdale,2024-05-31T00:00:00,,5225,Lizzi Collinge,Lizzi Collinge MP,F,15,Labour,Lab
+4488,"Motherwell, Wishaw and Carluke",2024-05-31T00:00:00,,3909,Pamela Nash,Pamela Nash MP,F,15,Labour,Lab
+4443,Na h-Eileanan an Iar,2024-05-31T00:00:00,,5246,Torcuil Crichton,Torcuil Crichton MP,M,15,Labour,Lab
+4518,Neath and Swansea East,2024-05-31T00:00:00,,4480,Carolyn Harris,Carolyn Harris MP,F,15,Labour,Lab
+4188,New Forest East,2024-05-31T00:00:00,,54,Sir Julian Lewis,Rt Hon Sir Julian Lewis MP,M,4,Conservative,Con
+4189,New Forest West,2024-05-31T00:00:00,,55,Sir Desmond Swayne,Rt Hon Sir Desmond Swayne MP,M,4,Conservative,Con
+4190,Newark,2024-05-31T00:00:00,,4320,Robert Jenrick,Rt Hon Robert Jenrick MP,M,1036,Reform UK,RUK
+4191,Newbury,2024-05-31T00:00:00,,5310,Mr Lee Dillon,Mr Lee Dillon MP,M,17,Liberal Democrat,LD
+4192,Newcastle upon Tyne Central and West,2024-05-31T00:00:00,,4124,Dame Chi Onwurah,Dame Chi Onwurah MP,F,15,Labour,Lab
+4193,Newcastle upon Tyne East and Wallsend,2024-05-31T00:00:00,,4126,Mary Glindon,Mary Glindon MP,F,15,Labour,Lab
+4194,Newcastle upon Tyne North,2024-05-31T00:00:00,,4125,Catherine McKinnell,Catherine McKinnell MP,F,15,Labour,Lab
+4195,Newcastle-under-Lyme,2024-05-31T00:00:00,,5168,Adam Jogee,Adam Jogee MP,M,15,Labour,Lab
+4519,Newport East,2024-05-31T00:00:00,,1548,Jessica Morden,Jessica Morden MP,F,15,Labour,Lab
+4520,Newport West and Islwyn,2024-05-31T00:00:00,,4716,Ruth Jones,Ruth Jones MP,F,15,Labour,Lab
+4431,Newry and Armagh,2024-05-31T00:00:00,,5292,Dáire Hughes,Dáire Hughes MP,M,30,Sinn Féin,SF
+4196,Newton Abbot,2024-05-31T00:00:00,,5111,Martin Wrigley,Martin Wrigley MP,M,17,Liberal Democrat,LD
+4197,Newton Aycliffe and Spennymoor,2024-05-31T00:00:00,,5080,Alan Strickland,Alan Strickland MP,M,15,Labour,Lab
+4198,Normanton and Hemsworth,2024-05-31T00:00:00,,410,Jon Trickett,Jon Trickett MP,M,15,Labour,Lab
+4432,North Antrim,2024-05-31T00:00:00,,5356,Jim Allister,Jim Allister KC MP,M,158,Traditional Unionist Voice,TUV
+4446,North Ayrshire and Arran,2024-05-31T00:00:00,,5145,Irene Campbell,Irene Campbell MP,F,15,Labour,Lab
+4199,North Bedfordshire,2024-05-31T00:00:00,,3912,Richard Fuller,Richard Fuller MP,M,4,Conservative,Con
+4200,North Cornwall,2024-05-31T00:00:00,,5350,Ben Maguire,Ben Maguire MP,M,17,Liberal Democrat,LD
+4201,North Cotswolds,2024-05-31T00:00:00,,249,Sir Geoffrey Clifton-Brown,Sir Geoffrey Clifton-Brown MP,M,4,Conservative,Con
+4202,North Devon,2024-05-31T00:00:00,,5138,Ian Roome,Ian Roome MP,M,17,Liberal Democrat,LD
+4203,North Dorset,2024-05-31T00:00:00,,4494,Simon Hoare,Simon Hoare MP,M,4,Conservative,Con
+4433,North Down,2024-05-31T00:00:00,,5262,Alex Easton,Alex Easton MP,M,8,Independent,Ind
+4204,North Durham,2024-05-31T00:00:00,,5112,Luke Akehurst,Luke Akehurst MP,M,15,Labour,Lab
+4205,North East Cambridgeshire,2024-05-31T00:00:00,,4095,Steve Barclay,Rt Hon Steve Barclay MP,M,4,Conservative,Con
+4206,North East Derbyshire,2024-05-31T00:00:00,,5258,Louise Sandher-Jones,Louise Sandher-Jones MP,F,15,Labour,Lab
+4489,North East Fife,2024-05-31T00:00:00,,4765,Wendy Chamberlain,Wendy Chamberlain MP,F,17,Liberal Democrat,LD
+4207,North East Hampshire,2024-05-31T00:00:00,,5263,Alex Brewer,Alex Brewer MP,F,17,Liberal Democrat,LD
+4208,North East Hertfordshire,2024-05-31T00:00:00,,5244,Chris Hinchliff,Chris Hinchliff MP,M,15,Labour,Lab
+4209,North East Somerset and Hanham,2024-05-31T00:00:00,,221,Dan Norris,Dan Norris MP,M,8,Independent,Ind
+4210,North Herefordshire,2024-05-31T00:00:00,,5249,Dr Ellie Chowns,Dr Ellie Chowns MP,F,44,Green Party,Green
+4211,North Norfolk,2024-05-31T00:00:00,,5164,Steff Aquarone,Steff Aquarone MP,M,17,Liberal Democrat,LD
+4212,North Northumberland,2024-05-31T00:00:00,,5218,David Smith,David Smith MP,M,15,Labour,Lab
+4213,North Shropshire,2024-05-31T00:00:00,,4934,Helen Morgan,Helen Morgan MP,F,17,Liberal Democrat,LD
+4214,North Somerset,2024-05-31T00:00:00,,5312,Sadik Al-Hassan,Sadik Al-Hassan MP,M,15,Labour,Lab
+4215,North Warwickshire and Bedworth,2024-05-31T00:00:00,,5065,Rachel Taylor,Rachel Taylor MP,F,15,Labour,Lab
+4216,North West Cambridgeshire,2024-05-31T00:00:00,,5308,Sam Carling,Sam Carling MP,M,15,Labour,Lab
+4217,North West Essex,2024-05-31T00:00:00,,4597,Mrs Kemi Badenoch,Rt Hon Kemi Badenoch MP,F,4,Conservative,Con
+4218,North West Hampshire,2024-05-31T00:00:00,,4495,Kit Malthouse,Rt Hon Kit Malthouse MP,M,4,Conservative,Con
+4219,North West Leicestershire,2024-05-31T00:00:00,,5149,Amanda Hack,Amanda Hack MP,F,15,Labour,Lab
+4220,North West Norfolk,2024-05-31T00:00:00,,4787,James Wild,James Wild MP,M,4,Conservative,Con
+4221,Northampton North,2024-05-31T00:00:00,,5333,Lucy Rigby,Lucy Rigby KC MP,F,15,Labour,Lab
+4222,Northampton South,2024-05-31T00:00:00,,5316,Mike Reader,Mike Reader MP,M,15,Labour,Lab
+4223,Norwich North,2024-05-31T00:00:00,,5133,Alice Macdonald,Alice Macdonald MP,F,15,Labour (Co-op),Lab
+4224,Norwich South,2024-05-31T00:00:00,,4500,Clive Lewis,Clive Lewis MP,M,15,Labour,Lab
+4225,Nottingham East,2024-05-31T00:00:00,,4869,Nadia Whittome,Nadia Whittome MP,F,15,Labour,Lab
+4226,Nottingham North and Kimberley,2024-05-31T00:00:00,,4641,Alex Norris,Alex Norris MP,M,15,Labour (Co-op),Lab
+4227,Nottingham South,2024-05-31T00:00:00,,4029,Lilian Greenwood,Lilian Greenwood MP,F,15,Labour,Lab
+4228,Nuneaton,2024-05-31T00:00:00,,5036,Jodie Gosling,Jodie Gosling MP,F,15,Labour,Lab
+4229,Old Bexley and Sidcup,2024-05-31T00:00:00,,4932,Mr Louie French,Mr Louie French MP,M,4,Conservative,Con
+4230,Oldham East and Saddleworth,2024-05-31T00:00:00,,4212,Debbie Abrahams,Debbie Abrahams MP,F,15,Labour,Lab
+4231,"Oldham West, Chadderton and Royton",2024-05-31T00:00:00,,4569,Jim McMahon,Jim McMahon MP,M,15,Labour (Co-op),Lab
+4447,Orkney and Shetland,2024-05-31T00:00:00,,1442,Mr Alistair Carmichael,Rt Hon Alistair Carmichael MP,M,17,Liberal Democrat,LD
+4232,Orpington,2024-05-31T00:00:00,,4798,Gareth Bacon,Gareth Bacon MP,M,4,Conservative,Con
+4233,Ossett and Denby Dale,2024-05-31T00:00:00,,5236,Jade Botterill,Jade Botterill MP,F,15,Labour,Lab
+4234,Oxford East,2024-05-31T00:00:00,,4657,Anneliese Dodds,Rt Hon Anneliese Dodds MP,F,15,Labour (Co-op),Lab
+4235,Oxford West and Abingdon,2024-05-31T00:00:00,,4656,Layla Moran,Layla Moran MP,F,17,Liberal Democrat,LD
+4490,Paisley and Renfrewshire North,2024-05-31T00:00:00,,5093,Alison Taylor,Alison Taylor MP,F,15,Labour,Lab
+4491,Paisley and Renfrewshire South,2024-05-31T00:00:00,,5063,Johanna Baxter,Johanna Baxter MP,F,15,Labour,Lab
+4236,Peckham,2024-05-31T00:00:00,,5099,Miatta Fahnbulleh,Miatta Fahnbulleh MP,F,15,Labour (Co-op),Lab
+4237,Pendle and Clitheroe,2024-05-31T00:00:00,,5264,Jonathan Hinder,Jonathan Hinder MP,M,15,Labour,Lab
+4238,Penistone and Stocksbridge,2024-05-31T00:00:00,,5098,Dr Marie Tidball,Dr Marie Tidball MP,F,15,Labour,Lab
+4239,Penrith and Solway,2024-05-31T00:00:00,,5124,Markus Campbell-Savours,Markus Campbell-Savours MP,M,8,Independent,Ind
+4492,Perth and Kinross-shire,2024-05-31T00:00:00,,1440,Pete Wishart,Pete Wishart MP,M,29,Scottish National Party,SNP
+4240,Peterborough,2024-05-31T00:00:00,,5243,Andrew Pakes,Andrew Pakes MP,M,15,Labour (Co-op),Lab
+4241,Plymouth Moor View,2024-05-31T00:00:00,,5174,Fred Thomas,Fred Thomas MP,M,15,Labour,Lab
+4242,Plymouth Sutton and Devonport,2024-05-31T00:00:00,,4682,Luke Pollard,Luke Pollard MP,M,15,Labour (Co-op),Lab
+4243,"Pontefract, Castleford and Knottingley",2024-05-31T00:00:00,,420,Yvette Cooper,Rt Hon Yvette Cooper MP,F,15,Labour,Lab
+4521,Pontypridd,2024-05-31T00:00:00,,4849,Alex Davies-Jones,Alex Davies-Jones MP,F,15,Labour,Lab
+4244,Poole,2024-05-31T00:00:00,,5359,Neil Duncan-Jordan,Neil Duncan-Jordan MP,M,15,Labour,Lab
+4245,Poplar and Limehouse,2024-05-31T00:00:00,,4790,Apsana Begum,Apsana Begum MP,F,15,Labour,Lab
+4246,Portsmouth North,2024-05-31T00:00:00,,5294,Amanda Martin,Amanda Martin MP,F,15,Labour,Lab
+4247,Portsmouth South,2024-05-31T00:00:00,,4653,Stephen Morgan,Stephen Morgan MP,M,15,Labour,Lab
+4248,Preston,2024-05-31T00:00:00,,473,Sir Mark Hendrick,Sir Mark Hendrick MP,M,15,Labour (Co-op),Lab
+4249,Putney,2024-05-31T00:00:00,,4788,Fleur Anderson,Fleur Anderson MP,F,15,Labour,Lab
+4250,Queen's Park and Maida Vale,2024-05-31T00:00:00,,5305,Georgia Gould,Georgia Gould MP,F,15,Labour,Lab
+4251,Rawmarsh and Conisbrough,2024-05-31T00:00:00,,400,John Healey,Rt Hon John Healey MP,M,15,Labour,Lab
+4252,Rayleigh and Wickford,2024-05-31T00:00:00,,1444,Mr Mark Francois,Rt Hon Mark Francois MP,M,4,Conservative,Con
+4253,Reading Central,2024-05-31T00:00:00,,4654,Matt Rodda,Matt Rodda MP,M,15,Labour,Lab
+4254,Reading West and Mid Berkshire,2024-05-31T00:00:00,,5337,Olivia Bailey,Olivia Bailey MP,F,15,Labour,Lab
+4255,Redcar,2024-05-31T00:00:00,,4449,Anna Turley,Rt Hon Anna Turley MP,F,15,Labour (Co-op),Lab
+4256,Redditch,2024-05-31T00:00:00,,5109,Chris Bloore,Chris Bloore MP,M,15,Labour,Lab
+4257,Reigate,2024-05-31T00:00:00,,5297,Rebecca Paul,Rebecca Paul MP,F,4,Conservative,Con
+4522,Rhondda and Ogmore,2024-05-31T00:00:00,,1446,Chris Bryant,Chris Bryant MP,M,15,Labour,Lab
+4258,Ribble Valley,2024-05-31T00:00:00,,5228,Maya Ellis,Maya Ellis MP,F,15,Labour,Lab
+4259,Richmond and Northallerton,2024-05-31T00:00:00,,4483,Rishi Sunak,Rt Hon Rishi Sunak MP,M,4,Conservative,Con
+4260,Richmond Park,2024-05-31T00:00:00,,4591,Sarah Olney,Sarah Olney MP,F,17,Liberal Democrat,LD
+4261,Rochdale,2024-05-31T00:00:00,,5071,Paul Waugh,Paul Waugh MP,M,15,Labour (Co-op),Lab
+4262,Rochester and Strood,2024-05-31T00:00:00,,5298,Lauren Edwards,Lauren Edwards MP,F,15,Labour,Lab
+4263,Romford,2024-05-31T00:00:00,,1447,Andrew Rosindell,Andrew Rosindell MP,M,1036,Reform UK,RUK
+4264,Romsey and Southampton North,2024-05-31T00:00:00,,4048,Caroline Nokes,Rt Hon Caroline Nokes MP,F,4,Conservative,Con
+4265,Rossendale and Darwen,2024-05-31T00:00:00,,5134,Andy MacNae,Andy MacNae MP,M,15,Labour,Lab
+4266,Rother Valley,2024-05-31T00:00:00,,5082,Jake Richards,Jake Richards MP,M,15,Labour,Lab
+4267,Rotherham,2024-05-31T00:00:00,,4267,Sarah Champion,Sarah Champion MP,F,15,Labour,Lab
+4268,Rugby,2024-05-31T00:00:00,,5127,John Slinger,John Slinger MP,M,15,Labour,Lab
+4269,"Ruislip, Northwood and Pinner",2024-05-31T00:00:00,,4872,David Simmonds,David Simmonds MP,M,4,Conservative,Con
+4270,Runcorn and Helsby,2024-05-31T00:00:00,,5403,Sarah Pochin,Sarah Pochin MP,F,1036,Reform UK,RUK
+4271,Runnymede and Weybridge,2024-05-31T00:00:00,,4785,Dr Ben Spencer,Dr Ben Spencer MP,M,4,Conservative,Con
+4272,Rushcliffe,2024-05-31T00:00:00,,5047,James Naish,James Naish MP,M,15,Labour,Lab
+4493,Rutherglen,2024-05-31T00:00:00,,4998,Michael Shanks,Michael Shanks MP,M,15,Labour,Lab
+4273,Rutland and Stamford,2024-05-31T00:00:00,,4805,Alicia Kearns,Alicia Kearns MP,F,4,Conservative,Con
+4274,Salford,2024-05-31T00:00:00,,4396,Rebecca Long Bailey,Rebecca Long Bailey MP,F,15,Labour,Lab
+4275,Salisbury,2024-05-31T00:00:00,,4051,John Glen,Rt Hon John Glen MP,M,4,Conservative,Con
+4276,Scarborough and Whitby,2024-05-31T00:00:00,,5254,Alison Hume,Alison Hume MP,F,15,Labour,Lab
+4277,Scunthorpe,2024-05-31T00:00:00,,4056,Sir Nicholas Dakin,Sir Nicholas Dakin MP,M,15,Labour,Lab
+4278,Sefton Central,2024-05-31T00:00:00,,4061,Bill Esterson,Bill Esterson MP,M,15,Labour,Lab
+4279,Selby,2024-05-31T00:00:00,,4993,Keir Mather,Keir Mather MP,M,15,Labour,Lab
+4280,Sevenoaks,2024-05-31T00:00:00,,4780,Laura Trott,Rt Hon Laura Trott MP,F,4,Conservative,Con
+4281,Sheffield Brightside and Hillsborough,2024-05-31T00:00:00,,4571,Gill Furniss,Gill Furniss MP,F,15,Labour,Lab
+4282,Sheffield Central,2024-05-31T00:00:00,,5142,Abtisam Mohamed,Abtisam Mohamed MP,F,15,Labour,Lab
+4283,Sheffield Hallam,2024-05-31T00:00:00,,4864,Olivia Blake,Olivia Blake MP,F,15,Labour,Lab
+4284,Sheffield Heeley,2024-05-31T00:00:00,,4473,Louise Haigh,Rt Hon Louise Haigh MP,F,15,Labour,Lab
+4285,Sheffield South East,2024-05-31T00:00:00,,394,Mr Clive Betts,Mr Clive Betts MP,M,15,Labour,Lab
+4286,Sherwood Forest,2024-05-31T00:00:00,,5226,Michelle Welsh,Michelle Welsh MP,F,15,Labour,Lab
+4287,Shipley,2024-05-31T00:00:00,,5281,Anna Dixon,Anna Dixon MP,F,15,Labour,Lab
+4288,Shrewsbury,2024-05-31T00:00:00,,5171,Julia Buckley,Julia Buckley MP,F,15,Labour,Lab
+4289,Sittingbourne and Sheppey,2024-05-31T00:00:00,,5300,Kevin McKenna,Kevin McKenna MP,M,15,Labour,Lab
+4290,Skipton and Ripon,2024-05-31T00:00:00,,4118,Sir Julian Smith,Rt Hon Sir Julian Smith MP,M,4,Conservative,Con
+4291,Sleaford and North Hykeham,2024-05-31T00:00:00,,4592,Dr Caroline Johnson,Dr Caroline Johnson MP,F,4,Conservative,Con
+4292,Slough,2024-05-31T00:00:00,,4638,Mr Tanmanjeet Singh Dhesi,Mr Tanmanjeet Singh Dhesi MP,M,15,Labour,Lab
+4293,Smethwick,2024-05-31T00:00:00,,5059,Gurinder Singh Josan,Gurinder Singh Josan MP,M,15,Labour,Lab
+4294,Solihull West and Shirley,2024-05-31T00:00:00,,5197,Dr Neil Shastri-Hurst,Dr Neil Shastri-Hurst MP,M,4,Conservative,Con
+4434,South Antrim,2024-05-31T00:00:00,,5319,Robin Swann,Robin Swann MP,M,38,Ulster Unionist Party,UUP
+4295,South Basildon and East Thurrock,2024-05-31T00:00:00,,5361,James McMurdock,James McMurdock MP,M,8,Independent,Ind
+4296,South Cambridgeshire,2024-05-31T00:00:00,,5078,Pippa Heylings,Pippa Heylings MP,F,17,Liberal Democrat,LD
+4297,South Cotswolds,2024-05-31T00:00:00,,5352,Dr Roz Savage,Dr Roz Savage MP,F,17,Liberal Democrat,LD
+4298,South Derbyshire,2024-05-31T00:00:00,,5150,Samantha Niblett,Samantha Niblett MP,F,15,Labour,Lab
+4299,South Devon,2024-05-31T00:00:00,,5216,Caroline Voaden,Caroline Voaden MP,F,17,Liberal Democrat,LD
+4300,South Dorset,2024-05-31T00:00:00,,5217,Lloyd Hatton,Lloyd Hatton MP,M,15,Labour,Lab
+4435,South Down,2024-05-31T00:00:00,,4636,Chris Hazzard,Chris Hazzard MP,M,30,Sinn Féin,SF
+4301,South East Cornwall,2024-05-31T00:00:00,,5353,Anna Gelderd,Anna Gelderd MP,F,15,Labour,Lab
+4302,South Holland and The Deepings,2024-05-31T00:00:00,,350,Sir John Hayes,Rt Hon Sir John Hayes MP,M,4,Conservative,Con
+4303,South Leicestershire,2024-05-31T00:00:00,,4439,Alberto Costa,Alberto Costa MP,M,4,Conservative,Con
+4304,South Norfolk,2024-05-31T00:00:00,,5205,Ben Goldsborough,Ben Goldsborough MP,M,15,Labour,Lab
+4305,South Northamptonshire,2024-05-31T00:00:00,,5355,Sarah Bool,Sarah Bool MP,F,4,Conservative,Con
+4306,South Ribble,2024-05-31T00:00:00,,5074,Mr Paul Foster,Mr Paul Foster MP,M,15,Labour,Lab
+4307,South Shields,2024-05-31T00:00:00,,4277,Emma Lewell,Emma Lewell MP,F,15,Labour,Lab
+4308,South Shropshire,2024-05-31T00:00:00,,4742,Stuart Anderson,Stuart Anderson MP,M,4,Conservative,Con
+4309,South Suffolk,2024-05-31T00:00:00,,4519,James Cartlidge,James Cartlidge MP,M,4,Conservative,Con
+4310,South West Devon,2024-05-31T00:00:00,,5301,Rebecca Smith,Rebecca Smith MP,F,4,Conservative,Con
+4311,South West Hertfordshire,2024-05-31T00:00:00,,4804,Mr Gagan Mohindra,Mr Gagan Mohindra MP,M,4,Conservative,Con
+4312,South West Norfolk,2024-05-31T00:00:00,,5338,Terry Jermy,Terry Jermy MP,M,15,Labour,Lab
+4313,South West Wiltshire,2024-05-31T00:00:00,,1466,Dr Andrew Murrison,Rt Hon Dr Andrew Murrison MP,M,4,Conservative,Con
+4314,Southampton Itchen,2024-05-31T00:00:00,,5270,Darren Paffey,Darren Paffey MP,M,15,Labour,Lab
+4315,Southampton Test,2024-05-31T00:00:00,,5271,Satvir Kaur,Satvir Kaur MP,F,15,Labour,Lab
+4316,Southend East and Rochford,2024-05-31T00:00:00,,5097,Mr Bayo Alaba,Mr Bayo Alaba MP,M,15,Labour,Lab
+4317,Southend West and Leigh,2024-05-31T00:00:00,,5106,David Burton-Sampson,David Burton-Sampson MP,M,15,Labour,Lab
+4318,Southgate and Wood Green,2024-05-31T00:00:00,,4610,Bambos Charalambous,Bambos Charalambous MP,M,15,Labour,Lab
+4319,Southport,2024-05-31T00:00:00,,5052,Patrick Hurley,Patrick Hurley MP,M,15,Labour,Lab
+4320,Spelthorne,2024-05-31T00:00:00,,5332,Lincoln Jopp,Lincoln Jopp MP,M,4,Conservative,Con
+4321,Spen Valley,2024-05-31T00:00:00,,4923,Kim Leadbeater,Kim Leadbeater MP,F,15,Labour,Lab
+4322,St Albans,2024-05-31T00:00:00,,4769,Daisy Cooper,Daisy Cooper MP,F,17,Liberal Democrat,LD
+4323,St Austell and Newquay,2024-05-31T00:00:00,,5302,Noah Law,Noah Law MP,M,15,Labour,Lab
+4324,St Helens North,2024-05-31T00:00:00,,5092,David Baines,David Baines MP,M,15,Labour,Lab
+4325,St Helens South and Whiston,2024-05-31T00:00:00,,4457,Ms Marie Rimmer,Ms Marie Rimmer MP,F,15,Labour,Lab
+4326,St Ives,2024-05-31T00:00:00,,227,Andrew George,Andrew George MP,M,17,Liberal Democrat,LD
+4327,St Neots and Mid Cambridgeshire,2024-05-31T00:00:00,,5096,Ian Sollom,Ian Sollom MP,M,17,Liberal Democrat,LD
+4328,Stafford,2024-05-31T00:00:00,,5290,Leigh Ingham,Leigh Ingham MP,F,15,Labour,Lab
+4329,Staffordshire Moorlands,2024-05-31T00:00:00,,4110,Dame Karen Bradley,Rt Hon Dame Karen Bradley MP,F,4,Conservative,Con
+4330,Stalybridge and Hyde,2024-05-31T00:00:00,,4119,Jonathan Reynolds,Rt Hon Jonathan Reynolds MP,M,15,Labour (Co-op),Lab
+4331,Stevenage,2024-05-31T00:00:00,,5051,Kevin Bonavia,Kevin Bonavia MP,M,15,Labour,Lab
+4494,Stirling and Strathallan,2024-05-31T00:00:00,,5155,Chris Kane,Chris Kane MP,M,15,Labour,Lab
+4332,Stockport,2024-05-31T00:00:00,,4811,Navendu Mishra,Navendu Mishra MP,M,15,Labour,Lab
+4333,Stockton North,2024-05-31T00:00:00,,5116,Chris McDonald,Chris McDonald MP,M,15,Labour,Lab
+4334,Stockton West,2024-05-31T00:00:00,,4844,Matt Vickers,Matt Vickers MP,M,4,Conservative,Con
+4335,Stoke-on-Trent Central,2024-05-31T00:00:00,,4595,Gareth Snell,Gareth Snell MP,M,15,Labour (Co-op),Lab
+4336,Stoke-on-Trent North,2024-05-31T00:00:00,,5151,David Williams,David Williams MP,M,15,Labour,Lab
+4337,Stoke-on-Trent South,2024-05-31T00:00:00,,5334,Dr Allison Gardner,Dr Allison Gardner MP,F,15,Labour,Lab
+4338,"Stone, Great Wyrley and Penkridge",2024-05-31T00:00:00,,4108,Sir Gavin Williamson,Rt Hon Sir Gavin Williamson MP,M,4,Conservative,Con
+4339,Stourbridge,2024-05-31T00:00:00,,5293,Cat Eccles,Cat Eccles MP,F,15,Labour,Lab
+4436,Strangford,2024-05-31T00:00:00,,4131,Jim Shannon,Jim Shannon MP,M,7,Democratic Unionist Party,DUP
+4340,Stratford and Bow,2024-05-31T00:00:00,,5278,Uma Kumaran,Uma Kumaran MP,F,15,Labour,Lab
+4341,Stratford-on-Avon,2024-05-31T00:00:00,,5122,Manuela Perteghella,Manuela Perteghella MP,F,17,Liberal Democrat,LD
+4342,Streatham and Croydon North,2024-05-31T00:00:00,,4268,Steve Reed,Rt Hon Steve Reed MP,M,15,Labour (Co-op),Lab
+4343,Stretford and Urmston,2024-05-31T00:00:00,,4979,Andrew Western,Andrew Western MP,M,15,Labour,Lab
+4344,Stroud,2024-05-31T00:00:00,,5030,Dr Simon Opher,Dr Simon Opher MP,M,15,Labour,Lab
+4345,Suffolk Coastal,2024-05-31T00:00:00,,5160,Jenny Riddell-Carpenter,Jenny Riddell-Carpenter MP,F,15,Labour,Lab
+4346,Sunderland Central,2024-05-31T00:00:00,,5028,Lewis Atkinson,Lewis Atkinson MP,M,15,Labour,Lab
+4347,Surrey Heath,2024-05-31T00:00:00,,5288,Dr Al Pinkerton,Dr Al Pinkerton MP,M,17,Liberal Democrat,LD
+4348,Sussex Weald,2024-05-31T00:00:00,,4460,Ms Nusrat Ghani,Ms Nusrat Ghani MP,F,4,Conservative,Con
+4349,Sutton and Cheam,2024-05-31T00:00:00,,5103,Luke Taylor,Luke Taylor MP,M,17,Liberal Democrat,LD
+4350,Sutton Coldfield,2024-05-31T00:00:00,,1211,Sir Andrew Mitchell,Rt Hon Sir Andrew Mitchell MP,M,4,Conservative,Con
+4523,Swansea West,2024-05-31T00:00:00,,5069,Torsten Bell,Torsten Bell MP,M,15,Labour,Lab
+4351,Swindon North,2024-05-31T00:00:00,,5035,Will Stone,Will Stone MP,M,15,Labour,Lab
+4352,Swindon South,2024-05-31T00:00:00,,4038,Heidi Alexander,Rt Hon Heidi Alexander MP,F,15,Labour,Lab
+4353,Tamworth,2024-05-31T00:00:00,,5001,Sarah Edwards,Sarah Edwards MP,F,15,Labour,Lab
+4354,Tatton,2024-05-31T00:00:00,,4084,Esther McVey,Rt Hon Esther McVey MP,F,4,Conservative,Con
+4355,Taunton and Wellington,2024-05-31T00:00:00,,5250,Gideon Amos,Gideon Amos MP,M,17,Liberal Democrat,LD
+4356,Telford,2024-05-31T00:00:00,,5041,Shaun Davies,Shaun Davies MP,M,15,Labour,Lab
+4357,Tewkesbury,2024-05-31T00:00:00,,5354,Cameron Thomas,Cameron Thomas MP,M,17,Liberal Democrat,LD
+4358,The Wrekin,2024-05-31T00:00:00,,1576,Mark Pritchard,Rt Hon Mark Pritchard MP,M,4,Conservative,Con
+4359,Thirsk and Malton,2024-05-31T00:00:00,,4474,Kevin Hollinrake,Kevin Hollinrake MP,M,4,Conservative,Con
+4360,Thornbury and Yate,2024-05-31T00:00:00,,5140,Claire Young,Claire Young MP,F,17,Liberal Democrat,LD
+4361,Thurrock,2024-05-31T00:00:00,,5056,Jen Craft,Jen Craft MP,F,15,Labour,Lab
+4362,Tipton and Wednesbury,2024-05-31T00:00:00,,5048,Antonia Bance,Antonia Bance MP,F,15,Labour,Lab
+4363,Tiverton and Minehead,2024-05-31T00:00:00,,5252,Rachel Gilmour,Rachel Gilmour MP,F,17,Liberal Democrat,LD
+4364,Tonbridge,2024-05-31T00:00:00,,4462,Tom Tugendhat,Rt Hon Tom Tugendhat MP,M,4,Conservative,Con
+4365,Tooting,2024-05-31T00:00:00,,4573,Dr Rosena Allin-Khan,Dr Rosena Allin-Khan MP,F,15,Labour,Lab
+4366,Torbay,2024-05-31T00:00:00,,5066,Steve Darling,Steve Darling MP,M,17,Liberal Democrat,LD
+4524,Torfaen,2024-05-31T00:00:00,,4479,Nick Thomas-Symonds,Rt Hon Nick Thomas-Symonds MP,M,15,Labour,Lab
+4367,Torridge and Tavistock,2024-05-31T00:00:00,,1508,Sir Geoffrey Cox,Rt Hon Sir Geoffrey Cox KC MP,M,4,Conservative,Con
+4368,Tottenham,2024-05-31T00:00:00,,206,Mr David Lammy,Rt Hon David Lammy MP,M,15,Labour,Lab
+4369,Truro and Falmouth,2024-05-31T00:00:00,,5279,Jayne Kirkham,Jayne Kirkham MP,F,15,Labour (Co-op),Lab
+4370,Tunbridge Wells,2024-05-31T00:00:00,,5219,Mike Martin,Mike Martin MP,M,17,Liberal Democrat,LD
+4371,Twickenham,2024-05-31T00:00:00,,4776,Munira Wilson,Munira Wilson MP,F,17,Liberal Democrat,LD
+4372,Tynemouth,2024-05-31T00:00:00,,529,Sir Alan Campbell,Rt Hon Sir Alan Campbell MP,M,15,Labour,Lab
+4437,Upper Bann,2024-05-31T00:00:00,,4857,Carla Lockhart,Carla Lockhart MP,F,7,Democratic Unionist Party,DUP
+4373,Uxbridge and South Ruislip,2024-05-31T00:00:00,,5339,Danny Beales,Danny Beales MP,M,15,Labour,Lab
+4525,Vale of Glamorgan,2024-05-31T00:00:00,,5039,Kanishka Narayan,Kanishka Narayan MP,M,15,Labour,Lab
+4374,Vauxhall and Camberwell Green,2024-05-31T00:00:00,,4870,Florence Eshalomi,Florence Eshalomi MP,F,15,Labour (Co-op),Lab
+4375,Wakefield and Rothwell,2024-05-31T00:00:00,,4943,Simon Lightwood,Simon Lightwood MP,M,15,Labour (Co-op),Lab
+4376,Wallasey,2024-05-31T00:00:00,,491,Dame Angela Eagle,Dame Angela Eagle MP,F,15,Labour,Lab
+4377,Walsall and Bloxwich,2024-05-31T00:00:00,,4076,Valerie Vaz,Rt Hon Valerie Vaz MP,F,15,Labour,Lab
+4378,Walthamstow,2024-05-31T00:00:00,,4088,Ms Stella Creasy,Ms Stella Creasy MP,F,15,Labour (Co-op),Lab
+4379,Warrington North,2024-05-31T00:00:00,,4799,Charlotte Nichols,Charlotte Nichols MP,F,15,Labour,Lab
+4380,Warrington South,2024-05-31T00:00:00,,5154,Sarah Hall,Sarah Hall MP,F,15,Labour (Co-op),Lab
+4381,Warwick and Leamington,2024-05-31T00:00:00,,4617,Matt Western,Matt Western MP,M,15,Labour,Lab
+4382,Washington and Gateshead South,2024-05-31T00:00:00,,1521,Mrs Sharon Hodgson,Mrs Sharon Hodgson MP,F,15,Labour,Lab
+4383,Watford,2024-05-31T00:00:00,,5130,Matt Turmaine,Matt Turmaine MP,M,15,Labour,Lab
+4384,Waveney Valley,2024-05-31T00:00:00,,5320,Adrian Ramsay,Adrian Ramsay MP,M,44,Green Party,Green
+4385,Weald of Kent,2024-05-31T00:00:00,,5285,Katie Lam,Katie Lam MP,F,4,Conservative,Con
+4386,Wellingborough and Rushden,2024-05-31T00:00:00,,5011,Gen Kitchen,Gen Kitchen MP,F,15,Labour,Lab
+4387,Wells and Mendip Hills,2024-05-31T00:00:00,,4089,Tessa Munt,Tessa Munt MP,F,17,Liberal Democrat,LD
+4388,Welwyn Hatfield,2024-05-31T00:00:00,,5061,Andrew Lewin,Andrew Lewin MP,M,15,Labour,Lab
+4448,West Aberdeenshire and Kincardine,2024-05-31T00:00:00,,4601,Andrew Bowie,Andrew Bowie MP,M,4,Conservative,Con
+4389,West Bromwich,2024-05-31T00:00:00,,5088,Sarah Coombes,Sarah Coombes MP,F,15,Labour,Lab
+4390,West Dorset,2024-05-31T00:00:00,,5326,Edward Morello,Edward Morello MP,M,17,Liberal Democrat,LD
+4495,West Dunbartonshire,2024-05-31T00:00:00,,5057,Douglas McAllister,Douglas McAllister MP,M,15,Labour,Lab
+4391,West Ham and Beckton,2024-05-31T00:00:00,,5211,James Asser,James Asser MP,M,15,Labour,Lab
+4392,West Lancashire,2024-05-31T00:00:00,,4981,Ashley Dalton,Ashley Dalton MP,F,15,Labour,Lab
+4393,West Suffolk,2024-05-31T00:00:00,,5062,Nick Timothy,Nick Timothy MP,M,4,Conservative,Con
+4438,West Tyrone,2024-05-31T00:00:00,,4697,Órfhlaith Begley,Órfhlaith Begley MP,F,30,Sinn Féin,SF
+4394,West Worcestershire,2024-05-31T00:00:00,,4107,Dame Harriett Baldwin,Dame Harriett Baldwin MP,F,4,Conservative,Con
+4395,Westmorland and Lonsdale,2024-05-31T00:00:00,,1591,Tim Farron,Tim Farron MP,M,17,Liberal Democrat,LD
+4396,Weston-super-Mare,2024-05-31T00:00:00,,5172,Dan Aldridge,Dan Aldridge MP,M,15,Labour,Lab
+4397,Wetherby and Easingwold,2024-05-31T00:00:00,,3997,Sir Alec Shelbrooke,Rt Hon Sir Alec Shelbrooke MP,M,4,Conservative,Con
+4398,Whitehaven and Workington,2024-05-31T00:00:00,,5033,Josh MacAlister,Josh MacAlister MP,M,15,Labour,Lab
+4399,Widnes and Halewood,2024-05-31T00:00:00,,429,Derek Twigg,Derek Twigg MP,M,15,Labour,Lab
+4400,Wigan,2024-05-31T00:00:00,,4082,Lisa Nandy,Rt Hon Lisa Nandy MP,F,15,Labour,Lab
+4401,Wimbledon,2024-05-31T00:00:00,,5321,Mr Paul Kohler,Mr Paul Kohler MP,M,17,Liberal Democrat,LD
+4402,Winchester,2024-05-31T00:00:00,,5304,Dr Danny Chambers,Dr Danny Chambers MP,M,17,Liberal Democrat,LD
+4403,Windsor,2024-05-31T00:00:00,,5340,Jack Rankin,Jack Rankin MP,M,4,Conservative,Con
+4404,Wirral West,2024-05-31T00:00:00,,5162,Matthew Patrick,Matthew Patrick MP,M,15,Labour,Lab
+4405,Witham,2024-05-31T00:00:00,,4066,Priti Patel,Rt Hon Priti Patel MP,F,4,Conservative,Con
+4406,Witney,2024-05-31T00:00:00,,5325,Charlie Maynard,Charlie Maynard MP,M,17,Liberal Democrat,LD
+4407,Woking,2024-05-31T00:00:00,,5322,Mr Will Forster,Mr Will Forster MP,M,17,Liberal Democrat,LD
+4408,Wokingham,2024-05-31T00:00:00,,5207,Clive Jones,Clive Jones MP,M,17,Liberal Democrat,LD
+4409,Wolverhampton North East,2024-05-31T00:00:00,,5152,Sureena Brackenridge,Sureena Brackenridge MP,F,15,Labour,Lab
+4410,Wolverhampton South East,2024-05-31T00:00:00,,1587,Pat McFadden,Rt Hon Pat McFadden MP,M,15,Labour,Lab
+4411,Wolverhampton West,2024-05-31T00:00:00,,5230,Warinder Juss,Warinder Juss,M,15,Labour,Lab
+4412,Worcester,2024-05-31T00:00:00,,5087,Tom Collins,Tom Collins MP,M,15,Labour,Lab
+4413,Worsley and Eccles,2024-05-31T00:00:00,,5242,Michael Wheeler,Michael Wheeler MP,M,15,Labour,Lab
+4414,Worthing West,2024-05-31T00:00:00,,5307,Dr Beccy Cooper,Dr Beccy Cooper MP,F,15,Labour,Lab
+4526,Wrexham,2024-05-31T00:00:00,,5046,Andrew Ranger,Andrew Ranger MP,M,15,Labour,Lab
+4415,Wycombe,2024-05-31T00:00:00,,4077,Emma Reynolds,Rt Hon Emma Reynolds MP,F,15,Labour,Lab
+4416,Wyre Forest,2024-05-31T00:00:00,,4074,Mark Garnier,Mark Garnier MP,M,4,Conservative,Con
+4417,Wythenshawe and Sale East,2024-05-31T00:00:00,,4316,Mike Kane,Mike Kane MP,M,15,Labour,Lab
+4418,Yeovil,2024-05-31T00:00:00,,5191,Adam Dance,Adam Dance MP,M,17,Liberal Democrat,LD
+4527,Ynys Môn,2024-05-31T00:00:00,,5085,Llinos Medi,Llinos Medi MP,F,22,Plaid Cymru,PC
+4419,York Central,2024-05-31T00:00:00,,4471,Rachael Maskell,Rachael Maskell MP,F,15,Labour (Co-op),Lab
+4420,York Outer,2024-05-31T00:00:00,,5199,Mr Luke Charters,Mr Luke Charters MP,M,15,Labour,Lab

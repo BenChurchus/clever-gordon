@@ -1,0 +1,25 @@
+# Copy this file to ~/.dbt/profiles.yml and update with your credentials
+# DO NOT commit actual credentials to version control
+
+data_architecture:
+  target: dev
+  outputs:
+    dev:
+      type: postgres  # or snowflake, bigquery, redshift, etc.
+      host: localhost
+      user: your_username
+      password: your_password
+      port: 5432
+      dbname: your_database
+      schema: dbt_dev
+      threads: 4
+
+    prod:
+      type: postgres
+      host: prod-host
+      user: "{{ env_var('DBT_USER') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      port: 5432
+      dbname: production_db
+      schema: dbt_prod
+      threads: 8

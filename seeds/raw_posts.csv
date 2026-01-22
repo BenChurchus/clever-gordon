@@ -1,0 +1,60 @@
+post_id,post_name,post_type,hansard_name,cabinet_rank,department_id,holder_member_id,holder_name,holder_party,start_date
+1267,Prime Minister and First Lord of the Treasury,Government,The Prime Minister,,,4514,Sir Keir Starmer,Labour,2024-07-05T00:00:00
+1244,Deputy Prime Minister,Government,Deputy Prime Minister,,,206,Mr David Lammy,Labour,2025-09-05T00:00:00
+1213,"Secretary of State for Housing, Communities and Local Government",Government,"The Secretary of State for Housing, Communities and Local Government",,,4268,Steve Reed,Labour (Co-op),2025-09-05T00:00:00
+34,Chancellor of the Exchequer,Government,The Chancellor of the Exchequer,,,4031,Rachel Reeves,Labour,2024-07-05T00:00:00
+1306,Minister for Intergovernmental Relations,Government,Minister for Intergovernmental Relations,,,4621,Darren Jones,Labour,2025-09-06T00:00:00
+1189,Chancellor of the Duchy of Lancaster,Government,Chancellor of the Duchy of Lancaster,,,4621,Darren Jones,Labour,2025-09-05T00:00:00
+1245,Foreign Secretary,Government,"Foreign Secretary, Foreign, Commonwealth and Development Office",,,420,Yvette Cooper,Labour,2025-09-05T00:00:00
+74,Home Secretary,Government,The Secretary of State for the Home Department,,,3914,Shabana Mahmood,Labour,2025-09-05T00:00:00
+691,Secretary of State for Defence,Government,The Secretary of State for Defence,,,400,John Healey,Labour,2024-07-05T00:00:00
+718,Lord Chancellor and Secretary of State for Justice,Government,The Lord Chancellor and Secretary of State for Justice ,,,206,Mr David Lammy,Labour,2025-09-05T00:00:00
+1210,Secretary of State for Health and Social Care,Government,Secretary of State for Health and Social Care,,,4504,Wes Streeting,Labour,2024-07-05T00:00:00
+829,Secretary of State for Education,Government,The Secretary of State for Education,,,4046,Bridget Phillipson,Labour,2024-07-05T00:00:00
+1299,Minister for Women and Equalities,Government,Minister for Women and Equalities,,,4046,Bridget Phillipson,Labour,2024-07-08T00:00:00
+1274,Secretary of State for Energy Security and Net Zero,Government,The Secretary of State for Energy Security and Net Zero,,,1510,Ed Miliband,Labour,2024-07-05T00:00:00
+744,Secretary of State for Work and Pensions,Government,The Secretary of State for Work and Pensions,,,1587,Pat McFadden,Labour,2025-09-05T00:00:00
+1286,Secretary of State for Business and Trade,Government,Secretary of State for Business and Trade,,,4505,Peter Kyle,Labour,2025-09-05T00:00:00
+1288,President of the Board of Trade,Government,President of the Board of Trade,,,4505,Peter Kyle,Labour,2025-09-05T00:00:00
+1275,"Secretary of State for Science, Innovation and Technology",Government,"The Secretary of State for Science, Innovation and Technology",,,4026,Liz Kendall,Labour,2025-09-05T00:00:00
+689,"Secretary of State for Culture, Media and Sport",Government,"The Secretary of State for Culture, Media and Sport",,,4082,Lisa Nandy,Labour,2024-07-05T00:00:00
+704,"Secretary of State for Environment, Food and Rural Affairs",Government,"The Secretary of State for Environment, Food and Rural Affairs",,,4077,Emma Reynolds,Labour,2025-09-05T00:00:00
+739,Secretary of State for Transport,Government,The Secretary of State for Transport,,,4038,Heidi Alexander,Labour,2024-11-29T00:00:00
+721,Secretary of State for Northern Ireland,Government,The Secretary of State for Northern Ireland,,,413,Hilary Benn,Labour,2024-07-05T00:00:00
+726,Secretary of State for Scotland,Government,The Secretary of State for Scotland,,,632,Mr Douglas Alexander,Labour (Co-op),2025-09-05T00:00:00
+743,Secretary of State for Wales,Government,The Secretary of State for Wales,,,4425,Jo Stevens,Labour,2024-07-05T00:00:00
+1142,Lord President of the Council and Leader of the House of Commons,Government,Lord President of the Council and Leader of the House of Commons,,,529,Sir Alan Campbell,Labour,2025-09-05T00:00:00
+1137,Leader of the House of Lords and Lord Privy Seal,Government,Leader of the House of Lords and Lord Privy Seal,,,4170,Baroness Smith of Basildon,Labour,2024-07-05T00:00:00
+523,Parliamentary Secretary to the Treasury (Chief Whip),Government,The Parliamentary Secretary to the Treasury,,,4119,Jonathan Reynolds,Labour (Co-op),2025-09-05T00:00:00
+1307,Minister of State (Chief Secretary to the Prime Minister),Government,Minister of State (Chief Secretary to the Prime Minister),,,4621,Darren Jones,Labour,2025-09-01T00:00:00
+36,Chief Secretary to the Treasury,Government,The Chief Secretary to the Treasury,,,4797,James Murray,Labour (Co-op),2025-09-01T00:00:00
+22,Attorney General,Government,The Attorney-General,,,5365,Lord Hermer,Labour,2024-07-05T00:00:00
+1108,Minister without Portfolio (Cabinet Office),Government,Minister without Portfolio ,,,4449,Anna Turley,Labour (Co-op),2025-09-06T00:00:00
+1302,Minister of State (Development),Government,Minister of State (Development),,,3972,Baroness Chapman of Darlington,Labour,2025-02-28T00:00:00
+4,Leader of HM Official Opposition,Opposition,Leader of HM Official Opposition,,,4597,Mrs Kemi Badenoch,Conservative,2024-11-02T00:00:00
+17,Shadow Minister without Portfolio,Opposition,Shadow Minister without Portfolio,,,4474,Kevin Hollinrake,Conservative,2025-07-22T00:00:00
+1643,Shadow Chancellor of the Duchy of Lancaster,Opposition,Shadow Chancellor of the Duchy of Lancaster,,,4613,Alex Burghart,Conservative,2024-11-05T00:00:00
+1737,Shadow Minister (Policy Renewal and Development),Opposition,Shadow Minister (Policy Renewal and Development),,,4679,Neil O'Brien,Conservative,2025-07-22T00:00:00
+12,Shadow Chancellor of the Exchequer,Opposition,Shadow Chancellor of the Exchequer,,,3935,Sir Mel Stride,Conservative,2024-11-04T00:00:00
+13,Shadow Chief Secretary to the Treasury,Opposition,Shadow Chief Secretary to the Treasury,,,3912,Richard Fuller,Conservative,2024-11-05T00:00:00
+1605,"Shadow Secretary of State for Foreign, Commonwealth and Development Affairs",Opposition,"Shadow Secretary of State for Foreign, Commonwealth and Development Affairs",,,4066,Priti Patel,Conservative,2024-11-04T00:00:00
+1171,Shadow Home Secretary,Opposition,Shadow Home Secretary,,,4503,Chris Philp,Conservative,2024-11-05T00:00:00
+859,Shadow Secretary of State for Defence,Opposition,Shadow Secretary of State for Defence,,,4519,James Cartlidge,Conservative,2024-07-08T00:00:00
+864,Shadow Secretary of State for Education,Opposition,Shadow Secretary of State for Education,,,4780,Laura Trott,Conservative,2024-11-04T00:00:00
+1606,Shadow Secretary of State for Justice,Opposition,Shadow Secretary of State for Justice,,,5062,Nick Timothy,Conservative,2026-01-15T00:00:00
+1641,"Shadow Secretary of State for Science, Innovation and Technology",Opposition,"Shadow Secretary of State for Science, Innovation and Technology",,,4647,Julia Lopez,Conservative,2025-07-22T00:00:00
+1735,"Shadow Secretary of State for Housing, Communities and Local Government",Opposition,"Shadow Secretary of State for Housing, Communities and Local Government",,,4366,Sir James Cleverly,Conservative,2025-07-22T00:00:00
+1412,Shadow Secretary of State for Health and Social Care,Opposition,Shadow Secretary of State for Health and Social Care,,,4032,Stuart Andrew,Conservative,2025-07-22T00:00:00
+1642,Shadow Secretary of State for Business and Trade,Opposition,Shadow Secretary of State for Business and Trade,,,4874,Andrew Griffith,Conservative,2024-11-05T00:00:00
+866,Shadow Secretary of State for Work and Pensions,Opposition,Shadow Secretary of State for Work and Pensions,,,4527,Helen Whately,Conservative,2024-11-05T00:00:00
+869,"Shadow Secretary of State for Environment, Food and Rural Affairs",Opposition,"Shadow Secretary of State for Environment, Food and Rural Affairs",,,4399,Victoria Atkins,Conservative,2024-11-05T00:00:00
+1666,Shadow Secretary of State for Energy Security and Net Zero,Opposition,Shadow Secretary of State for Energy Security and Net Zero,,,4806,Claire Coutinho,Conservative,2024-07-08T00:00:00
+1186,"Shadow Secretary of State for Culture, Media and Sport",Opposition,"Shadow Secretary of State for Culture, Media and Sport",,,4407,Nigel Huddleston,Conservative,2025-07-22T00:00:00
+868,Shadow Secretary of State for Transport,Opposition,Shadow Secretary of State for Transport,,,4813,Mr Richard Holden,Conservative,2025-07-22T00:00:00
+875,Shadow Secretary of State for Wales,Opposition,Shadow Secretary of State for Wales,,,4513,Mims Davies,Conservative,2024-11-05T00:00:00
+874,Shadow Secretary of State for Scotland,Opposition,Shadow Secretary of State for Scotland,,,4601,Andrew Bowie,Conservative,2024-11-05T00:00:00
+873,Shadow Secretary of State for Northern Ireland,Opposition,Shadow Secretary of State for Northern Ireland,,,4613,Alex Burghart,Conservative,2024-07-08T00:00:00
+14,Shadow Leader of the House of Commons,Opposition,Shadow Leader of the House of Commons,,,3991,Jesse Norman,Conservative,2024-11-05T00:00:00
+899,Shadow Leader of the House of Lords,Opposition,Shadow Leader of the House of Lords,,,4200,Lord True,Conservative,2024-07-08T00:00:00
+1178,Opposition Chief Whip (Commons),Opposition,Opposition Chief Whip (Commons),,,3948,Rebecca Harris,Conservative,2024-11-03T00:00:00
+954,Shadow Chief Whip (Lords),Opposition,Shadow Chief Whip (Lords),,,4311,Baroness Williams of Trafford,Conservative,2024-07-08T00:00:00

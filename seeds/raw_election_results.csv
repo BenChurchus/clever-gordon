@@ -1,0 +1,651 @@
+constituency_id,constituency_name,election_id,election_date,election_title,electorate,turnout,majority,result_type,is_notional,winner_name,winner_votes,winner_vote_share,winner_party_id,winner_party_name
+4496,Aberafan Maesteg,422,2024-07-04T00:00:00,2024 General Election,72580,35755,10354,Lab Hold,False,Stephen Kinnock,17838,0.4988952594042792,15,Labour
+4449,Aberdeen North,422,2024-07-04T00:00:00,2024 General Election,75925,42095,1760,SNP Hold,False,Kirsty Blackman,14533,0.3452429029575959,29,Scottish National Party
+4450,Aberdeen South,422,2024-07-04T00:00:00,2024 General Election,77328,46345,3758,SNP Hold,False,Stephen Flynn,15213,0.3282554752400475,29,Scottish National Party
+4451,Aberdeenshire North and Moray East,422,2024-07-04T00:00:00,2024 General Election,70058,38188,942,SNP Gain,False,Seamus Logan,13455,0.3523358122970567,29,Scottish National Party
+4452,Airdrie and Shotts,422,2024-07-04T00:00:00,2024 General Election,70199,36666,7547,Lab Gain,False,Kenneth Stevenson,18871,0.5146729940544373,15,Labour
+3878,Aldershot,422,2024-07-04T00:00:00,2024 General Election,78553,48544,5683,Lab Gain,False,Alex Baker,19764,0.4071357943309163,15,Labour
+3879,Aldridge-Brownhills,422,2024-07-04T00:00:00,2024 General Election,70268,40912,4294,Con Hold,False,Wendy Morton,15901,0.3886634728197106,4,Conservative
+4453,Alloa and Grangemouth,422,2024-07-04T00:00:00,2024 General Election,70680,41201,6122,Lab Gain,False,Brian Leishman,18039,0.4378291789034247,15,Labour
+3880,Altrincham and Sale West,422,2024-07-04T00:00:00,2024 General Election,74025,51452,4174,Lab Gain,False,Connor Rand,20798,0.4042214102464433,15,Labour
+4497,Alyn and Deeside,422,2024-07-04T00:00:00,2024 General Election,75790,43392,8794,Lab Hold,False,Mark Tami,18395,0.4239260693215339,15,Labour
+3881,Amber Valley,422,2024-07-04T00:00:00,2024 General Election,71546,42531,3554,Lab Gain,False,Linsey Farnsworth,15746,0.3702240718534716,15,Labour
+4454,Angus and Perthshire Glens,422,2024-07-04T00:00:00,2024 General Election,76668,47348,4870,SNP Hold,False,Dave Doogan,19142,0.4042831798597618,29,Scottish National Party
+4455,Arbroath and Broughty Ferry,422,2024-07-04T00:00:00,2024 General Election,76149,44117,859,SNP Hold,False,Stephen Gethins,15581,0.353174513226194,29,Scottish National Party
+4456,"Argyll, Bute and South Lochaber",422,2024-07-04T00:00:00,2024 General Election,71756,44862,6232,SNP Hold,False,Brendan O'Hara,15582,0.3473318175738933,29,Scottish National Party
+3882,Arundel and South Downs,422,2024-07-04T00:00:00,2024 General Election,77969,54740,12134,Con Hold,False,Andrew Griffith,22001,0.401918158567775,4,Conservative
+3883,Ashfield,422,2024-07-04T00:00:00,2024 General Election,68929,39882,5508,RUK Gain,False,Lee Anderson,17062,0.4278120455343263,1036,Reform UK
+3884,Ashford,422,2024-07-04T00:00:00,2024 General Election,76233,46975,1779,Lab Gain,False,Sojan Joseph,15262,0.3248962213943587,15,Labour
+3885,Ashton-under-Lyne,422,2024-07-04T00:00:00,2024 General Election,71002,35461,6791,Lab Hold,False,Angela Rayner,15575,0.4392149121570176,15,Labour
+3886,Aylesbury,422,2024-07-04T00:00:00,2024 General Election,79169,49940,630,Lab Gain,False,Laura Kyrke-Smith,15081,0.3019823788546255,15,Labour
+4439,"Ayr, Carrick and Cumnock",422,2024-07-04T00:00:00,2024 General Election,70340,40936,4154,Lab Gain,False,Elaine Stewart,14930,0.3647156537033418,15,Labour
+3887,Banbury,422,2024-07-04T00:00:00,2024 General Election,73250,48178,3256,Lab Gain,False,Sean Woodcock,18468,0.3833284901822409,15,Labour
+4498,Bangor Aberconwy,422,2024-07-04T00:00:00,2024 General Election,70527,41660,4896,Lab Gain,False,Claire Hughes,14008,0.3362457993278925,15,Labour
+3888,Barking,422,2024-07-04T00:00:00,2024 General Election,79822,36477,11054,Lab Hold,False,Nesil Caliskan,16227,0.4448556624722428,15,Labour
+3889,Barnsley North,422,2024-07-04T00:00:00,2024 General Election,78274,36894,7811,Lab Hold,False,Dan Jarvis,18610,0.5044180625575975,15,Labour
+3890,Barnsley South,422,2024-07-04T00:00:00,2024 General Election,75853,35082,4748,Lab Hold,False,Stephanie Peacock,16399,0.4674476939741178,15,Labour
+3891,Barrow and Furness,422,2024-07-04T00:00:00,2024 General Election,74980,42221,5324,Lab Gain,False,Michelle Scrogham,18537,0.4390469197792568,15,Labour
+3892,Basildon and Billericay,422,2024-07-04T00:00:00,2024 General Election,76873,42124,20,Con Hold,False,Richard Holden,12905,0.3063574209476783,4,Conservative
+3893,Basingstoke,422,2024-07-04T00:00:00,2024 General Election,78487,48989,6484,Lab Gain,False,Luke Murphy,20922,0.4270754659209211,15,Labour
+3894,Bassetlaw,422,2024-07-04T00:00:00,2024 General Election,78161,44878,5768,Lab Gain,False,Jo White,18476,0.4116939257542671,15,Labour
+3895,Bath,422,2024-07-04T00:00:00,2024 General Election,69662,48130,11218,LD Hold,False,Wera Hobhouse,19883,0.4131103261998753,17,Liberal Democrat
+4457,Bathgate and Linlithgow,422,2024-07-04T00:00:00,2024 General Election,72185,42065,8323,Lab Gain,False,Kirsteen Sullivan,19774,0.4700820159277309,15,Labour
+3896,Battersea,422,2024-07-04T00:00:00,2024 General Election,72827,47082,12039,Lab Hold,False,Marsha De Cordova,22983,0.4881483369440551,15,Labour
+3897,Beaconsfield,422,2024-07-04T00:00:00,2024 General Election,72751,47726,5455,Con Hold,False,Joy Morrissey,18494,0.387503666764447,4,Conservative
+3898,Beckenham and Penge,422,2024-07-04T00:00:00,2024 General Election,77198,52222,12905,Lab Hold,False,Liam Conlon,25753,0.4931446516793688,15,Labour
+3899,Bedford,422,2024-07-04T00:00:00,2024 General Election,72478,40659,9430,Lab Hold,False,Mohammad Yasin,18342,0.451117833689958,15,Labour
+4421,Belfast East,422,2024-07-04T00:00:00,2024 General Election,72917,42706,2676,DUP Hold,False,Gavin Robinson,19894,0.4658361822694703,7,Democratic Unionist Party
+4422,Belfast North,422,2024-07-04T00:00:00,2024 General Election,74240,40452,5612,SF Hold,False,John Finucane,17674,0.4369128844062098,30,Sinn Féin
+4423,Belfast South and Mid Down,422,2024-07-04T00:00:00,2024 General Election,74749,43491,12506,SDLP Hold,False,Claire Hanna,21345,0.4907911981789336,31,Social Democratic & Labour Party
+4424,Belfast West,422,2024-07-04T00:00:00,2024 General Election,75346,39743,15961,SF Hold,False,Paul Maskey,21009,0.5286213924464686,30,Sinn Féin
+3900,Bermondsey and Old Southwark,422,2024-07-04T00:00:00,2024 General Election,69482,37603,7787,Lab Hold,False,Neil Coyle,16857,0.4482887003696514,15,Labour
+4440,"Berwickshire, Roxburgh and Selkirk",422,2024-07-04T00:00:00,2024 General Election,76438,46558,6599,Con Hold,False,John Lamont,18872,0.405343872159457,4,Conservative
+3901,Bethnal Green and Stepney,422,2024-07-04T00:00:00,2024 General Election,81439,46647,1689,Lab Hold,False,Rushanara Ali,15896,0.3407721825626514,15,Labour
+3902,Beverley and Holderness,422,2024-07-04T00:00:00,2024 General Election,71994,44897,124,Con Hold,False,Graham Stuart,15501,0.3452569213978662,4,Conservative
+3903,Bexhill and Battle,422,2024-07-04T00:00:00,2024 General Election,72198,47750,2657,Con Hold,False,Kieran Mullan,16186,0.3389738219895288,4,Conservative
+3904,Bexleyheath and Crayford,422,2024-07-04T00:00:00,2024 General Election,70297,43461,2114,Lab Gain,False,Daniel Francis,15717,0.3616345689238628,15,Labour
+3905,Bicester and Woodstock,422,2024-07-04T00:00:00,2024 General Election,74353,50219,4958,LD Gain,False,Calum Miller,19419,0.3866863139449213,17,Liberal Democrat
+3906,Birkenhead,422,2024-07-04T00:00:00,2024 General Election,78091,43134,13798,Lab Hold,False,Alison McGovern,22468,0.5208883943061158,15,Labour
+3907,Birmingham Edgbaston,422,2024-07-04T00:00:00,2024 General Election,71787,37428,8368,Lab Hold,False,Preet Gill,16599,0.4434915036870792,15,Labour
+3908,Birmingham Erdington,422,2024-07-04T00:00:00,2024 General Election,77463,34137,7019,Lab Hold,False,Paulette Hamilton,14774,0.4327855406157542,15,Labour
+3909,Birmingham Hall Green and Moseley,422,2024-07-04T00:00:00,2024 General Election,76936,41606,5656,Lab Hold,False,Tahir Ali,12798,0.3075998654040283,15,Labour
+3910,Birmingham Hodge Hill and Solihull North,422,2024-07-04T00:00:00,2024 General Election,77737,34136,1566,Lab Hold,False,Liam Byrne,10655,0.3121338176704945,15,Labour
+3911,Birmingham Ladywood,422,2024-07-04T00:00:00,2024 General Election,83693,36579,3421,Lab Hold,False,Shabana Mahmood,15558,0.4253260067251702,15,Labour
+3912,Birmingham Northfield,422,2024-07-04T00:00:00,2024 General Election,74048,37652,5389,Lab Gain,False,Laurence Turner,14929,0.3964995219377457,15,Labour
+3913,Birmingham Perry Barr,422,2024-07-04T00:00:00,2024 General Election,76350,37476,507,Ind Gain,False,Ayoub Khan,13303,0.3549738499306223,8,Independent
+3914,Birmingham Selly Oak,422,2024-07-04T00:00:00,2024 General Election,75678,38423,11537,Lab Hold,False,Al Carns,17371,0.4520990032012076,15,Labour
+3915,Birmingham Yardley,422,2024-07-04T00:00:00,2024 General Election,73203,36144,693,Lab Hold,False,Jess Phillips,11275,0.3119466578131917,15,Labour
+3916,Bishop Auckland,422,2024-07-04T00:00:00,2024 General Election,70745,40427,6672,Lab Gain,False,Sam Rushworth,17036,0.4214015385757043,15,Labour
+3917,Blackburn,422,2024-07-04T00:00:00,2024 General Election,73263,38887,132,Ind Gain,False,Adnan Hussain,10518,0.2704759945483066,8,Independent
+3918,Blackley and Middleton South,422,2024-07-04T00:00:00,2024 General Election,72303,31340,10250,Lab Hold,False,Graham Stringer,16864,0.5380982769623485,15,Labour
+3919,Blackpool North and Fleetwood,422,2024-07-04T00:00:00,2024 General Election,73339,41810,4647,Lab Gain,False,Lorraine Beavers,16744,0.4004783544606553,15,Labour
+3920,Blackpool South,422,2024-07-04T00:00:00,2024 General Election,77460,35180,6848,Lab Gain,False,Chris Webb,16916,0.4808413871517908,15,Labour
+4499,Blaenau Gwent and Rhymney,422,2024-07-04T00:00:00,2024 General Election,70153,29922,12183,Lab Hold,False,Nick Smith,16027,0.5356259608314953,15,Labour
+3921,Blaydon and Consett,422,2024-07-04T00:00:00,2024 General Election,70487,42216,11153,Lab Hold,False,Liz Twist,21160,0.501231760469964,15,Labour
+3922,Blyth and Ashington,422,2024-07-04T00:00:00,2024 General Election,76595,40401,9173,Lab Hold,False,Ian Lavery,20030,0.4957798074305092,15,Labour
+3923,Bognor Regis and Littlehampton,422,2024-07-04T00:00:00,2024 General Election,76854,47827,1765,Con Hold,False,Alison Griffiths,15678,0.3278064691492253,4,Conservative
+3924,Bolsover,422,2024-07-04T00:00:00,2024 General Election,77207,42434,6323,Lab Gain,False,Natalie Fleet,17197,0.4052646462742141,15,Labour
+3925,Bolton North East,422,2024-07-04T00:00:00,2024 General Election,80011,43359,6653,Lab Gain,False,Kirith Entwistle,16166,0.3728407020457114,15,Labour
+3926,Bolton South and Walkden,422,2024-07-04T00:00:00,2024 General Election,79622,36930,6743,Lab Hold,False,Yasmin Qureshi,15093,0.4086921202274574,15,Labour
+3927,Bolton West,422,2024-07-04T00:00:00,2024 General Election,74933,44598,4945,Lab Gain,False,Phil Brickell,17363,0.3893223911386161,15,Labour
+3928,Bootle,422,2024-07-04T00:00:00,2024 General Election,73037,38880,21983,Lab Hold,False,Peter Dowd,26729,0.687474279835391,15,Labour
+3929,Boston and Skegness,422,2024-07-04T00:00:00,2024 General Election,75811,40455,2010,RUK Gain,False,Richard Tice,15520,0.3836361389197874,1036,Reform UK
+3930,Bournemouth East,422,2024-07-04T00:00:00,2024 General Election,72354,44910,5479,Lab Gain,False,Tom Hayes,18316,0.4078378980182588,15,Labour
+3931,Bournemouth West,422,2024-07-04T00:00:00,2024 General Election,70259,39418,3224,Lab Gain,False,Jessica Toale,14365,0.3644274189456593,15,Labour
+3932,Bracknell,422,2024-07-04T00:00:00,2024 General Election,71660,43837,784,Lab Gain,False,Peter Swallow,14783,0.3372265437872117,15,Labour
+3933,Bradford East,422,2024-07-04T00:00:00,2024 General Election,75164,37216,6189,Lab Hold,False,Imran Hussain,14098,0.3788155631986243,15,Labour
+3934,Bradford South,422,2024-07-04T00:00:00,2024 General Election,70999,33042,4392,Lab Hold,False,Judith Cummins,11833,0.3581199685249077,15,Labour
+3935,Bradford West,422,2024-07-04T00:00:00,2024 General Election,77897,37081,707,Lab Hold,False,Naz Shah,11724,0.3161727030015372,15,Labour
+3936,Braintree,422,2024-07-04T00:00:00,2024 General Election,77673,49028,3670,Con Hold,False,James Cleverly,17414,0.3551847923635474,4,Conservative
+4500,"Brecon, Radnor and Cwm Tawe",422,2024-07-04T00:00:00,2024 General Election,73114,46548,1472,LD Gain,False,David Chadwick,13736,0.2950932370885967,17,Liberal Democrat
+3937,Brent East,422,2024-07-04T00:00:00,2024 General Election,77547,37802,13047,Lab Hold,False,Dawn Butler,19370,0.5124067509655573,15,Labour
+3938,Brent West,422,2024-07-04T00:00:00,2024 General Election,80027,41376,3793,Lab Hold,False,Barry Gardiner,17258,0.4171017014694509,15,Labour
+3939,Brentford and Isleworth,422,2024-07-04T00:00:00,2024 General Election,79423,45254,9824,Lab Hold,False,Ruth Cadbury,20007,0.4421045653422902,15,Labour
+3940,Brentwood and Ongar,422,2024-07-04T00:00:00,2024 General Election,75352,48332,5980,Con Hold,False,Alex Burghart,17731,0.3668583960936854,4,Conservative
+4501,Bridgend,422,2024-07-04T00:00:00,2024 General Election,73168,41374,8595,Lab Gain,False,Chris Elmore,16516,0.3991878957799585,15,Labour
+3941,Bridgwater,422,2024-07-04T00:00:00,2024 General Election,71571,40129,1349,Con Hold,False,Ashley Fox,12281,0.3060380273617583,4,Conservative
+3942,Bridlington and The Wolds,422,2024-07-04T00:00:00,2024 General Election,74438,42937,3125,Con Hold,False,Charlie Dewhirst,14846,0.3457623960686587,4,Conservative
+3943,Brigg and Immingham,422,2024-07-04T00:00:00,2024 General Election,73099,42508,3243,Con Hold,False,Martin Vickers,15905,0.3741648630845958,4,Conservative
+3944,Brighton Kemptown and Peacehaven,422,2024-07-04T00:00:00,2024 General Election,68784,40686,9663,Lab Hold,False,Chris Ward,17893,0.4397827262449,15,Labour
+3945,Brighton Pavilion,422,2024-07-04T00:00:00,2024 General Election,74786,52363,14290,Green Hold,False,Siân Berry,28809,0.5501785611977923,44,Green Party
+3946,Bristol Central,422,2024-07-04T00:00:00,2024 General Election,62735,43365,10407,Green Gain,False,Carla Denyer,24539,0.565871094200392,44,Green Party
+3947,Bristol East,422,2024-07-04T00:00:00,2024 General Election,75917,46109,6606,Lab Hold,False,Kerry McCarthy,20748,0.4499772278730834,15,Labour
+3948,Bristol North East,422,2024-07-04T00:00:00,2024 General Election,70076,41989,11167,Lab Hold,False,Damien Egan,19004,0.4525947271904546,15,Labour
+3949,Bristol North West,422,2024-07-04T00:00:00,2024 General Election,74869,48464,15669,Lab Hold,False,Darren Jones,24058,0.4964097061736547,15,Labour
+3950,Bristol South,422,2024-07-04T00:00:00,2024 General Election,75533,43403,7666,Lab Hold,False,Karin Smyth,18521,0.4267216551851255,15,Labour
+3951,Broadland and Fakenham,422,2024-07-04T00:00:00,2024 General Election,76863,49513,719,Con Hold,False,Jerome Mayhew,16322,0.3296507987801183,4,Conservative
+3952,Bromley and Biggin Hill,422,2024-07-04T00:00:00,2024 General Election,70713,46788,302,Con Hold,False,Peter Fortune,15929,0.3404505428742413,4,Conservative
+3953,Bromsgrove,422,2024-07-04T00:00:00,2024 General Election,76468,50405,3016,Con Hold,False,Bradley Thomas,16533,0.328003174288265,4,Conservative
+3954,Broxbourne,422,2024-07-04T00:00:00,2024 General Election,75210,42952,2858,Con Hold,False,Lewis Cocking,15810,0.3680853045259825,4,Conservative
+3955,Broxtowe,422,2024-07-04T00:00:00,2024 General Election,70440,47838,8403,Lab Gain,False,Juliet Campbell,19561,0.4089008737823487,15,Labour
+3956,Buckingham and Bletchley,422,2024-07-04T00:00:00,2024 General Election,74832,47641,2421,Lab Gain,False,Callum Anderson,17602,0.3694716735584895,15,Labour
+3957,Burnley,422,2024-07-04T00:00:00,2024 General Election,74954,39719,3420,Lab Gain,False,Oliver Ryan,12598,0.3171781766912561,15,Labour
+3958,Burton and Uttoxeter,422,2024-07-04T00:00:00,2024 General Election,77994,45627,2266,Lab Gain,False,Jacob Collier,16222,0.3555350998312403,15,Labour
+3959,Bury North,422,2024-07-04T00:00:00,2024 General Election,77686,45520,6944,Lab Gain,False,James Frith,19625,0.4311291739894552,15,Labour
+3960,Bury South,422,2024-07-04T00:00:00,2024 General Election,75326,42214,9361,Lab Gain,False,Christian Wakeford,19247,0.4559387880797839,15,Labour
+3961,Bury St Edmunds and Stowmarket,422,2024-07-04T00:00:00,2024 General Election,78479,50893,1452,Lab Gain,False,Peter Prinsley,16745,0.3290236378283851,15,Labour
+4502,Caerfyrddin,422,2024-07-04T00:00:00,2024 General Election,74005,45604,4535,PC Gain,False,Ann Davies,15520,0.3403210244715376,22,Plaid Cymru
+4503,Caerphilly,422,2024-07-04T00:00:00,2024 General Election,72648,38234,6419,Lab Hold,False,Chris Evans,14538,0.3802374849610294,15,Labour
+4458,"Caithness, Sutherland and Easter Ross",422,2024-07-04T00:00:00,2024 General Election,74627,46048,10489,LD Gain,False,Jamie Stone,22736,0.4937456567060459,17,Liberal Democrat
+3962,Calder Valley,422,2024-07-04T00:00:00,2024 General Election,77364,49608,8991,Lab Gain,False,Josh Fenton-Glynn,22046,0.4444041283663925,15,Labour
+3963,Camborne and Redruth,422,2024-07-04T00:00:00,2024 General Election,74342,47785,7806,Lab Gain,False,Perran Moon,19360,0.405148059014335,15,Labour
+3964,Cambridge,422,2024-07-04T00:00:00,2024 General Election,70321,42100,11078,Lab Hold,False,Daniel Zeichner,19614,0.4658907363420428,15,Labour
+3965,Cannock Chase,422,2024-07-04T00:00:00,2024 General Election,76974,42953,3125,Lab Gain,False,Josh Newbury,15671,0.3648406397690499,15,Labour
+3966,Canterbury,422,2024-07-04T00:00:00,2024 General Election,71155,47231,8653,Lab Hold,False,Rosie Duffield,19531,0.4135207808430904,15,Labour
+4504,Cardiff East,422,2024-07-04T00:00:00,2024 General Election,72876,39123,9097,Lab Hold,False,Jo Stevens,15833,0.4046980037318201,15,Labour
+4505,Cardiff North,422,2024-07-04T00:00:00,2024 General Election,71460,47473,11207,Lab Hold,False,Anna McMorrin,20849,0.4391759526467676,15,Labour
+4506,Cardiff South and Penarth,422,2024-07-04T00:00:00,2024 General Election,73060,39176,11767,Lab Hold,False,Stephen Doughty,17428,0.4448642025730039,15,Labour
+4507,Cardiff West,422,2024-07-04T00:00:00,2024 General Election,75697,44757,7019,Lab Hold,False,Alex Barros-Curtis,16442,0.3673615300399937,15,Labour
+3967,Carlisle,422,2024-07-04T00:00:00,2024 General Election,77863,45979,5200,Lab Gain,False,Julie Minns,18129,0.3942886970138542,15,Labour
+3968,Carshalton and Wallington,422,2024-07-04T00:00:00,2024 General Election,74362,46670,7905,LD Gain,False,Bobby Dean,20126,0.431240625669595,17,Liberal Democrat
+3969,Castle Point,422,2024-07-04T00:00:00,2024 General Election,71026,40633,3251,Con Hold,False,Rebecca Harris,15485,0.3810941845298157,4,Conservative
+4441,Central Ayrshire,422,2024-07-04T00:00:00,2024 General Election,69413,41419,6869,Lab Gain,False,Alan Gemmell,18091,0.4367802216374128,15,Labour
+3970,Central Devon,422,2024-07-04T00:00:00,2024 General Election,75385,53432,61,Con Hold,False,Mel Stride,16831,0.3149985027698757,4,Conservative
+3971,Central Suffolk and North Ipswich,422,2024-07-04T00:00:00,2024 General Election,73046,46423,4290,Con Hold,False,Patrick Spencer,15144,0.3262176076513797,4,Conservative
+4508,Ceredigion Preseli,422,2024-07-04T00:00:00,2024 General Election,75690,46302,14789,PC Hold,False,Ben Lake,21738,0.469482959699365,22,Plaid Cymru
+3972,Chatham and Aylesford,422,2024-07-04T00:00:00,2024 General Election,75109,40845,1998,Lab Gain,False,Tristan Osborne,13689,0.335145060594932,15,Labour
+3973,Cheadle,422,2024-07-04T00:00:00,2024 General Election,74383,50731,12235,LD Gain,False,Tom Morrison,23681,0.4667954505134928,17,Liberal Democrat
+3974,Chelmsford,422,2024-07-04T00:00:00,2024 General Election,76970,50716,4753,LD Gain,False,Marie Goldman,20214,0.3985724426216579,17,Liberal Democrat
+3975,Chelsea and Fulham,422,2024-07-04T00:00:00,2024 General Election,78468,47116,152,Lab Gain,False,Ben Coleman,18556,0.3938364886662705,15,Labour
+3976,Cheltenham,422,2024-07-04T00:00:00,2024 General Election,76144,49542,7210,LD Gain,False,Max Wilkinson,25076,0.5061563925558112,17,Liberal Democrat
+3977,Chesham and Amersham,422,2024-07-04T00:00:00,2024 General Election,74889,54455,5451,LD Gain,False,Sarah Green,24422,0.4484803966577908,17,Liberal Democrat
+3978,Chester North and Neston,422,2024-07-04T00:00:00,2024 General Election,70215,44694,11870,Lab Hold,False,Samantha Dixon,22258,0.4980086812547546,15,Labour
+3979,Chester South and Eddisbury,422,2024-07-04T00:00:00,2024 General Election,74284,52486,3057,Con Hold,False,Aphra Brandreth,19905,0.3792439888732234,4,Conservative
+3980,Chesterfield,422,2024-07-04T00:00:00,2024 General Election,71645,41555,10820,Lab Hold,False,Toby Perkins,19316,0.4648297437131512,15,Labour
+3981,Chichester,422,2024-07-04T00:00:00,2024 General Election,78374,51947,12172,LD Gain,False,Jess Brown-Fuller,25540,0.4916549560128593,17,Liberal Democrat
+3982,Chingford and Woodford Green,422,2024-07-04T00:00:00,2024 General Election,74010,48512,4757,Con Hold,False,Iain Duncan Smith,17281,0.3562211411609499,4,Conservative
+3983,Chippenham,422,2024-07-04T00:00:00,2024 General Election,74107,49512,8138,LD Gain,False,Sarah Gibson,22552,0.4554855388592665,17,Liberal Democrat
+3984,Chipping Barnet,422,2024-07-04T00:00:00,2024 General Election,78038,50859,2914,Lab Gain,False,Dan Tomlinson,21585,0.4244086592343538,15,Labour
+3985,Chorley,422,2024-07-04T00:00:00,2024 General Election,74801,33964,20575,Spk Hold,False,Lindsay Hoyle,25238,0.7430809091979743,8,Independent
+3986,Christchurch,422,2024-07-04T00:00:00,2024 General Election,71060,47335,7455,Con Hold,False,Christopher Chope,16941,0.3578958487377205,4,Conservative
+3987,Cities of London and Westminster,422,2024-07-04T00:00:00,2024 General Election,73369,39215,2708,Lab Gain,False,Rachel Blake,15302,0.3902078286370012,15,Labour
+3988,City of Durham,422,2024-07-04T00:00:00,2024 General Election,70583,40627,11757,Lab Hold,False,Mary Foy,19131,0.4708937406158466,15,Labour
+3989,Clacton,422,2024-07-04T00:00:00,2024 General Election,78245,45958,8405,RUK Gain,False,Nigel Farage,21225,0.4618347186561643,1036,Reform UK
+3990,Clapham and Brixton Hill,422,2024-07-04T00:00:00,2024 General Election,83114,42741,18005,Lab Hold,False,Bell Ribeiro-Addy,24166,0.5654055824618048,15,Labour
+4509,Clwyd East,422,2024-07-04T00:00:00,2024 General Election,76637,47822,4622,Lab Gain,False,Becky Gittins,18484,0.3865166659696374,15,Labour
+4510,Clwyd North,422,2024-07-04T00:00:00,2024 General Election,75027,41627,1196,Lab Gain,False,Gill German,14794,0.3553943354073078,15,Labour
+4459,Coatbridge and Bellshill,422,2024-07-04T00:00:00,2024 General Election,72667,38731,6344,Lab Gain,False,Frank McNally,19291,0.4980764762076889,15,Labour
+3991,Colchester,422,2024-07-04T00:00:00,2024 General Election,78662,44903,8250,Lab Gain,False,Pam Cox,18804,0.4187693472596486,15,Labour
+3992,Colne Valley,422,2024-07-04T00:00:00,2024 General Election,72638,46221,4963,Lab Gain,False,Paul Davies,18970,0.4104195062850219,15,Labour
+3993,Congleton,422,2024-07-04T00:00:00,2024 General Election,74243,50125,3387,Lab Gain,False,Sarah Russell,18875,0.3765586034912718,15,Labour
+3994,Corby and East Northamptonshire,422,2024-07-04T00:00:00,2024 General Election,78770,49589,6331,Lab Gain,False,Lee Barron,21020,0.4238843291859082,15,Labour
+3995,Coventry East,422,2024-07-04T00:00:00,2024 General Election,75773,37014,11623,Lab Hold,False,Mary Creagh,18308,0.4946236559139785,15,Labour
+3996,Coventry North West,422,2024-07-04T00:00:00,2024 General Election,75036,42030,11174,Lab Hold,False,Taiwo Owatemi,19696,0.4686176540566262,15,Labour
+3997,Coventry South,422,2024-07-04T00:00:00,2024 General Election,76232,42731,10201,Lab Hold,False,Zarah Sultana,20361,0.4764924761882474,15,Labour
+4460,Cowdenbeath and Kirkcaldy,422,2024-07-04T00:00:00,2024 General Election,71845,40814,7248,Lab Gain,False,Melanie Ward,18662,0.4572450629685892,15,Labour
+3998,Cramlington and Killingworth,422,2024-07-04T00:00:00,2024 General Election,76228,45394,12820,Lab Hold,False,Emma Foody,22274,0.4906815878750496,15,Labour
+3999,Crawley,422,2024-07-04T00:00:00,2024 General Election,75569,45642,5235,Lab Gain,False,Peter Lamb,17453,0.3823890276499715,15,Labour
+4000,Crewe and Nantwich,422,2024-07-04T00:00:00,2024 General Election,78423,47197,9727,Lab Gain,False,Connor Naismith,20837,0.4414899252071106,15,Labour
+4001,Croydon East,422,2024-07-04T00:00:00,2024 General Election,76595,43779,6825,Lab Hold,False,Natasha Irons,18541,0.4235135567281116,15,Labour
+4002,Croydon South,422,2024-07-04T00:00:00,2024 General Election,74889,49378,2313,Con Hold,False,Chris Philp,19757,0.4001174612175463,4,Conservative
+4003,Croydon West,422,2024-07-04T00:00:00,2024 General Election,77891,38122,14226,Lab Hold,False,Sarah Jones,20612,0.5406851686690101,15,Labour
+4461,Cumbernauld and Kirkintilloch,422,2024-07-04T00:00:00,2024 General Election,70350,40976,4144,Lab Gain,False,Katrina Murray,18513,0.4518010542756736,15,Labour
+4004,Dagenham and Rainham,422,2024-07-04T00:00:00,2024 General Election,76475,38867,7173,Lab Hold,False,Margaret Mullane,16571,0.4263514035042581,15,Labour
+4005,Darlington,422,2024-07-04T00:00:00,2024 General Election,70672,42378,2298,Lab Gain,False,Lola McEvoy,16621,0.3922082212468734,15,Labour
+4006,Dartford,422,2024-07-04T00:00:00,2024 General Election,75426,44488,1192,Lab Gain,False,Jim Dickson,15392,0.3459809386800935,15,Labour
+4007,Daventry,422,2024-07-04T00:00:00,2024 General Election,80879,53082,3012,Con Hold,False,Stuart Andrew,17872,0.3366866357710712,4,Conservative
+4008,Derby North,422,2024-07-04T00:00:00,2024 General Election,71879,40919,8915,Lab Gain,False,Catherine Atkinson,18619,0.4550208949387815,15,Labour
+4009,Derby South,422,2024-07-04T00:00:00,2024 General Election,72944,37399,6002,Lab Hold,False,Baggy Shanker,14503,0.3877911174095564,15,Labour
+4010,Derbyshire Dales,422,2024-07-04T00:00:00,2024 General Election,73324,51272,350,Lab Gain,False,John Whitby,17759,0.346368388204088,15,Labour
+4011,Dewsbury and Batley,422,2024-07-04T00:00:00,2024 General Election,71685,38070,6934,Ind Gain,False,Iqbal Mohamed,15641,0.4108484370895719,8,Independent
+4012,Didcot and Wantage,422,2024-07-04T00:00:00,2024 General Election,80689,54733,6233,LD Gain,False,Olly Glover,21793,0.3981692945754846,17,Liberal Democrat
+4013,Doncaster Central,422,2024-07-04T00:00:00,2024 General Election,74678,37944,9551,Lab Hold,False,Sally Jameson,17515,0.4616013071895425,15,Labour
+4014,Doncaster East and the Isle of Axholme,422,2024-07-04T00:00:00,2024 General Election,70154,39132,2311,Lab Gain,False,Lee Pitcher,15122,0.3864356536849637,15,Labour
+4015,Doncaster North,422,2024-07-04T00:00:00,2024 General Election,69759,31002,9126,Lab Hold,False,Ed Miliband,16231,0.5235468679440036,15,Labour
+4016,Dorking and Horley,422,2024-07-04T00:00:00,2024 General Election,71645,49965,5391,LD Gain,False,Chris Coghlan,20921,0.4187130991694186,17,Liberal Democrat
+4017,Dover and Deal,422,2024-07-04T00:00:00,2024 General Election,76406,47775,7585,Lab Gain,False,Mike Tapp,18940,0.3964416535845107,15,Labour
+4018,Droitwich and Evesham,422,2024-07-04T00:00:00,2024 General Election,76624,49609,8995,Con Hold,False,Nigel Huddleston,19975,0.4026487129351529,4,Conservative
+4019,Dudley,422,2024-07-04T00:00:00,2024 General Election,70151,35796,1900,Lab Gain,False,Sonia Kumar,12215,0.3412392446083361,15,Labour
+4020,Dulwich and West Norwood,422,2024-07-04T00:00:00,2024 General Election,79894,45378,18789,Lab Hold,False,Helen Hayes,27356,0.6028471946758341,15,Labour
+4462,Dumfries and Galloway,422,2024-07-04T00:00:00,2024 General Election,78541,45775,930,Con Hold,False,John Cooper,13527,0.2955106499180776,4,Conservative
+4463,"Dumfriesshire, Clydesdale and Tweeddale",422,2024-07-04T00:00:00,2024 General Election,71900,44214,4242,Con Hold,False,David Mundell,14999,0.3392364409463066,4,Conservative
+4464,Dundee Central,422,2024-07-04T00:00:00,2024 General Election,74221,38848,675,SNP Hold,False,Chris Law,15544,0.4001235584843493,29,Scottish National Party
+4465,Dunfermline and Dollar,422,2024-07-04T00:00:00,2024 General Election,72824,44537,8241,Lab Gain,False,Graeme Downie,20336,0.4566091115252487,15,Labour
+4021,Dunstable and Leighton Buzzard,422,2024-07-04T00:00:00,2024 General Election,76742,46045,667,Lab Gain,False,Alex Mayer,14976,0.3252470409382126,15,Labour
+4511,Dwyfor Meirionnydd,422,2024-07-04T00:00:00,2024 General Election,73040,40395,15876,PC Hold,False,Liz Saville Roberts,21788,0.5393736848619879,22,Plaid Cymru
+4022,Ealing Central and Acton,422,2024-07-04T00:00:00,2024 General Election,78436,47769,13995,Lab Hold,False,Rupa Huq,22340,0.4676673156231029,15,Labour
+4023,Ealing North,422,2024-07-04T00:00:00,2024 General Election,74820,43232,12519,Lab Hold,False,James Murray,20663,0.4779561435973353,15,Labour
+4024,Ealing Southall,422,2024-07-04T00:00:00,2024 General Election,78669,46816,15793,Lab Hold,False,Deirdre Costigan,23000,0.491285030758715,15,Labour
+4025,Earley and Woodley,422,2024-07-04T00:00:00,2024 General Election,73548,45914,848,Lab Gain,False,Yuan Yang,18209,0.3965892756022129,15,Labour
+4026,Easington,422,2024-07-04T00:00:00,2024 General Election,69395,34324,6542,Lab Hold,False,Grahame Morris,16774,0.4886959561822631,15,Labour
+4425,East Antrim,422,2024-07-04T00:00:00,2024 General Election,73302,39675,1306,DUP Hold,False,Sammy Wilson,11462,0.2888972904851922,7,Democratic Unionist Party
+4027,East Grinstead and Uckfield,422,2024-07-04T00:00:00,2024 General Election,75385,50393,8480,Con Hold,False,Mims Davies,19319,0.3833667374436926,4,Conservative
+4028,East Ham,422,2024-07-04T00:00:00,2024 General Election,79219,37892,12863,Lab Hold,False,Stephen Timms,19570,0.5164678560118231,15,Labour
+4029,East Hampshire,422,2024-07-04T00:00:00,2024 General Election,70659,50006,1275,Con Hold,False,Damian Hinds,18509,0.3701355837299524,4,Conservative
+4466,East Kilbride and Strathaven,422,2024-07-04T00:00:00,2024 General Election,76414,46707,9057,Lab Gain,False,Joani Reid,22682,0.4856231400004282,15,Labour
+4426,East Londonderry,422,2024-07-04T00:00:00,2024 General Election,75707,41277,179,DUP Hold,False,Gregory Campbell,11506,0.2787508782130485,7,Democratic Unionist Party
+4442,East Renfrewshire,422,2024-07-04T00:00:00,2024 General Election,74626,50227,8421,Lab Gain,False,Blair McDougall,21935,0.4367173034423716,15,Labour
+4030,East Surrey,422,2024-07-04T00:00:00,2024 General Election,73307,49196,7450,Con Hold,False,Claire Coutinho,17502,0.3557606309456053,4,Conservative
+4031,East Thanet,422,2024-07-04T00:00:00,2024 General Election,74927,42713,6971,Lab Gain,False,Polly Billington,17054,0.3992695432303983,15,Labour
+4032,East Wiltshire,422,2024-07-04T00:00:00,2024 General Election,74139,47193,4716,Con Hold,False,Danny Kruger,16849,0.3570232873519378,4,Conservative
+4033,East Worthing and Shoreham,422,2024-07-04T00:00:00,2024 General Election,74738,49078,9519,Lab Gain,False,Tom Rutland,22120,0.450711112922287,15,Labour
+4034,Eastbourne,422,2024-07-04T00:00:00,2024 General Election,72590,45605,12204,LD Gain,False,Josh Babarinde,23742,0.5206008113145488,17,Liberal Democrat
+4035,Eastleigh,422,2024-07-04T00:00:00,2024 General Election,69965,46420,1546,LD Gain,False,Liz Jarvis,15970,0.3440327445066782,17,Liberal Democrat
+4467,Edinburgh East and Musselburgh,422,2024-07-04T00:00:00,2024 General Election,76188,45575,3715,Lab Gain,False,Chris Murray,18790,0.4122874382885354,15,Labour
+4468,Edinburgh North and Leith,422,2024-07-04T00:00:00,2024 General Election,78411,49475,7268,Lab Gain,False,Tracy Gilbert,20805,0.4205154118241536,15,Labour
+4469,Edinburgh South,422,2024-07-04T00:00:00,2024 General Election,70838,46826,17251,Lab Hold,False,Ian Murray,24976,0.533378892068509,15,Labour
+4470,Edinburgh South West,422,2024-07-04T00:00:00,2024 General Election,73784,45664,6217,Lab Gain,False,Scott Arthur,18663,0.4087026979677645,15,Labour
+4471,Edinburgh West,422,2024-07-04T00:00:00,2024 General Election,76490,52471,16470,LD Hold,False,Christine Jardine,26645,0.5078043109527167,17,Liberal Democrat
+4036,Edmonton and Winchmore Hill,422,2024-07-04T00:00:00,2024 General Election,75792,41045,12632,Lab Hold,False,Kate Osamor,20520,0.4999390912413205,15,Labour
+4037,Ellesmere Port and Bromborough,422,2024-07-04T00:00:00,2024 General Election,70799,41964,16908,Lab Hold,False,Justin Madders,24186,0.5763511581355447,15,Labour
+4038,Eltham and Chislehurst,422,2024-07-04T00:00:00,2024 General Election,73979,45566,8429,Lab Gain,False,Clive Efford,20069,0.4404380459114252,15,Labour
+4039,Ely and East Cambridgeshire,422,2024-07-04T00:00:00,2024 General Election,79112,52369,495,LD Gain,False,Charlotte Cane,17127,0.3270446256373045,17,Liberal Democrat
+4040,Enfield North,422,2024-07-04T00:00:00,2024 General Election,78770,43492,12736,Lab Hold,False,Feryal Clark,21368,0.4913087464361262,15,Labour
+4041,Epping Forest,422,2024-07-04T00:00:00,2024 General Election,72229,41753,5682,Con Hold,False,Neil Hudson,18038,0.4320168610638757,4,Conservative
+4042,Epsom and Ewell,422,2024-07-04T00:00:00,2024 General Election,76513,54525,3686,LD Gain,False,Helen Maguire,20674,0.3791655204034846,17,Liberal Democrat
+4043,Erewash,422,2024-07-04T00:00:00,2024 General Election,71501,43006,5859,Lab Gain,False,Adam Thompson,17224,0.4005022554992327,15,Labour
+4044,Erith and Thamesmead,422,2024-07-04T00:00:00,2024 General Election,78740,40379,16302,Lab Hold,False,Abena Oppong-Asare,22246,0.5509299388295896,15,Labour
+4045,Esher and Walton,422,2024-07-04T00:00:00,2024 General Election,74042,53880,12003,LD Gain,False,Monica Harding,28315,0.5255196733481812,17,Liberal Democrat
+4046,Exeter,422,2024-07-04T00:00:00,2024 General Election,67840,40195,11937,Lab Hold,False,Steve Race,18225,0.4534146038064436,15,Labour
+4047,Exmouth and Exeter East,422,2024-07-04T00:00:00,2024 General Election,79983,51316,121,Con Hold,False,David Reed,14728,0.2870060020266583,4,Conservative
+4472,Falkirk,422,2024-07-04T00:00:00,2024 General Election,73584,42625,4996,Lab Gain,False,Euan Stainbank,18343,0.4303343108504399,15,Labour
+4048,Fareham and Waterlooville,422,2024-07-04T00:00:00,2024 General Election,76947,50123,6079,Con Hold,False,Suella Braverman,17561,0.3503581190271931,4,Conservative
+4049,Farnham and Bordon,422,2024-07-04T00:00:00,2024 General Election,75920,53015,1349,Con Hold,False,Greg Stafford,18951,0.3574648684334622,4,Conservative
+4050,Faversham and Mid Kent,422,2024-07-04T00:00:00,2024 General Election,74301,46594,1469,Con Hold,False,Helen Whately,14816,0.3179808559041937,4,Conservative
+4051,Feltham and Heston,422,2024-07-04T00:00:00,2024 General Election,76982,38887,7944,Lab Hold,False,Seema Malhotra,16139,0.4150230154036053,15,Labour
+4427,Fermanagh and South Tyrone,422,2024-07-04T00:00:00,2024 General Election,77828,51076,4571,SF Hold,False,Pat Cullen,24844,0.4864124050434647,30,Sinn Féin
+4052,Filton and Bradley Stoke,422,2024-07-04T00:00:00,2024 General Election,77582,50367,10000,Lab Gain,False,Claire Hazelgrove,22905,0.4547620465781166,15,Labour
+4053,Finchley and Golders Green,422,2024-07-04T00:00:00,2024 General Election,77500,49289,4581,Lab Gain,False,Sarah Sackman,21857,0.4434457992655562,15,Labour
+4054,Folkestone and Hythe,422,2024-07-04T00:00:00,2024 General Election,70056,43246,3729,Lab Gain,False,Tony Vaughan,15020,0.3473153586458863,15,Labour
+4055,Forest of Dean,422,2024-07-04T00:00:00,2024 General Election,72857,48091,278,Lab Gain,False,Matt Bishop,16373,0.340458713688632,15,Labour
+4428,Foyle,422,2024-07-04T00:00:00,2024 General Election,73496,38358,4166,SDLP Hold,False,Colum Eastwood,15647,0.4079201209656395,31,Social Democratic & Labour Party
+4056,Frome and East Somerset,422,2024-07-04T00:00:00,2024 General Election,71593,46716,5415,LD Gain,False,Anna Sabine,16580,0.3549105231612296,17,Liberal Democrat
+4057,Fylde,422,2024-07-04T00:00:00,2024 General Election,77100,47960,561,Con Hold,False,Andrew Snowden,15917,0.3318807339449542,4,Conservative
+4058,Gainsborough,422,2024-07-04T00:00:00,2024 General Election,75836,46685,3532,Con Hold,False,Edward Leigh,16636,0.3563457213237657,4,Conservative
+4059,Gateshead Central and Whickham,422,2024-07-04T00:00:00,2024 General Election,69827,40217,9644,Lab Hold,False,Mark Ferguson,18245,0.4536638734863366,15,Labour
+4060,Gedling,422,2024-07-04T00:00:00,2024 General Election,77006,48722,11881,Lab Gain,False,Michael Payne,23278,0.4777718484462871,15,Labour
+4061,Gillingham and Rainham,422,2024-07-04T00:00:00,2024 General Election,73523,41140,3972,Lab Gain,False,Naushabah Khan,15562,0.3782693242586291,15,Labour
+4473,Glasgow East,422,2024-07-04T00:00:00,2024 General Election,68987,35445,3784,Lab Gain,False,John Grady,15543,0.4385103681760474,15,Labour
+4474,Glasgow North,422,2024-07-04T00:00:00,2024 General Election,67579,34739,3539,Lab Gain,False,Martin Rhodes,14655,0.4218601571720544,15,Labour
+4475,Glasgow North East,422,2024-07-04T00:00:00,2024 General Election,72610,34091,4637,Lab Gain,False,Maureen Burke,15639,0.4587427766859288,15,Labour
+4476,Glasgow South,422,2024-07-04T00:00:00,2024 General Election,70219,42378,4154,Lab Gain,False,Gordon McKee,17696,0.4175751569210439,15,Labour
+4477,Glasgow South West,422,2024-07-04T00:00:00,2024 General Election,68871,35669,3285,Lab Gain,False,Zubir Ahmed,15552,0.4360088592335081,15,Labour
+4478,Glasgow West,422,2024-07-04T00:00:00,2024 General Election,69028,39902,6446,Lab Gain,False,Patricia Ferguson,18621,0.4666683374266954,15,Labour
+4062,Glastonbury and Somerton,422,2024-07-04T00:00:00,2024 General Election,73268,47642,6611,LD Gain,False,Sarah Dyke,20364,0.4274379748961001,17,Liberal Democrat
+4479,Glenrothes and Mid Fife,422,2024-07-04T00:00:00,2024 General Election,70655,36139,2954,Lab Gain,False,Richard Baker,15994,0.4425689698110075,15,Labour
+4063,Gloucester,422,2024-07-04T00:00:00,2024 General Election,79475,45692,3431,Lab Gain,False,Alex McIntyre,16472,0.360500744112755,15,Labour
+4064,Godalming and Ash,422,2024-07-04T00:00:00,2024 General Election,75816,54696,891,Con Hold,False,Jeremy Hunt,23293,0.4258629515869534,4,Conservative
+4065,Goole and Pocklington,422,2024-07-04T00:00:00,2024 General Election,79925,49742,3572,Con Hold,False,David Davis,18981,0.3815889992360581,4,Conservative
+4480,Gordon and Buchan,422,2024-07-04T00:00:00,2024 General Election,69605,43848,878,Con Hold,False,Harriet Cross,14418,0.3288177339901478,4,Conservative
+4066,Gorton and Denton,422,2024-07-04T00:00:00,2024 General Election,76524,36560,13413,Lab Hold,False,Andrew Gwynne,18555,0.5075218818380745,15,Labour
+4067,Gosport,422,2024-07-04T00:00:00,2024 General Election,73261,44277,6054,Con Hold,False,Caroline Dinenage,17830,0.4026921426474241,4,Conservative
+4512,Gower,422,2024-07-04T00:00:00,2024 General Election,76123,47229,11567,Lab Hold,False,Tonia Antoniazzi,20480,0.4336318787185839,15,Labour
+4068,Grantham and Bourne,422,2024-07-04T00:00:00,2024 General Election,73285,46125,4496,Con Hold,False,Gareth Davies,16770,0.3635772357723577,4,Conservative
+4069,Gravesham,422,2024-07-04T00:00:00,2024 General Election,73094,43232,2712,Lab Gain,False,Lauren Sullivan,16623,0.3845068467801628,15,Labour
+4070,Great Grimsby and Cleethorpes,422,2024-07-04T00:00:00,2024 General Election,76157,36619,4803,Lab Gain,False,Melanie Onn,15336,0.4187989841339195,15,Labour
+4071,Great Yarmouth,422,2024-07-04T00:00:00,2024 General Election,73317,40748,1426,RUK Gain,False,Rupert Lowe,14385,0.3530234612741729,1036,Reform UK
+4072,Greenwich and Woolwich,422,2024-07-04T00:00:00,2024 General Election,73073,42719,18366,Lab Hold,False,Matthew Pennycook,23999,0.5617874950256326,15,Labour
+4073,Guildford,422,2024-07-04T00:00:00,2024 General Election,70662,48294,8429,LD Gain,False,Zöe Franklin,22937,0.4749451277591419,17,Liberal Democrat
+4074,Hackney North and Stoke Newington,422,2024-07-04T00:00:00,2024 General Election,77812,40959,15080,Lab Hold,False,Diane Abbott,24355,0.5946190092531556,15,Labour
+4075,Hackney South and Shoreditch,422,2024-07-04T00:00:00,2024 General Election,78277,41701,14737,Lab Hold,False,Meg Hillier,24724,0.5928874607323565,15,Labour
+4076,Halesowen,422,2024-07-04T00:00:00,2024 General Election,68549,38578,4364,Lab Gain,False,Alex Ballinger,15023,0.3894188397532272,15,Labour
+4077,Halifax,422,2024-07-04T00:00:00,2024 General Election,77516,40214,6269,Lab Hold,False,Kate Dearden,14135,0.3514945044014523,15,Labour
+4078,Hamble Valley,422,2024-07-04T00:00:00,2024 General Election,79478,54004,4802,Con Hold,False,Paul Holmes,19671,0.3642507962373158,4,Conservative
+4481,Hamilton and Clyde Valley,422,2024-07-04T00:00:00,2024 General Election,75480,42084,9472,Lab Gain,False,Imogen Walker,21020,0.4994772360041821,15,Labour
+4079,Hammersmith and Chiswick,422,2024-07-04T00:00:00,2024 General Election,75860,46021,15290,Lab Hold,False,Andy Slaughter,24073,0.5230872862388909,15,Labour
+4080,Hampstead and Highgate,422,2024-07-04T00:00:00,2024 General Election,80029,48550,14970,Lab Hold,False,Tulip Siddiq,23432,0.4826364572605562,15,Labour
+4081,"Harborough, Oadby and Wigston",422,2024-07-04T00:00:00,2024 General Election,77075,50386,2378,Con Hold,False,Neil O'Brien,18614,0.369428015718652,4,Conservative
+4082,Harlow,422,2024-07-04T00:00:00,2024 General Election,74683,43357,2504,Lab Gain,False,Chris Vince,16313,0.3762483566667436,15,Labour
+4083,Harpenden and Berkhamsted,422,2024-07-04T00:00:00,2024 General Election,72242,54336,10708,LD Gain,False,Victoria Collins,27282,0.5020980565371025,17,Liberal Democrat
+4084,Harrogate and Knaresborough,422,2024-07-04T00:00:00,2024 General Election,77955,52064,8238,LD Gain,False,Tom Gordon,23976,0.4605101413644745,17,Liberal Democrat
+4085,Harrow East,422,2024-07-04T00:00:00,2024 General Election,76513,47777,11680,Con Hold,False,Bob Blackman,25466,0.5330179793624548,4,Conservative
+4086,Harrow West,422,2024-07-04T00:00:00,2024 General Election,79902,45241,6642,Lab Hold,False,Gareth Thomas,19833,0.438385535244579,15,Labour
+4087,Hartlepool,422,2024-07-04T00:00:00,2024 General Election,71437,35511,7698,Lab Hold,False,Jonathan Brash,16414,0.4622229731632452,15,Labour
+4088,Harwich and North Essex,422,2024-07-04T00:00:00,2024 General Election,76296,48043,1162,Con Hold,False,Bernard Jenkin,16522,0.3439002560206482,4,Conservative
+4089,Hastings and Rye,422,2024-07-04T00:00:00,2024 General Election,75939,45990,8653,Lab Gain,False,Helena Dollimore,19134,0.4160469667318982,15,Labour
+4090,Havant,422,2024-07-04T00:00:00,2024 General Election,72323,42186,92,Con Hold,False,Alan Mak,12986,0.3078272412648746,4,Conservative
+4091,Hayes and Harlington,422,2024-07-04T00:00:00,2024 General Election,74405,38315,12031,Lab Hold,False,John McDonnell,20405,0.5325590499804255,15,Labour
+4092,Hazel Grove,422,2024-07-04T00:00:00,2024 General Election,72846,45998,6500,LD Gain,False,Lisa Smart,17328,0.3767120309578678,17,Liberal Democrat
+4093,Hemel Hempstead,422,2024-07-04T00:00:00,2024 General Election,71035,44108,4857,Lab Gain,False,David Taylor,16844,0.3818808379432302,15,Labour
+4094,Hendon,422,2024-07-04T00:00:00,2024 General Election,74865,41256,15,Lab Gain,False,David Pinto-Duschinsky,15855,0.3843077370564282,15,Labour
+4095,Henley and Thame,422,2024-07-04T00:00:00,2024 General Election,73749,53157,6267,LD Gain,False,Freddie Van Mierlo,23904,0.449686776906146,17,Liberal Democrat
+4096,Hereford and South Herefordshire,422,2024-07-04T00:00:00,2024 General Election,72203,45572,1279,Con Hold,False,Jesse Norman,14871,0.3263187922408496,4,Conservative
+4097,Herne Bay and Sandwich,422,2024-07-04T00:00:00,2024 General Election,77869,48827,2499,Con Hold,False,Roger Gale,17243,0.3531447764556495,4,Conservative
+4098,Hertford and Stortford,422,2024-07-04T00:00:00,2024 General Election,78915,54009,4748,Lab Gain,False,Joshua Robert Abraham Dean,20808,0.3852691218130311,15,Labour
+4099,Hertsmere,422,2024-07-04T00:00:00,2024 General Election,73465,48007,7992,Con Hold,False,Oliver Dowden,21451,0.4468306705272148,4,Conservative
+4100,Hexham,422,2024-07-04T00:00:00,2024 General Election,76431,51828,3713,Lab Gain,False,Joe Morris,23988,0.4628386200509377,15,Labour
+4101,Heywood and Middleton North,422,2024-07-04T00:00:00,2024 General Election,73328,37130,6082,Lab Hold,False,Elsie Blundell,15069,0.405844330729868,15,Labour
+4102,High Peak,422,2024-07-04T00:00:00,2024 General Election,74385,49206,7908,Lab Gain,False,Jon Pearce,22533,0.4579319595171321,15,Labour
+4103,Hinckley and Bosworth,422,2024-07-04T00:00:00,2024 General Election,76407,47799,5408,Con Hold,False,Luke Evans,17032,0.3563254461390406,4,Conservative
+4104,Hitchin,422,2024-07-04T00:00:00,2024 General Election,75877,52510,8109,Lab Gain,False,Alistair Strathern,23067,0.4392877547133879,15,Labour
+4105,Holborn and St Pancras,422,2024-07-04T00:00:00,2024 General Election,71300,38602,11572,Lab Hold,False,Keir Starmer,18884,0.4891974509092793,15,Labour
+4106,Honiton and Sidmouth,422,2024-07-04T00:00:00,2024 General Election,75537,50655,6700,LD Gain,False,Richard Foord,23007,0.4541901095647024,17,Liberal Democrat
+4107,Hornchurch and Upminster,422,2024-07-04T00:00:00,2024 General Election,75438,46911,1943,Con Hold,False,Julia Lopez,15260,0.3252968386945492,4,Conservative
+4108,Hornsey and Friern Barnet,422,2024-07-04T00:00:00,2024 General Election,69885,48642,21475,Lab Hold,False,Catherine West,28535,0.5866329509477406,15,Labour
+4109,Horsham,422,2024-07-04T00:00:00,2024 General Election,79150,55499,2517,LD Gain,False,John Milne,21632,0.3897727886988955,17,Liberal Democrat
+4110,Houghton and Sunderland South,422,2024-07-04T00:00:00,2024 General Election,78448,40032,7169,Lab Hold,False,Bridget Phillipson,18837,0.4705485611510791,15,Labour
+4111,Hove and Portslade,422,2024-07-04T00:00:00,2024 General Election,74063,51909,19791,Lab Hold,False,Peter Kyle,27209,0.5241672927623341,15,Labour
+4112,Huddersfield,422,2024-07-04T00:00:00,2024 General Election,77795,40165,4533,Lab Hold,False,Harpreet Uppal,15101,0.3759741068094112,15,Labour
+4113,Huntingdon,422,2024-07-04T00:00:00,2024 General Election,79074,52040,1499,Con Hold,False,Ben Obese-Jecty,18257,0.350826287471176,4,Conservative
+4114,Hyndburn,422,2024-07-04T00:00:00,2024 General Election,67147,36374,1687,Lab Gain,False,Sarah Smith,12186,0.3350195194369605,15,Labour
+4115,Ilford North,422,2024-07-04T00:00:00,2024 General Election,78657,46888,528,Lab Hold,False,Wes Streeting,15647,0.3337101177273503,15,Labour
+4116,Ilford South,422,2024-07-04T00:00:00,2024 General Election,80993,41170,6894,Lab Hold,False,Jas Athwal,16537,0.4016759776536313,15,Labour
+4482,Inverclyde and Renfrewshire West,422,2024-07-04T00:00:00,2024 General Election,70126,40350,6371,Lab Gain,False,Martin McCluskey,18931,0.4691697645600991,15,Labour
+4483,"Inverness, Skye and West Ross-shire",422,2024-07-04T00:00:00,2024 General Election,77927,48056,2160,LD Gain,False,Angus MacDonald,18159,0.3778716497419677,17,Liberal Democrat
+4117,Ipswich,422,2024-07-04T00:00:00,2024 General Election,75396,44071,7403,Lab Gain,False,Jack Abbott,19099,0.4333688820312677,15,Labour
+4118,Isle of Wight East,422,2024-07-04T00:00:00,2024 General Election,55855,34078,3323,Con Hold,False,Joe Robertson,10427,0.3059745290216562,4,Conservative
+4119,Isle of Wight West,422,2024-07-04T00:00:00,2024 General Election,55406,34290,3177,Lab Gain,False,Richard Quigley,13240,0.3861184018664334,15,Labour
+4120,Islington North,422,2024-07-04T00:00:00,2024 General Election,72852,49006,7247,Ind Gain,False,Jeremy Corbyn,24120,0.4921846304534139,8,Independent
+4121,Islington South and Finsbury,422,2024-07-04T00:00:00,2024 General Election,74122,42754,15455,Lab Hold,False,Emily Thornberry,22946,0.5366983206249708,15,Labour
+4122,Jarrow and Gateshead East,422,2024-07-04T00:00:00,2024 General Election,70272,36728,8964,Lab Hold,False,Kate Osborne,18856,0.5133957743411022,15,Labour
+4123,Keighley and Ilkley,422,2024-07-04T00:00:00,2024 General Election,74367,46186,1625,Con Hold,False,Robbie Moore,18589,0.4024812713809379,4,Conservative
+4124,Kenilworth and Southam,422,2024-07-04T00:00:00,2024 General Election,74923,53320,6574,Con Hold,False,Jeremy Wright,19395,0.3637471867966992,4,Conservative
+4125,Kensington and Bayswater,422,2024-07-04T00:00:00,2024 General Election,77306,41908,2903,Lab Hold,False,Joe Powell,17025,0.4062470172759378,15,Labour
+4126,Kettering,422,2024-07-04T00:00:00,2024 General Election,79360,50231,3820,Lab Gain,False,Rosie Wrighting,18009,0.3585236208715734,15,Labour
+4444,Kilmarnock and Loudoun,422,2024-07-04T00:00:00,2024 General Election,74628,42478,5119,Lab Gain,False,Lillian Jones,19055,0.4485851499599793,15,Labour
+4127,Kingston and Surbiton,422,2024-07-04T00:00:00,2024 General Election,77353,50664,17235,LD Hold,False,Ed Davey,25870,0.510618979946313,17,Liberal Democrat
+4128,Kingston upon Hull East,422,2024-07-04T00:00:00,2024 General Election,70650,29816,3920,Lab Hold,False,Karl Turner,13047,0.4375838475986048,15,Labour
+4129,Kingston upon Hull North and Cottingham,422,2024-07-04T00:00:00,2024 General Election,75280,38228,10679,Lab Hold,False,Diana Johnson,18480,0.4834152976875589,15,Labour
+4130,Kingston upon Hull West and Haltemprice,422,2024-07-04T00:00:00,2024 General Election,73252,38178,8979,Lab Gain,False,Emma Hardy,17875,0.4682015820629682,15,Labour
+4131,Kingswinford and South Staffordshire,422,2024-07-04T00:00:00,2024 General Election,71645,45180,6303,Con Hold,False,Mike Wood,18199,0.4028109783089863,4,Conservative
+4132,Knowsley,422,2024-07-04T00:00:00,2024 General Election,71964,36047,18319,Lab Hold,False,Anneliese Midgley,24243,0.6725386301217855,15,Labour
+4429,Lagan Valley,422,2024-07-04T00:00:00,2024 General Election,82201,49081,2959,APNI Gain,False,Sorcha-Lucy Eastwood,18618,0.3793321244473422,1,Alliance
+4133,Lancaster and Wyre,422,2024-07-04T00:00:00,2024 General Election,74760,43008,9253,Lab Gain,False,Cat Smith,19315,0.4491024925595238,15,Labour
+4134,Leeds Central and Headingley,422,2024-07-04T00:00:00,2024 General Election,70554,31595,8422,Lab Hold,False,Alex Sobel,15853,0.5017566070580788,15,Labour
+4135,Leeds East,422,2024-07-04T00:00:00,2024 General Election,76207,39388,11265,Lab Hold,False,Richard Burgon,18610,0.47247892759216,15,Labour
+4136,Leeds North East,422,2024-07-04T00:00:00,2024 General Election,70178,45167,16083,Lab Hold,False,Fabian Hamilton,23260,0.514977749241703,15,Labour
+4137,Leeds North West,422,2024-07-04T00:00:00,2024 General Election,71592,49777,11896,Lab Gain,False,Katie White,22882,0.4596902183739478,15,Labour
+4138,Leeds South,422,2024-07-04T00:00:00,2024 General Election,75953,31678,11279,Lab Hold,False,Hilary Benn,17117,0.5403434560262643,15,Labour
+4139,Leeds South West and Morley,422,2024-07-04T00:00:00,2024 General Election,71854,40209,8423,Lab Gain,False,Mark Sewards,17681,0.4397274242085105,15,Labour
+4140,Leeds West and Pudsey,422,2024-07-04T00:00:00,2024 General Election,70069,38494,12392,Lab Hold,False,Rachel Reeves,18976,0.4929599418091131,15,Labour
+4141,Leicester East,422,2024-07-04T00:00:00,2024 General Election,76560,46714,4426,Con Gain,False,Shivani Raja,14526,0.310956030312112,4,Conservative
+4142,Leicester South,422,2024-07-04T00:00:00,2024 General Election,70867,41837,979,Ind Gain,False,Shockat Adam,14739,0.3522958147094677,8,Independent
+4143,Leicester West,422,2024-07-04T00:00:00,2024 General Election,74102,35397,8777,Lab Hold,False,Liz Kendall,15798,0.446309009238071,15,Labour
+4144,Leigh and Atherton,422,2024-07-04T00:00:00,2024 General Election,79978,41170,8881,Lab Gain,False,Jo Platt,19971,0.4850862278358027,15,Labour
+4145,Lewes,422,2024-07-04T00:00:00,2024 General Election,76166,53173,12624,LD Gain,False,James MacCleary,26895,0.5058018167114889,17,Liberal Democrat
+4146,Lewisham East,422,2024-07-04T00:00:00,2024 General Election,73380,40637,18073,Lab Hold,False,Janet Daby,23646,0.5818835051800084,15,Labour
+4147,Lewisham North,422,2024-07-04T00:00:00,2024 General Election,74205,44167,15782,Lab Hold,False,Vicky Foxcroft,25467,0.5766069690040075,15,Labour
+4148,Lewisham West and East Dulwich,422,2024-07-04T00:00:00,2024 General Election,69386,46414,18397,Lab Hold,False,Ellie Reeves,27406,0.5904683931572371,15,Labour
+4149,Leyton and Wanstead,422,2024-07-04T00:00:00,2024 General Election,71491,43732,13964,Lab Hold,False,Calvin Bailey,20755,0.4745952620506723,15,Labour
+4150,Lichfield,422,2024-07-04T00:00:00,2024 General Election,76118,49104,810,Lab Gain,False,Dave Robertson,17232,0.3509286412512219,15,Labour
+4151,Lincoln,422,2024-07-04T00:00:00,2024 General Election,72315,42160,8793,Lab Gain,False,Hamish Falconer,18470,0.4380929791271347,15,Labour
+4152,Liverpool Garston,422,2024-07-04T00:00:00,2024 General Election,69282,41993,20104,Lab Hold,False,Maria Eagle,24510,0.5836687066892101,15,Labour
+4153,Liverpool Riverside,422,2024-07-04T00:00:00,2024 General Election,71380,32381,14793,Lab Hold,False,Kim Johnson,20039,0.6188505605138815,15,Labour
+4154,Liverpool Walton,422,2024-07-04T00:00:00,2024 General Election,69317,36886,20245,Lab Hold,False,Dan Carden,26032,0.7057420159410074,15,Labour
+4155,Liverpool Wavertree,422,2024-07-04T00:00:00,2024 General Election,70581,39815,16304,Lab Hold,False,Paula Barker,23077,0.5796056762526686,15,Labour
+4156,Liverpool West Derby,422,2024-07-04T00:00:00,2024 General Election,69934,38006,20423,Lab Hold,False,Ian Byrne,25302,0.66573698889649,15,Labour
+4484,Livingston,422,2024-07-04T00:00:00,2024 General Election,78043,44840,3528,Lab Gain,False,Gregor Poynton,18324,0.4086529884032114,15,Labour
+4513,Llanelli,422,2024-07-04T00:00:00,2024 General Election,71538,40744,1504,Lab Hold,False,Nia Griffith,12751,0.3129540545847241,15,Labour
+4485,Lothian East,422,2024-07-04T00:00:00,2024 General Election,75456,48102,13265,Lab Gain,False,Douglas Alexander,23555,0.489688578437487,15,Labour
+4157,Loughborough,422,2024-07-04T00:00:00,2024 General Election,68961,42259,4960,Lab Gain,False,Jeevun Sandher,17249,0.4081734068482453,15,Labour
+4158,Louth and Horncastle,422,2024-07-04T00:00:00,2024 General Election,76880,46479,5506,Con Hold,False,Victoria Atkins,17441,0.375244734181028,4,Conservative
+4159,Lowestoft,422,2024-07-04T00:00:00,2024 General Election,74332,41824,2016,Lab Gain,False,Jess Asato,14464,0.3458301453710788,15,Labour
+4160,Luton North,422,2024-07-04T00:00:00,2024 General Election,74866,38745,7510,Lab Hold,False,Sarah Owen,14677,0.3788101690540715,15,Labour
+4161,Luton South and South Bedfordshire,422,2024-07-04T00:00:00,2024 General Election,77312,38382,6858,Lab Hold,False,Rachel Hopkins,13593,0.3541503829920275,15,Labour
+4162,Macclesfield,422,2024-07-04T00:00:00,2024 General Election,76416,52792,9120,Lab Gain,False,Tim Roca,24672,0.4673435368995302,15,Labour
+4163,Maidenhead,422,2024-07-04T00:00:00,2024 General Election,75687,50329,2963,LD Gain,False,Joshua Reynolds,21895,0.4350374535556041,17,Liberal Democrat
+4164,Maidstone and Malling,422,2024-07-04T00:00:00,2024 General Election,76449,46389,1674,Con Hold,False,Helen Grant,14146,0.3049429821724978,4,Conservative
+4165,Makerfield,422,2024-07-04T00:00:00,2024 General Election,76641,40263,5399,Lab Hold,False,Josh Simons,18202,0.4520775898467576,15,Labour
+4166,Maldon,422,2024-07-04T00:00:00,2024 General Election,78282,49841,6906,Con Hold,False,John Whittingdale,19374,0.3887161172528641,4,Conservative
+4167,Manchester Central,422,2024-07-04T00:00:00,2024 General Election,85204,39725,13797,Lab Hold,False,Lucy Powell,20184,0.5080931403398363,15,Labour
+4168,Manchester Rusholme,422,2024-07-04T00:00:00,2024 General Election,72608,29033,8235,Lab Hold,False,Afzal Khan,15054,0.5185134157682637,15,Labour
+4169,Manchester Withington,422,2024-07-04T00:00:00,2024 General Election,70555,41731,13982,Lab Hold,False,Jeff Smith,22066,0.5287675828520764,15,Labour
+4170,Mansfield,422,2024-07-04T00:00:00,2024 General Election,74535,41087,3485,Lab Gain,False,Steve Yemm,16048,0.3905858300679047,15,Labour
+4171,Melksham and Devizes,422,2024-07-04T00:00:00,2024 General Election,73482,51203,2401,LD Gain,False,Brian Mathew,20031,0.3912075464328262,17,Liberal Democrat
+4172,Melton and Syston,422,2024-07-04T00:00:00,2024 General Election,74316,45986,5396,Con Hold,False,Edward Argar,17526,0.3811159918235985,4,Conservative
+4173,Meriden and Solihull East,422,2024-07-04T00:00:00,2024 General Election,73659,44035,4584,Con Hold,False,Saqib Bhatti,16792,0.3813330305438856,4,Conservative
+4514,Merthyr Tydfil and Aberdare,422,2024-07-04T00:00:00,2024 General Election,74460,35215,7447,Lab Hold,False,Gerald Jones,15791,0.448416867812012,15,Labour
+4515,Mid and South Pembrokeshire,422,2024-07-04T00:00:00,2024 General Election,79033,46629,1878,Lab Gain,False,Henry Tufnell,16505,0.3539642711617234,15,Labour
+4174,Mid Bedfordshire,422,2024-07-04T00:00:00,2024 General Election,75457,49621,1321,Con Hold,False,Blake Stephenson,16912,0.340823441687995,4,Conservative
+4175,Mid Buckinghamshire,422,2024-07-04T00:00:00,2024 General Election,75622,53951,5872,Con Hold,False,Greg Smith,20150,0.3734870530666716,4,Conservative
+4176,Mid Cheshire,422,2024-07-04T00:00:00,2024 General Election,70384,41509,8927,Lab Gain,False,Andrew Cooper,18457,0.444650557710376,15,Labour
+4177,Mid Derbyshire,422,2024-07-04T00:00:00,2024 General Election,69917,47543,1878,Lab Gain,False,Jonathan Davies,17346,0.3648486633153146,15,Labour
+4178,Mid Dorset and North Poole,422,2024-07-04T00:00:00,2024 General Election,75294,49514,1352,LD Gain,False,Vikki Slade,21442,0.4330492385991841,17,Liberal Democrat
+4486,Mid Dunbartonshire,422,2024-07-04T00:00:00,2024 General Election,73603,52738,9673,LD Gain,False,Susan Murray,22349,0.4237741287117449,17,Liberal Democrat
+4179,Mid Leicestershire,422,2024-07-04T00:00:00,2024 General Election,75924,48050,2201,Con Hold,False,Peter Bedford,17735,0.3690946930280957,4,Conservative
+4180,Mid Norfolk,422,2024-07-04T00:00:00,2024 General Election,75238,45897,3054,Con Hold,False,George Freeman,16770,0.3653833583894372,4,Conservative
+4181,Mid Sussex,422,2024-07-04T00:00:00,2024 General Election,75969,53328,6662,LD Gain,False,Alison Bennett,21136,0.3963396339633963,17,Liberal Democrat
+4430,Mid Ulster,422,2024-07-04T00:00:00,2024 General Election,74000,45445,14923,SF Hold,False,Cathal Mallaghan,24085,0.5299812960721751,30,Sinn Féin
+4182,Middlesbrough and Thornaby East,422,2024-07-04T00:00:00,2024 General Election,75123,34407,9192,Lab Hold,False,Andy McDonald,16238,0.471938849652687,15,Labour
+4183,Middlesbrough South and East Cleveland,422,2024-07-04T00:00:00,2024 General Election,70331,38035,214,Lab Gain,False,Luke Myer,16468,0.4329696332325489,15,Labour
+4445,Midlothian,422,2024-07-04T00:00:00,2024 General Election,73554,44165,8167,Lab Gain,False,Kirsty McNeill,21480,0.4863579757726707,15,Labour
+4184,Milton Keynes Central,422,2024-07-04T00:00:00,2024 General Election,81078,47729,7291,Lab Gain,False,Emily Darlington,20209,0.4234113432085315,15,Labour
+4185,Milton Keynes North,422,2024-07-04T00:00:00,2024 General Election,70709,45977,5430,Lab Gain,False,Chris Curtis,19318,0.4201666050416513,15,Labour
+4186,Mitcham and Morden,422,2024-07-04T00:00:00,2024 General Election,77282,45255,18761,Lab Hold,False,Siobhain McDonagh,25085,0.5543033918903989,15,Labour
+4516,Monmouthshire,422,2024-07-04T00:00:00,2024 General Election,74823,50844,3338,Lab Gain,False,Catherine Fookes,21010,0.4132247659507513,15,Labour
+4517,Montgomeryshire and Glyndŵr,422,2024-07-04T00:00:00,2024 General Election,74039,43259,3815,Lab Gain,False,Steve Witherden,12709,0.2937885757876974,15,Labour
+4487,"Moray West, Nairn and Strathspey",422,2024-07-04T00:00:00,2024 General Election,77243,46554,1001,SNP Hold,False,Graham Leadbitter,14961,0.3213687330841603,29,Scottish National Party
+4187,Morecambe and Lunesdale,422,2024-07-04T00:00:00,2024 General Election,76424,48059,5815,Lab Gain,False,Lizzi Collinge,19603,0.4078944630558272,15,Labour
+4488,"Motherwell, Wishaw and Carluke",422,2024-07-04T00:00:00,2024 General Election,71777,39026,7085,Lab Gain,False,Pamela Nash,19168,0.491159739660739,15,Labour
+4443,Na h-Eileanan an Iar,422,2024-07-04T00:00:00,2024 General Election,21325,13528,3836,Lab Gain,False,Torcuil Crichton,6692,0.4946777054997043,15,Labour
+4518,Neath and Swansea East,422,2024-07-04T00:00:00,2024 General Election,76291,40137,6627,Lab Hold,False,Carolyn Harris,16797,0.4184916660438,15,Labour
+4188,New Forest East,422,2024-07-04T00:00:00,2024 General Election,70618,45230,8495,Con Hold,False,Julian Lewis,17412,0.384965730709706,4,Conservative
+4189,New Forest West,422,2024-07-04T00:00:00,2024 General Election,68644,46337,5600,Con Hold,False,Desmond Swayne,16412,0.3541877980879211,4,Conservative
+4190,Newark,422,2024-07-04T00:00:00,2024 General Election,79783,53459,3572,Con Hold,False,Robert Jenrick,20968,0.3922258179165342,4,Conservative
+4191,Newbury,422,2024-07-04T00:00:00,2024 General Election,71982,48930,2377,LD Gain,False,Lee Dillon,19645,0.4014919272430002,17,Liberal Democrat
+4192,Newcastle upon Tyne Central and West,422,2024-07-04T00:00:00,2024 General Election,76822,41355,11060,Lab Hold,False,Chi Onwurah,18875,0.4564139765445532,15,Labour
+4193,Newcastle upon Tyne East and Wallsend,422,2024-07-04T00:00:00,2024 General Election,76245,42321,12817,Lab Hold,False,Mary Glindon,21200,0.5009333427849059,15,Labour
+4194,Newcastle upon Tyne North,422,2024-07-04T00:00:00,2024 General Election,74768,48617,17762,Lab Hold,False,Catherine McKinnell,24440,0.502704815188103,15,Labour
+4195,Newcastle-under-Lyme,422,2024-07-04T00:00:00,2024 General Election,67815,39618,5069,Lab Gain,False,Adam Jogee,15992,0.4036549043364128,15,Labour
+4519,Newport East,422,2024-07-04T00:00:00,2024 General Election,76683,38531,9009,Lab Hold,False,Jessica Morden,16370,0.4248527159949132,15,Labour
+4520,Newport West and Islwyn,422,2024-07-04T00:00:00,2024 General Election,75785,41951,8868,Lab Hold,False,Ruth Jones,17409,0.4149841481728683,15,Labour
+4431,Newry and Armagh,422,2024-07-04T00:00:00,2024 General Election,78244,45942,15493,SF Hold,False,Dáire Hughes,22299,0.485372861433982,30,Sinn Féin
+4196,Newton Abbot,422,2024-07-04T00:00:00,2024 General Election,73885,47992,2246,LD Gain,False,Martin Wrigley,15201,0.3167402900483414,17,Liberal Democrat
+4197,Newton Aycliffe and Spennymoor,422,2024-07-04T00:00:00,2024 General Election,72215,39846,8839,Lab Gain,False,Alan Strickland,18394,0.461627264970135,15,Labour
+4198,Normanton and Hemsworth,422,2024-07-04T00:00:00,2024 General Election,75645,36349,6662,Lab Hold,False,Jon Trickett,17275,0.4752537896503343,15,Labour
+4432,North Antrim,422,2024-07-04T00:00:00,2024 General Election,74697,41185,450,TUV Gain,False,Jim Allister,11642,0.282675731455627,158,Traditional Unionist Voice
+4446,North Ayrshire and Arran,422,2024-07-04T00:00:00,2024 General Election,72176,42262,3551,Lab Gain,False,Irene Campbell,16821,0.3980171312290001,15,Labour
+4199,North Bedfordshire,422,2024-07-04T00:00:00,2024 General Election,78850,51561,5414,Con Hold,False,Richard Fuller,19981,0.3875215763852524,4,Conservative
+4200,North Cornwall,422,2024-07-04T00:00:00,2024 General Election,76741,51245,9957,LD Gain,False,Ben Maguire,24094,0.4701726997755878,17,Liberal Democrat
+4201,North Cotswolds,422,2024-07-04T00:00:00,2024 General Election,73203,50229,3357,Con Hold,False,Geoffrey Clifton-Brown,17426,0.3469310557645982,4,Conservative
+4202,North Devon,422,2024-07-04T00:00:00,2024 General Election,79079,51417,6744,LD Gain,False,Ian Roome,21820,0.4243732617616742,17,Liberal Democrat
+4203,North Dorset,422,2024-07-04T00:00:00,2024 General Election,72690,49683,1589,Con Hold,False,Simon Hoare,18208,0.3664835054243906,4,Conservative
+4433,North Down,422,2024-07-04T00:00:00,2024 General Election,73885,43296,7305,Ind Gain,False,Alex Easton,20913,0.4830238359201774,8,Independent
+4204,North Durham,422,2024-07-04T00:00:00,2024 General Election,73226,41565,5873,Lab Hold,False,Luke Akehurst,16562,0.3984602429929027,15,Labour
+4205,North East Cambridgeshire,422,2024-07-04T00:00:00,2024 General Election,71511,39176,7189,Con Hold,False,Steve Barclay,16246,0.4146926689810088,4,Conservative
+4206,North East Derbyshire,422,2024-07-04T00:00:00,2024 General Election,73234,45866,1753,Lab Gain,False,Louise Jones,17591,0.3835302838704051,15,Labour
+4489,North East Fife,422,2024-07-04T00:00:00,2024 General Election,69762,42728,13479,LD Gain,False,Wendy Chamberlain,23384,0.5472757910503651,17,Liberal Democrat
+4207,North East Hampshire,422,2024-07-04T00:00:00,2024 General Election,76923,55560,634,LD Gain,False,Alex Brewer,21178,0.3811735061195105,17,Liberal Democrat
+4208,North East Hertfordshire,422,2024-07-04T00:00:00,2024 General Election,77697,52520,1923,Lab Gain,False,Chris Hinchliff,18358,0.3495430312261996,15,Labour
+4209,North East Somerset and Hanham,422,2024-07-04T00:00:00,2024 General Election,73889,51125,5319,Lab Gain,False,Dan Norris,20739,0.4056528117359413,15,Labour
+4210,North Herefordshire,422,2024-07-04T00:00:00,2024 General Election,72797,50362,5894,Green Gain,False,Ellie Chowns,21736,0.4315952503871967,44,Green Party
+4211,North Norfolk,422,2024-07-04T00:00:00,2024 General Election,71438,47043,2585,LD Gain,False,Steffan Aquarone,19488,0.4142592946878388,17,Liberal Democrat
+4212,North Northumberland,422,2024-07-04T00:00:00,2024 General Election,74190,48843,5067,Lab Gain,False,David Smith,17855,0.3655590360952439,15,Labour
+4213,North Shropshire,422,2024-07-04T00:00:00,2024 General Election,77573,49594,15311,LD Gain,False,Helen Morgan,26214,0.5285720046779853,17,Liberal Democrat
+4214,North Somerset,422,2024-07-04T00:00:00,2024 General Election,74426,53766,639,Lab Gain,False,Sadik Al-Hassan,19138,0.355949856786817,15,Labour
+4215,North Warwickshire and Bedworth,422,2024-07-04T00:00:00,2024 General Election,69752,40940,2198,Lab Gain,False,Rachel Taylor,14727,0.3597215437225207,15,Labour
+4216,North West Cambridgeshire,422,2024-07-04T00:00:00,2024 General Election,75915,44424,39,Lab Gain,False,Sam Carling,14785,0.33281559517378,15,Labour
+4217,North West Essex,422,2024-07-04T00:00:00,2024 General Election,79698,54386,2610,Con Hold,False,Kemi Badenoch,19360,0.3559739638877653,4,Conservative
+4218,North West Hampshire,422,2024-07-04T00:00:00,2024 General Election,78629,50823,3288,Con Hold,False,Kit Malthouse,17770,0.3496448458375145,4,Conservative
+4219,North West Leicestershire,422,2024-07-04T00:00:00,2024 General Election,77750,48572,1012,Lab Gain,False,Amanda Hack,16871,0.3473400312937495,15,Labour
+4220,North West Norfolk,422,2024-07-04T00:00:00,2024 General Election,74415,44566,4954,Con Hold,False,James Wild,16097,0.3611946326796213,4,Conservative
+4221,Northampton North,422,2024-07-04T00:00:00,2024 General Election,75575,41813,9014,Lab Gain,False,Lucy Rigby,18209,0.4354865711620788,15,Labour
+4222,Northampton South,422,2024-07-04T00:00:00,2024 General Election,70393,43904,4071,Lab Gain,False,Mike Reader,16890,0.3847029883381924,15,Labour
+4223,Norwich North,422,2024-07-04T00:00:00,2024 General Election,73717,45765,10850,Lab Gain,False,Alice Macdonald,20794,0.4543646891729488,15,Labour
+4224,Norwich South,422,2024-07-04T00:00:00,2024 General Election,76296,45095,13239,Lab Hold,False,Clive Lewis,21484,0.4764164541523451,15,Labour
+4225,Nottingham East,422,2024-07-04T00:00:00,2024 General Election,69395,36401,15162,Lab Hold,False,Nadia Whittome,19494,0.5355347380566468,15,Labour
+4226,Nottingham North and Kimberley,422,2024-07-04T00:00:00,2024 General Election,73768,35007,9427,Lab Hold,False,Alex Norris,16480,0.470762990259091,15,Labour
+4227,Nottingham South,422,2024-07-04T00:00:00,2024 General Election,64255,32879,10294,Lab Hold,False,Lilian Greenwood,15579,0.4738282794488883,15,Labour
+4228,Nuneaton,422,2024-07-04T00:00:00,2024 General Election,71843,41213,3479,Lab Gain,False,Jodie Gosling,15216,0.3692038919758329,15,Labour
+4229,Old Bexley and Sidcup,422,2024-07-04T00:00:00,2024 General Election,73198,47633,3548,Con Hold,False,Louie French,17910,0.3759998320492096,4,Conservative
+4230,Oldham East and Saddleworth,422,2024-07-04T00:00:00,2024 General Election,73460,40065,6357,Lab Hold,False,Debbie Abrahams,14091,0.3517034818420067,15,Labour
+4231,"Oldham West, Chadderton and Royton",422,2024-07-04T00:00:00,2024 General Election,76031,38573,4976,Lab Hold,False,Jim McMahon,13232,0.3430378762346719,15,Labour
+4447,Orkney and Shetland,422,2024-07-04T00:00:00,2024 General Election,34236,20688,7807,LD Hold,False,Alistair Carmichael,11392,0.5506573859242073,17,Liberal Democrat
+4232,Orpington,422,2024-07-04T00:00:00,2024 General Election,71284,46073,5118,Con Hold,False,Gareth Bacon,17504,0.379918824474204,4,Conservative
+4233,Ossett and Denby Dale,422,2024-07-04T00:00:00,2024 General Election,72312,43873,4542,Lab Gain,False,Jade Botterill,17232,0.3927700407995806,15,Labour
+4234,Oxford East,422,2024-07-04T00:00:00,2024 General Election,71845,39341,14465,Lab Hold,False,Anneliese Dodds,19541,0.496708268727282,15,Labour
+4235,Oxford West and Abingdon,422,2024-07-04T00:00:00,2024 General Election,69851,45998,14894,LD Hold,False,Layla Moran,23414,0.5090221313970172,17,Liberal Democrat
+4490,Paisley and Renfrewshire North,422,2024-07-04T00:00:00,2024 General Election,71103,41519,6333,Lab Gain,False,Alison Taylor,19561,0.4711336978250921,15,Labour
+4491,Paisley and Renfrewshire South,422,2024-07-04T00:00:00,2024 General Election,71574,41283,6527,Lab Gain,False,Johanna Baxter,19583,0.4743599060145823,15,Labour
+4236,Peckham,422,2024-07-04T00:00:00,2024 General Election,72127,38797,15228,Lab Hold,False,Miatta Fahnbulleh,22813,0.5880093821687243,15,Labour
+4237,Pendle and Clitheroe,422,2024-07-04T00:00:00,2024 General Election,78796,46754,902,Lab Gain,False,Jonathan Hinder,16129,0.3449758309449459,15,Labour
+4238,Penistone and Stocksbridge,422,2024-07-04T00:00:00,2024 General Election,70435,43965,8739,Lab Gain,False,Marie Tidball,19169,0.4360059137950643,15,Labour
+4239,Penrith and Solway,422,2024-07-04T00:00:00,2024 General Election,77935,49281,5257,Lab Gain,False,Markus Campbell-Savours,19986,0.4055518353929506,15,Labour
+4492,Perth and Kinross-shire,422,2024-07-04T00:00:00,2024 General Election,77261,50077,4127,SNP Hold,False,Pete Wishart,18928,0.3779779140124209,29,Scottish National Party
+4240,Peterborough,422,2024-07-04T00:00:00,2024 General Election,73378,41872,118,Lab Gain,False,Andrew Pakes,13418,0.3204528085594192,15,Labour
+4241,Plymouth Moor View,422,2024-07-04T00:00:00,2024 General Election,74724,42856,5604,Lab Gain,False,Fred Thomas,17665,0.4121943251820048,15,Labour
+4242,Plymouth Sutton and Devonport,422,2024-07-04T00:00:00,2024 General Election,75313,42095,13328,Lab Hold,False,Luke Pollard,20795,0.4940016629053332,15,Labour
+4243,"Pontefract, Castleford and Knottingley",422,2024-07-04T00:00:00,2024 General Election,74618,35957,6630,Lab Hold,False,Yvette Cooper,17089,0.4752621186417109,15,Labour
+4521,Pontypridd,422,2024-07-04T00:00:00,2024 General Election,75951,39378,8402,Lab Hold,False,Alex Davies-Jones,16225,0.4120320991416527,15,Labour
+4244,Poole,422,2024-07-04T00:00:00,2024 General Election,72509,44495,18,Lab Gain,False,Neil Duncan-Jordan,14168,0.3184177997527812,15,Labour
+4245,Poplar and Limehouse,422,2024-07-04T00:00:00,2024 General Election,84116,43051,12560,Lab Hold,False,Apsana Begum,18535,0.4305358760539825,15,Labour
+4246,Portsmouth North,422,2024-07-04T00:00:00,2024 General Election,70446,41593,780,Lab Gain,False,Amanda Martin,14495,0.348496141177602,15,Labour
+4247,Portsmouth South,422,2024-07-04T00:00:00,2024 General Election,73711,38928,13155,Lab Hold,False,Stephen Morgan,18857,0.4844071105630908,15,Labour
+4248,Preston,422,2024-07-04T00:00:00,2024 General Election,77400,39993,5291,Lab Hold,False,Mark Hendrick,14006,0.3502112869752206,15,Labour
+4249,Putney,422,2024-07-04T00:00:00,2024 General Election,72686,49295,12488,Lab Hold,False,Fleur Anderson,24113,0.489157115326098,15,Labour
+4250,Queen's Park and Maida Vale,422,2024-07-04T00:00:00,2024 General Election,75558,38343,14913,Lab Hold,False,Georgia Gould,20126,0.5248937224525989,15,Labour
+4251,Rawmarsh and Conisbrough,422,2024-07-04T00:00:00,2024 General Election,69133,33904,6908,Lab Hold,False,John Healey,16612,0.4899716847569609,15,Labour
+4252,Rayleigh and Wickford,422,2024-07-04T00:00:00,2024 General Election,76576,47978,5621,Con Hold,False,Mark Francois,17756,0.3700862895493768,4,Conservative
+4253,Reading Central,422,2024-07-04T00:00:00,2024 General Election,73600,45291,12637,Lab Hold,False,Matt Rodda,21598,0.4768717846812833,15,Labour
+4254,Reading West and Mid Berkshire,422,2024-07-04T00:00:00,2024 General Election,68781,46551,1361,Lab Gain,False,Olivia Bailey,16273,0.3495735859594853,15,Labour
+4255,Redcar,422,2024-07-04T00:00:00,2024 General Election,70241,38209,3323,Lab Gain,False,Anna Turley,15663,0.4099295977387527,15,Labour
+4256,Redditch,422,2024-07-04T00:00:00,2024 General Election,71042,42375,789,Lab Gain,False,Chris Bloore,14810,0.3494985250737463,15,Labour
+4257,Reigate,422,2024-07-04T00:00:00,2024 General Election,77102,53161,3187,Con Hold,False,Rebecca Paul,18822,0.3540565452117154,4,Conservative
+4522,Rhondda and Ogmore,422,2024-07-04T00:00:00,2024 General Election,74493,35806,7790,Lab Hold,False,Chris Bryant,17118,0.4780763000614422,15,Labour
+4258,Ribble Valley,422,2024-07-04T00:00:00,2024 General Election,80484,52023,856,Lab Gain,False,Maya Ellis,18177,0.3494031486073467,15,Labour
+4259,Richmond and Northallerton,422,2024-07-04T00:00:00,2024 General Election,73886,48526,12185,Con Hold,False,Rishi Sunak,23059,0.4751885587107942,4,Conservative
+4260,Richmond Park,422,2024-07-04T00:00:00,2024 General Election,74988,51517,17155,LD Hold,False,Sarah Olney,28528,0.5537589533552031,17,Liberal Democrat
+4261,Rochdale,422,2024-07-04T00:00:00,2024 General Election,72507,39688,1440,Lab Hold,False,Paul Waugh,13027,0.3282352348316872,15,Labour
+4262,Rochester and Strood,422,2024-07-04T00:00:00,2024 General Election,74257,42598,2930,Lab Gain,False,Lauren Edwards,15403,0.3615897459974647,15,Labour
+4263,Romford,422,2024-07-04T00:00:00,2024 General Election,72928,44047,1463,Con Hold,False,Andrew Rosindell,15339,0.3482416509637433,4,Conservative
+4264,Romsey and Southampton North,422,2024-07-04T00:00:00,2024 General Election,71871,50027,2191,Con Hold,False,Caroline Nokes,19893,0.3976452715533612,4,Conservative
+4265,Rossendale and Darwen,422,2024-07-04T00:00:00,2024 General Election,74440,44618,5628,Lab Gain,False,Andy MacNae,18247,0.408960509211529,15,Labour
+4266,Rother Valley,422,2024-07-04T00:00:00,2024 General Election,69459,41608,998,Lab Gain,False,Jake Richards,16023,0.3850942126514132,15,Labour
+4267,Rotherham,422,2024-07-04T00:00:00,2024 General Election,75929,36932,5490,Lab Hold,False,Sarah Champion,16671,0.4513971623524315,15,Labour
+4268,Rugby,422,2024-07-04T00:00:00,2024 General Election,74901,49004,4428,Lab Gain,False,John Slinger,19533,0.3986001142763856,15,Labour
+4269,"Ruislip, Northwood and Pinner",422,2024-07-04T00:00:00,2024 General Election,71683,47091,7581,Con Hold,False,David Simmonds,21366,0.4537172708160795,4,Conservative
+4270,Runcorn and Helsby,423,2025-05-01T00:00:00,2025-05-01 Runcorn and Helsby By-election,70666,32655,6,RUK Gain,False,Sarah Joanne Pochin,12645,0.3872301332108406,1036,Reform UK
+4271,Runnymede and Weybridge,422,2024-07-04T00:00:00,2024 General Election,73610,48253,7627,Con Hold,False,Ben Spencer,18442,0.3821938532319234,4,Conservative
+4272,Rushcliffe,422,2024-07-04T00:00:00,2024 General Election,79160,57744,7426,Lab Gain,False,James Naish,25291,0.4379848988639513,15,Labour
+4493,Rutherglen,422,2024-07-04T00:00:00,2024 General Election,72674,42484,8767,Lab Gain,False,Michael Shanks,21460,0.5051313435646361,15,Labour
+4273,Rutland and Stamford,422,2024-07-04T00:00:00,2024 General Election,71763,48577,10394,Con Hold,False,Alicia Kearns,21248,0.4374086501842436,4,Conservative
+4274,Salford,422,2024-07-04T00:00:00,2024 General Election,83633,39704,15101,Lab Hold,False,Rebecca Long-Bailey,21132,0.5322385653838404,15,Labour
+4275,Salisbury,422,2024-07-04T00:00:00,2024 General Election,71802,50173,3807,Con Hold,False,John Glen,17110,0.3410200705558767,4,Conservative
+4276,Scarborough and Whitby,422,2024-07-04T00:00:00,2024 General Election,74544,44221,5408,Lab Gain,False,Alison Hume,17758,0.4015739128468375,15,Labour
+4277,Scunthorpe,422,2024-07-04T00:00:00,2024 General Election,73855,39051,3542,Lab Gain,False,Nicholas Dakin,15484,0.3965071316995724,15,Labour
+4278,Sefton Central,422,2024-07-04T00:00:00,2024 General Election,74284,47449,18282,Lab Hold,False,Bill Esterson,26772,0.5642268540959767,15,Labour
+4279,Selby,422,2024-07-04T00:00:00,2024 General Election,78043,49222,10195,Lab Gain,False,Keir Mather,22788,0.4629637154118078,15,Labour
+4280,Sevenoaks,422,2024-07-04T00:00:00,2024 General Election,73708,49899,5440,Con Hold,False,Laura Trott,18328,0.3673019499388766,4,Conservative
+4281,Sheffield Brightside and Hillsborough,422,2024-07-04T00:00:00,2024 General Election,70389,31612,11600,Lab Hold,False,Gill Furniss,16301,0.515658610654182,15,Labour
+4282,Sheffield Central,422,2024-07-04T00:00:00,2024 General Election,60594,31803,8286,Lab Hold,False,Abtisam Mohamed,16569,0.5209885859824545,15,Labour
+4283,Sheffield Hallam,422,2024-07-04T00:00:00,2024 General Election,72900,51601,8189,Lab Hold,False,Olivia Blake,23875,0.4626848316893084,15,Labour
+4284,Sheffield Heeley,422,2024-07-04T00:00:00,2024 General Election,73452,38446,15304,Lab Hold,False,Louise Haigh,21230,0.5522030900483795,15,Labour
+4285,Sheffield South East,422,2024-07-04T00:00:00,2024 General Election,74156,35771,12458,Lab Hold,False,Clive Betts,18710,0.52304939755668,15,Labour
+4286,Sherwood Forest,422,2024-07-04T00:00:00,2024 General Election,78896,48660,5443,Lab Gain,False,Michelle Welsh,18841,0.3871968762844225,15,Labour
+4287,Shipley,422,2024-07-04T00:00:00,2024 General Election,74130,48303,8603,Lab Gain,False,Anna Dixon,21738,0.4500341593689833,15,Labour
+4288,Shrewsbury,422,2024-07-04T00:00:00,2024 General Election,76599,51560,11355,Lab Gain,False,Julia Buckley,22932,0.4447633824670287,15,Labour
+4289,Sittingbourne and Sheppey,422,2024-07-04T00:00:00,2024 General Election,79067,40998,355,Lab Gain,False,Kevin McKenna,11919,0.2907214986096883,15,Labour
+4290,Skipton and Ripon,422,2024-07-04T00:00:00,2024 General Election,79238,53450,1650,Con Hold,False,Julian Smith,18833,0.3523479887745556,4,Conservative
+4291,Sleaford and North Hykeham,422,2024-07-04T00:00:00,2024 General Election,75651,48565,4346,Con Hold,False,Caroline Johnson,17348,0.3572119839390507,4,Conservative
+4292,Slough,422,2024-07-04T00:00:00,2024 General Election,81295,43278,3647,Lab Hold,False,Tan Dhesi,14666,0.338878876103332,15,Labour
+4293,Smethwick,422,2024-07-04T00:00:00,2024 General Election,72863,35115,11188,Lab Hold,False,Gurinder Josan,16858,0.4800797380037021,15,Labour
+4294,Solihull West and Shirley,422,2024-07-04T00:00:00,2024 General Election,71816,46877,4620,Con Hold,False,Neil Shastri-Hurst,16284,0.3473771785737142,4,Conservative
+4434,South Antrim,422,2024-07-04T00:00:00,2024 General Election,77058,42908,7512,UUP Gain,False,Robin Swann,16311,0.3801389018364874,38,Ulster Unionist Party
+4295,South Basildon and East Thurrock,422,2024-07-04T00:00:00,2024 General Election,72673,39549,98,RUK Gain,False,James McMurdock,12178,0.3079218185036284,1036,Reform UK
+4296,South Cambridgeshire,422,2024-07-04T00:00:00,2024 General Election,77327,54885,10641,LD Gain,False,Pippa Heylings,25704,0.4683246788740093,17,Liberal Democrat
+4297,South Cotswolds,422,2024-07-04T00:00:00,2024 General Election,71971,52287,4973,LD Gain,False,Roz Savage,22961,0.4391340103658653,17,Liberal Democrat
+4298,South Derbyshire,422,2024-07-04T00:00:00,2024 General Election,73714,45737,4168,Lab Gain,False,Samantha Niblett,17734,0.3877385923869078,15,Labour
+4299,South Devon,422,2024-07-04T00:00:00,2024 General Election,72261,49004,7127,LD Gain,False,Caroline Voaden,22540,0.459962452044731,17,Liberal Democrat
+4300,South Dorset,422,2024-07-04T00:00:00,2024 General Election,75924,49037,1048,Lab Gain,False,Lloyd Hatton,15659,0.3193303016089891,15,Labour
+4435,South Down,422,2024-07-04T00:00:00,2024 General Election,76248,45243,9280,SF Hold,False,Chris Hazzard,19698,0.4353822690802997,30,Sinn Féin
+4301,South East Cornwall,422,2024-07-04T00:00:00,2024 General Election,72654,49286,1911,Lab Gain,False,Anna Gelderd,15670,0.317940185853995,15,Labour
+4302,South Holland and The Deepings,422,2024-07-04T00:00:00,2024 General Election,78473,45930,6856,Con Hold,False,John Hayes,17462,0.3801872414543871,4,Conservative
+4303,South Leicestershire,422,2024-07-04T00:00:00,2024 General Election,78511,51359,5506,Con Hold,False,Alberto Costa,18264,0.3556144005919119,4,Conservative
+4304,South Norfolk,422,2024-07-04T00:00:00,2024 General Election,74006,49579,2826,Lab Gain,False,Ben Goldsborough,17353,0.3500070594404889,15,Labour
+4305,South Northamptonshire,422,2024-07-04T00:00:00,2024 General Election,78233,53697,3687,Con Hold,False,Sarah Bool,19191,0.357394267836192,4,Conservative
+4306,South Ribble,422,2024-07-04T00:00:00,2024 General Election,73420,46720,6501,Lab Gain,False,Paul Foster,19840,0.4246575342465753,15,Labour
+4307,South Shields,422,2024-07-04T00:00:00,2024 General Election,68366,36824,6653,Lab Hold,False,Emma Lewell-Buck,15122,0.4106560938518358,15,Labour
+4308,South Shropshire,422,2024-07-04T00:00:00,2024 General Election,76677,51653,1624,Con Hold,False,Stuart Anderson,17628,0.3412773701430701,4,Conservative
+4309,South Suffolk,422,2024-07-04T00:00:00,2024 General Election,74619,48801,3047,Con Hold,False,James Cartlidge,16082,0.3295424274092744,4,Conservative
+4310,South West Devon,422,2024-07-04T00:00:00,2024 General Election,77600,52242,2112,Con Hold,False,Rebecca Smith,17916,0.3429424600895831,4,Conservative
+4311,South West Hertfordshire,422,2024-07-04T00:00:00,2024 General Election,71737,48254,4456,Con Hold,False,Gagan Mohindra,16458,0.3410701703485721,4,Conservative
+4312,South West Norfolk,422,2024-07-04T00:00:00,2024 General Election,74724,44335,630,Lab Gain,False,Terry Jermy,11847,0.267215518213601,15,Labour
+4313,South West Wiltshire,422,2024-07-04T00:00:00,2024 General Election,73071,46168,3243,Con Hold,False,Andrew Murrison,15617,0.3382645988563507,4,Conservative
+4314,Southampton Itchen,422,2024-07-04T00:00:00,2024 General Election,68379,38053,6105,Lab Gain,False,Darren Paffey,15782,0.4147373400257536,15,Labour
+4315,Southampton Test,422,2024-07-04T00:00:00,2024 General Election,65520,35805,9333,Lab Hold,False,Satvir Kaur,15945,0.4453288646837034,15,Labour
+4316,Southend East and Rochford,422,2024-07-04T00:00:00,2024 General Election,70217,39656,4027,Lab Gain,False,Bayo Alaba,15395,0.3882136372806133,15,Labour
+4317,Southend West and Leigh,422,2024-07-04T00:00:00,2024 General Election,75154,46968,1949,Lab Gain,False,David Burton-Sampson,16739,0.3563915857605178,15,Labour
+4318,Southgate and Wood Green,422,2024-07-04T00:00:00,2024 General Election,77542,45671,15300,Lab Hold,False,Bambos Charalambous,23337,0.5109807098596484,15,Labour
+4319,Southport,422,2024-07-04T00:00:00,2024 General Election,73641,45059,5789,Lab Gain,False,Patrick Hurley,17252,0.3828757850817817,15,Labour
+4320,Spelthorne,422,2024-07-04T00:00:00,2024 General Election,73782,46166,1590,Con Hold,False,Lincoln Jopp,14038,0.3040765931638002,4,Conservative
+4321,Spen Valley,422,2024-07-04T00:00:00,2024 General Election,72642,41058,6188,Lab Gain,False,Kim Leadbeater,16076,0.3915436699303425,15,Labour
+4322,St Albans,422,2024-07-04T00:00:00,2024 General Election,72739,51614,19834,LD Hold,False,Daisy Cooper,29222,0.5661642190103461,17,Liberal Democrat
+4323,St Austell and Newquay,422,2024-07-04T00:00:00,2024 General Election,76076,46732,2470,Lab Gain,False,Noah Law,15958,0.3414790721561243,15,Labour
+4324,St Helens North,422,2024-07-04T00:00:00,2024 General Election,75483,40474,12169,Lab Hold,False,David Baines,21284,0.5258684587636507,15,Labour
+4325,St Helens South and Whiston,422,2024-07-04T00:00:00,2024 General Election,71569,38035,11945,Lab Hold,False,Marie Rimmer,18919,0.4974102800052583,15,Labour
+4326,St Ives,422,2024-07-04T00:00:00,2024 General Election,69978,48106,13786,LD Gain,False,Andrew George,25033,0.5203716792084148,17,Liberal Democrat
+4327,St Neots and Mid Cambridgeshire,422,2024-07-04T00:00:00,2024 General Election,78115,52882,4621,LD Gain,False,Ian Sollom,19517,0.3690669793124314,17,Liberal Democrat
+4328,Stafford,422,2024-07-04T00:00:00,2024 General Election,70608,46009,4595,Lab Gain,False,Leigh Ingham,18531,0.4027690234519333,15,Labour
+4329,Staffordshire Moorlands,422,2024-07-04T00:00:00,2024 General Election,69892,43302,1175,Con Hold,False,Karen Bradley,15310,0.353563345803889,4,Conservative
+4330,Stalybridge and Hyde,422,2024-07-04T00:00:00,2024 General Election,72265,37239,8539,Lab Hold,False,Jonathan Reynolds,16320,0.4382502215419318,15,Labour
+4331,Stevenage,422,2024-07-04T00:00:00,2024 General Election,70976,42715,6618,Lab Gain,False,Kevin Bonavia,17698,0.4143275196066956,15,Labour
+4494,Stirling and Strathallan,422,2024-07-04T00:00:00,2024 General Election,76284,49782,1394,Lab Gain,False,Chris Kane,16856,0.3385962797798401,15,Labour
+4332,Stockport,422,2024-07-04T00:00:00,2024 General Election,76632,43683,15270,Lab Hold,False,Navendu Mishra,21787,0.4987523750658151,15,Labour
+4333,Stockton North,422,2024-07-04T00:00:00,2024 General Election,70242,37401,7939,Lab Hold,False,Chris McDonald,17128,0.4579556696345017,15,Labour
+4334,Stockton West,422,2024-07-04T00:00:00,2024 General Election,71868,48638,2139,Con Hold,False,Matt Vickers,20372,0.4188494592705292,4,Conservative
+4335,Stoke-on-Trent Central,422,2024-07-04T00:00:00,2024 General Election,73812,35289,6409,Lab Gain,False,Gareth Snell,14950,0.4236447618237978,15,Labour
+4336,Stoke-on-Trent North,422,2024-07-04T00:00:00,2024 General Election,69854,36150,5082,Lab Gain,False,David Williams,14579,0.4032918395573997,15,Labour
+4337,Stoke-on-Trent South,422,2024-07-04T00:00:00,2024 General Election,70002,40942,627,Lab Gain,False,Allison Gardner,14221,0.347345024669044,15,Labour
+4338,"Stone, Great Wyrley and Penkridge",422,2024-07-04T00:00:00,2024 General Election,71561,42770,5466,Con Hold,False,Gavin Williamson,19880,0.4648117839607202,4,Conservative
+4339,Stourbridge,422,2024-07-04T00:00:00,2024 General Election,68311,39878,3073,Lab Gain,False,Cat Eccles,15338,0.384623100456392,15,Labour
+4436,Strangford,422,2024-07-04T00:00:00,2024 General Election,74525,38909,5131,DUP Hold,False,Jim Shannon,15559,0.3998817754247089,7,Democratic Unionist Party
+4340,Stratford and Bow,422,2024-07-04T00:00:00,2024 General Election,80735,43435,11634,Lab Hold,False,Uma Kumaran,19145,0.4407735697018533,15,Labour
+4341,Stratford-on-Avon,422,2024-07-04T00:00:00,2024 General Election,75714,52959,7122,LD Gain,False,Manuela Perteghella,23450,0.44279537000321,17,Liberal Democrat
+4342,Streatham and Croydon North,422,2024-07-04T00:00:00,2024 General Election,82829,44553,15603,Lab Hold,False,Steve Reed,23232,0.5214463672479968,15,Labour
+4343,Stretford and Urmston,422,2024-07-04T00:00:00,2024 General Election,75153,46002,16150,Lab Hold,False,Andrew Western,22642,0.4921959914786314,15,Labour
+4344,Stroud,422,2024-07-04T00:00:00,2024 General Election,77905,55221,11388,Lab Gain,False,Simon Opher,25607,0.463718512884591,15,Labour
+4345,Suffolk Coastal,422,2024-07-04T00:00:00,2024 General Election,74522,49451,1070,Lab Gain,False,Jenny Riddell-Carpenter,15672,0.3169197791753453,15,Labour
+4346,Sunderland Central,422,2024-07-04T00:00:00,2024 General Election,76145,39957,6073,Lab Hold,False,Lewis Atkinson,16852,0.4217533848887554,15,Labour
+4347,Surrey Heath,422,2024-07-04T00:00:00,2024 General Election,71934,47788,5640,LD Gain,False,Al Pinkerton,21387,0.447539131162635,17,Liberal Democrat
+4348,Sussex Weald,422,2024-07-04T00:00:00,2024 General Election,72885,49175,6842,Con Hold,False,Nus Ghani,16758,0.3407829181494662,4,Conservative
+4349,Sutton and Cheam,422,2024-07-04T00:00:00,2024 General Election,72303,47606,3801,LD Gain,False,Luke Taylor,17576,0.369197160021846,17,Liberal Democrat
+4350,Sutton Coldfield,422,2024-07-04T00:00:00,2024 General Election,74080,48333,2543,Con Hold,False,Andrew Mitchell,18502,0.382802640018207,4,Conservative
+4523,Swansea West,422,2024-07-04T00:00:00,2024 General Election,74236,35657,8515,Lab Hold,False,Torsten Bell,14761,0.4139720111058137,15,Labour
+4351,Swindon North,422,2024-07-04T00:00:00,2024 General Election,73224,44165,4103,Lab Gain,False,Will Stone,17930,0.4059775840597759,15,Labour
+4352,Swindon South,422,2024-07-04T00:00:00,2024 General Election,72575,44794,9606,Lab Gain,False,Heidi Alexander,21676,0.4839040942983435,15,Labour
+4353,Tamworth,422,2024-07-04T00:00:00,2024 General Election,75055,43788,1382,Lab Gain,False,Sarah Edwards,15338,0.350278615145702,15,Labour
+4354,Tatton,422,2024-07-04T00:00:00,2024 General Election,75978,51909,1136,Con Hold,False,Esther McVey,19956,0.384442004276715,4,Conservative
+4355,Taunton and Wellington,422,2024-07-04T00:00:00,2024 General Election,78680,50294,11939,LD Gain,False,Gideon Amos,24331,0.483775400644212,17,Liberal Democrat
+4356,Telford,422,2024-07-04T00:00:00,2024 General Election,73808,40730,8102,Lab Gain,False,Shaun Davies,18212,0.4471397004664866,15,Labour
+4357,Tewkesbury,422,2024-07-04T00:00:00,2024 General Election,73458,48539,6262,LD Gain,False,Cameron Thomas,20730,0.4270792558561157,17,Liberal Democrat
+4358,The Wrekin,422,2024-07-04T00:00:00,2024 General Election,78942,50020,883,Con Hold,False,Mark Pritchard,16320,0.3262694922031187,4,Conservative
+4359,Thirsk and Malton,422,2024-07-04T00:00:00,2024 General Election,78468,49797,7550,Con Hold,False,Kevin Hollinrake,19544,0.3924734421752315,4,Conservative
+4360,Thornbury and Yate,422,2024-07-04T00:00:00,2024 General Election,78192,53367,3014,LD Gain,False,Claire Young,20815,0.3900350403807597,17,Liberal Democrat
+4361,Thurrock,422,2024-07-04T00:00:00,2024 General Election,73392,37558,6474,Lab Gain,False,Jen Craft,16050,0.4273390489376431,15,Labour
+4362,Tipton and Wednesbury,422,2024-07-04T00:00:00,2024 General Election,74098,31850,3385,Lab Gain,False,Antonia Bance,11755,0.3690737833594976,15,Labour
+4363,Tiverton and Minehead,422,2024-07-04T00:00:00,2024 General Election,72087,47491,3507,LD Gain,False,Rachel Gilmour,18326,0.3858836411109474,17,Liberal Democrat
+4364,Tonbridge,422,2024-07-04T00:00:00,2024 General Election,72799,50328,11166,Con Hold,False,Tom Tugendhat,20517,0.4076657129232237,4,Conservative
+4365,Tooting,422,2024-07-04T00:00:00,2024 General Election,76168,52943,19487,Lab Hold,False,Rosena Allin-Khan,29209,0.5517065523298642,15,Labour
+4366,Torbay,422,2024-07-04T00:00:00,2024 General Election,76185,46115,5349,LD Gain,False,Steve Darling,18937,0.4106472948064621,17,Liberal Democrat
+4524,Torfaen,422,2024-07-04T00:00:00,2024 General Election,71738,35705,7322,Lab Hold,False,Nick Thomas-Symonds,15176,0.4250385100126033,15,Labour
+4367,Torridge and Tavistock,422,2024-07-04T00:00:00,2024 General Election,74727,50820,3950,Con Hold,False,Geoffrey Cox,16049,0.3158008658008658,4,Conservative
+4368,Tottenham,422,2024-07-04T00:00:00,2024 General Election,75906,40148,15434,Lab Hold,False,David Lammy,23066,0.5745242602371227,15,Labour
+4369,Truro and Falmouth,422,2024-07-04T00:00:00,2024 General Election,72982,50264,8151,Lab Gain,False,Jayne Kirkham,20783,0.4134768422727996,15,Labour
+4370,Tunbridge Wells,422,2024-07-04T00:00:00,2024 General Election,78738,54250,8687,LD Gain,False,Mike Martin,23661,0.436147465437788,17,Liberal Democrat
+4371,Twickenham,422,2024-07-04T00:00:00,2024 General Election,74980,53635,21457,LD Hold,False,Munira Wilson,30185,0.5627854945464715,17,Liberal Democrat
+4372,Tynemouth,422,2024-07-04T00:00:00,2024 General Election,73194,48418,15455,Lab Hold,False,Alan Campbell,24491,0.505824280226362,15,Labour
+4437,Upper Bann,422,2024-07-04T00:00:00,2024 General Election,81249,47358,7406,DUP Hold,False,Carla Lockhart,21642,0.456987203851514,7,Democratic Unionist Party
+4373,Uxbridge and South Ruislip,422,2024-07-04T00:00:00,2024 General Election,74745,45914,587,Lab Gain,False,Danny Beales,16599,0.3615237182558697,15,Labour
+4525,Vale of Glamorgan,422,2024-07-04T00:00:00,2024 General Election,74465,45826,4216,Lab Gain,False,Kanishka Narayan,17740,0.3871164840920002,15,Labour
+4374,Vauxhall and Camberwell Green,422,2024-07-04T00:00:00,2024 General Election,77527,37536,15112,Lab Hold,False,Florence Eshalomi,21528,0.5735294117647058,15,Labour
+4375,Wakefield and Rothwell,422,2024-07-04T00:00:00,2024 General Election,75067,40656,9346,Lab Gain,False,Simon Lightwood,17773,0.4371556473829201,15,Labour
+4376,Wallasey,422,2024-07-04T00:00:00,2024 General Election,74082,42746,17996,Lab Hold,False,Angela Eagle,24674,0.5772235998689936,15,Labour
+4377,Walsall and Bloxwich,422,2024-07-04T00:00:00,2024 General Election,74951,37191,4914,Lab Gain,False,Valerie Vaz,12514,0.3364792557339141,15,Labour
+4378,Walthamstow,422,2024-07-04T00:00:00,2024 General Election,74474,45668,17996,Lab Hold,False,Stella Creasy,27172,0.5949899273013927,15,Labour
+4379,Warrington North,422,2024-07-04T00:00:00,2024 General Election,70601,40041,9190,Lab Hold,False,Charlotte Nichols,18730,0.4677705352014185,15,Labour
+4380,Warrington South,422,2024-07-04T00:00:00,2024 General Election,78394,49672,11340,Lab Hold,False,Sarah Hall,23201,0.4670840715090997,15,Labour
+4381,Warwick and Leamington,422,2024-07-04T00:00:00,2024 General Election,76294,49198,12412,Lab Hold,False,Matt Western,23975,0.4873165575836416,15,Labour
+4382,Washington and Gateshead South,422,2024-07-04T00:00:00,2024 General Election,70972,37021,6913,Lab Hold,False,Sharon Hodgson,17682,0.477620809810648,15,Labour
+4383,Watford,422,2024-07-04T00:00:00,2024 General Election,73100,44455,4723,Lab Gain,False,Matt Turmaine,15708,0.3533460803059274,15,Labour
+4384,Waveney Valley,422,2024-07-04T00:00:00,2024 General Election,73056,49072,5594,Green Gain,False,Adrian Ramsay,20467,0.4170810238017607,44,Green Party
+4385,Weald of Kent,422,2024-07-04T00:00:00,2024 General Election,75987,50712,8422,Con Hold,False,Katie Lam,20202,0.3983672503549456,4,Conservative
+4386,Wellingborough and Rushden,422,2024-07-04T00:00:00,2024 General Election,77542,43985,5486,Lab Gain,False,Gen Kitchen,17734,0.4031829032624759,15,Labour
+4387,Wells and Mendip Hills,422,2024-07-04T00:00:00,2024 General Election,73538,50368,11121,LD Gain,False,Tessa Munt,23622,0.4689882465057179,17,Liberal Democrat
+4388,Welwyn Hatfield,422,2024-07-04T00:00:00,2024 General Election,75259,48455,3799,Lab Gain,False,Andrew Lewin,19877,0.4102156640181612,15,Labour
+4448,West Aberdeenshire and Kincardine,422,2024-07-04T00:00:00,2024 General Election,72994,48958,3441,Con Hold,False,Andrew Bowie,17428,0.3559785938968095,4,Conservative
+4389,West Bromwich,422,2024-07-04T00:00:00,2024 General Election,74025,36481,9554,Lab Gain,False,Sarah Coombes,16872,0.4624873221677037,15,Labour
+4390,West Dorset,422,2024-07-04T00:00:00,2024 General Election,75998,52605,7789,LD Gain,False,Edward Morello,26999,0.5132401862940785,17,Liberal Democrat
+4495,West Dunbartonshire,422,2024-07-04T00:00:00,2024 General Election,69074,39584,6010,Lab Gain,False,Douglas McAllister,19312,0.4878738884397736,15,Labour
+4391,West Ham and Beckton,422,2024-07-04T00:00:00,2024 General Election,78964,36348,9254,Lab Hold,False,James Asser,16434,0.4521294156487289,15,Labour
+4392,West Lancashire,422,2024-07-04T00:00:00,2024 General Election,74081,44200,13625,Lab Hold,False,Ashley Dalton,22305,0.5046380090497737,15,Labour
+4393,West Suffolk,422,2024-07-04T00:00:00,2024 General Election,77145,46161,3247,Con Hold,False,Nick Timothy,15814,0.3425835662139035,4,Conservative
+4438,West Tyrone,422,2024-07-04T00:00:00,2024 General Election,74269,43695,15917,SF Hold,False,Órfhlaith Begley,22711,0.5197619864973109,30,Sinn Féin
+4394,West Worcestershire,422,2024-07-04T00:00:00,2024 General Election,79246,54687,6547,Con Hold,False,Harriett Baldwin,19783,0.3617495931391373,4,Conservative
+4395,Westmorland and Lonsdale,422,2024-07-04T00:00:00,2024 General Election,72029,49533,21472,LD Gain,False,Tim Farron,31061,0.6270768982294632,17,Liberal Democrat
+4396,Weston-super-Mare,422,2024-07-04T00:00:00,2024 General Election,71396,42390,4409,Lab Gain,False,Daniel Aldridge,16310,0.384760556735079,15,Labour
+4397,Wetherby and Easingwold,422,2024-07-04T00:00:00,2024 General Election,74314,52259,4846,Con Hold,False,Alec Shelbrooke,20597,0.3941330679882891,4,Conservative
+4398,Whitehaven and Workington,422,2024-07-04T00:00:00,2024 General Election,73198,41840,13286,Lab Gain,False,Josh MacAlister,22173,0.5299474187380497,15,Labour
+4399,Widnes and Halewood,422,2024-07-04T00:00:00,2024 General Election,70161,38116,16425,Lab Hold,False,Derek Twigg,23484,0.6161192150278099,15,Labour
+4400,Wigan,422,2024-07-04T00:00:00,2024 General Election,77538,40899,9549,Lab Hold,False,Lisa Nandy,19401,0.4743636763735055,15,Labour
+4401,Wimbledon,422,2024-07-04T00:00:00,2024 General Election,76334,54985,12610,LD Gain,False,Paul Kohler,24790,0.4508502318814222,17,Liberal Democrat
+4402,Winchester,422,2024-07-04T00:00:00,2024 General Election,78289,57076,13821,LD Gain,False,Danny Chambers,29939,0.5245462190763193,17,Liberal Democrat
+4403,Windsor,422,2024-07-04T00:00:00,2024 General Election,73334,45246,6457,Con Hold,False,Jack Rankin,16483,0.3642973964549353,4,Conservative
+4404,Wirral West,422,2024-07-04T00:00:00,2024 General Election,72838,49951,9998,Lab Hold,False,Matthew Patrick,23156,0.4635743028167604,15,Labour
+4405,Witham,422,2024-07-04T00:00:00,2024 General Election,78991,50603,5145,Con Hold,False,Priti Patel,18827,0.3720530403335771,4,Conservative
+4406,Witney,422,2024-07-04T00:00:00,2024 General Election,75448,50584,4339,LD Gain,False,Charles Maynard,20832,0.4118298276134746,17,Liberal Democrat
+4407,Woking,422,2024-07-04T00:00:00,2024 General Election,72969,48145,11246,LD Gain,False,Will Forster,24019,0.4988887734967286,17,Liberal Democrat
+4408,Wokingham,422,2024-07-04T00:00:00,2024 General Election,75082,53999,8345,LD Gain,False,Clive Jones,25743,0.4767310505750106,17,Liberal Democrat
+4409,Wolverhampton North East,422,2024-07-04T00:00:00,2024 General Election,70715,33289,5422,Lab Gain,False,Sureena Brackenridge,14282,0.4290306107122473,15,Labour
+4410,Wolverhampton South East,422,2024-07-04T00:00:00,2024 General Election,77473,33382,9188,Lab Hold,False,Pat McFadden,16800,0.5032652327601701,15,Labour
+4411,Wolverhampton West,422,2024-07-04T00:00:00,2024 General Election,77851,43657,7868,Lab Gain,False,Warinder Juss,19331,0.4427926792954166,15,Labour
+4412,Worcester,422,2024-07-04T00:00:00,2024 General Election,74931,46036,7116,Lab Gain,False,Tom Collins,18622,0.4045095142931619,15,Labour
+4413,Worsley and Eccles,422,2024-07-04T00:00:00,2024 General Election,78643,42543,11091,Lab Hold,False,Michael Wheeler,20277,0.4766236513645018,15,Labour
+4414,Worthing West,422,2024-07-04T00:00:00,2024 General Election,77039,50997,3949,Lab Gain,False,Beccy Cooper,20519,0.4023570013922387,15,Labour
+4526,Wrexham,422,2024-07-04T00:00:00,2024 General Election,70269,40373,5948,Lab Gain,False,Andrew Ranger,15836,0.3922423401778417,15,Labour
+4415,Wycombe,422,2024-07-04T00:00:00,2024 General Election,73415,44637,4591,Lab Gain,False,Emma Reynolds,16035,0.3592311311244035,15,Labour
+4416,Wyre Forest,422,2024-07-04T00:00:00,2024 General Election,77329,45158,812,Con Hold,False,Mark Garnier,14489,0.3208512334470083,4,Conservative
+4417,Wythenshawe and Sale East,422,2024-07-04T00:00:00,2024 General Election,77767,39132,14610,Lab Hold,False,Mike Kane,20596,0.5263211693754472,15,Labour
+4418,Yeovil,422,2024-07-04T00:00:00,2024 General Election,79918,48952,12268,LD Gain,False,Adam Dance,23765,0.4854755679032522,17,Liberal Democrat
+4527,Ynys Môn,422,2024-07-04T00:00:00,2024 General Election,53141,32628,637,PC Gain,False,Llinos Medi,10590,0.3245678558293491,22,Plaid Cymru
+4419,York Central,422,2024-07-04T00:00:00,2024 General Election,79557,43323,19154,Lab Hold,False,Rachael Maskell,24537,0.5663735198393463,15,Labour
+4420,York Outer,422,2024-07-04T00:00:00,2024 General Election,76228,51106,9391,Lab Gain,False,Luke Charters,23161,0.4531953195319532,15,Labour

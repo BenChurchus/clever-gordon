@@ -1,0 +1,30 @@
+party_id,party_name,abbreviation,background_colour,foreground_colour,is_lords_main_party,is_lords_spiritual_party,is_independent_party,house
+1,Alliance,APNI,cdaf2d,FFFFFF,False,False,False,1
+4,Conservative,Con,0063ba,ffffff,True,False,False,1
+7,Democratic Unionist Party,DUP,d46a4c,FFFFFF,False,True,False,1
+44,Green Party,Green,78b82a,FFFFFF,False,False,False,1
+8,Independent,Ind,909090,FFFFFF,False,False,True,1
+15,Labour,Lab,d50000,ffffff,True,True,False,1
+17,Liberal Democrat,LD,fc7d0b,FFFFFF,True,False,False,1
+22,Plaid Cymru,PC,348837,ffffff,False,False,False,1
+1036,Reform UK,RUK,12b6cf,ffffff,False,False,False,1
+29,Scottish National Party,SNP,fff685,000000,False,False,False,1
+30,Sinn Féin,SF,02665f,FFFFFF,False,False,False,1
+31,Social Democratic & Labour Party,SDLP,4ea268,000000,False,False,False,1
+47,Speaker,Spk,,,False,False,False,1
+158,Traditional Unionist Voice,TUV,0c3a6a,ffffff,False,False,False,1
+38,Ulster Unionist Party,UUP,a1cdf0,FFFFFF,False,True,False,1
+1115,Your Party,YP,909090,,False,False,False,1
+3,Bishops,Bshp,702082,ffffff,True,True,False,2
+4,Conservative,Con,0063ba,ffffff,True,False,False,2
+5,Conservative Independent,Con Ind,909090,FFFFFF,False,False,False,2
+6,Crossbench,XB,C0C0C0,FFFFFF,True,True,False,2
+7,Democratic Unionist Party,DUP,d46a4c,FFFFFF,False,True,False,2
+44,Green Party,Green,78b82a,FFFFFF,False,False,False,2
+15,Labour,Lab,d50000,ffffff,True,True,False,2
+17,Liberal Democrat,LD,fc7d0b,FFFFFF,True,False,False,2
+283,Lord Speaker,Lord Speaker,,,True,False,False,2
+49,Non-affiliated,,,,False,True,False,2
+22,Plaid Cymru,PC,348837,ffffff,False,False,False,2
+1036,Reform UK,RUK,12b6cf,ffffff,False,False,False,2
+38,Ulster Unionist Party,UUP,a1cdf0,FFFFFF,False,True,False,2
