@@ -150,3 +150,23 @@ seeds:
         description: Government or Opposition
       - name: url
         description: Department website URL
+
+  - name: raw_bpc_pollsters
+    description: British Polling Council member pollsters
+    columns:
+      - name: pollster_id
+        description: Unique pollster identifier (derived from name)
+      - name: pollster_name
+        description: Name of the polling company
+      - name: representative_name
+        description: BPC representative contact
+      - name: phone
+        description: Contact phone number
+      - name: is_current_member
+        description: Whether currently a BPC member
+      - name: is_founding_member
+        description: Whether a founding member of BPC
+      - name: is_mrs_member
+        description: Whether a Market Research Society member
+      - name: source
+        description: Data source

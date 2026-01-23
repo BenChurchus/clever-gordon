@@ -63,3 +63,15 @@ models:
         description: Party identifier (not unique across houses)
         tests:
           - not_null
+
+  - name: stg_bpc_pollsters
+    description: Staged British Polling Council pollsters
+    columns:
+      - name: pollster_id
+        description: Primary key
+        tests:
+          - unique
+          - not_null
+      - name: pollster_name
+        tests:
+          - not_null

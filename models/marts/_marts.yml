@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: dim_pollster
+    description: Pollster dimension table with BPC membership details
+    columns:
+      - name: pollster_id
+        description: Primary key - unique pollster identifier
+        tests:
+          - unique
+          - not_null
+      - name: pollster_name
+        description: Display name of the polling company
+        tests:
+          - not_null
+      - name: is_bpc_member
+        description: Whether currently a BPC member
+      - name: is_bpc_founding_member
+        description: Whether a founding member of BPC (2004)
+      - name: is_mrs_member
+        description: Whether a Market Research Society member

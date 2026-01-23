@@ -1,0 +1,40 @@
+pollster_name,representative_name,phone,is_current_member,is_founding_member,is_mrs_member,source,pollster_id
+3Gem,Mehmet Xhambazi,07947-578 086,True,False,True,bpc_website,3gem
+Adam Smith Insights,James Lawson,07985-540 467,True,False,False,bpc_website,adam_smith_insights
+Blue State,Jai Bhambra,07961-113 322,True,False,False,bpc_website,blue_state
+BMG,Robert Struthers,0121-333 6006,True,False,True,bpc_website,bmg
+Bradshaw Advisory,Matt Latham,07548-640 090,True,False,True,bpc_website,bradshaw_advisory
+Censuswide,Charles Moore,020-7251 9955,True,False,True,bpc_website,censuswide
+Deltapoll,Martin Boon,020-7971 1350,True,False,True,bpc_website,deltapoll
+Electoral Calculus,Martin Baxter,020-3627 8141,True,False,True,bpc_website,electoral_calculus
+Find Out Now,Chris Holbrook,07855-816 675,True,False,True,bpc_website,find_out_now
+focaldata,Justin Kanagasooriam,07895-269 470,True,False,True,bpc_website,focaldata
+Freshwater Strategy,Matthew Lesh,07852-246 114,True,False,True,bpc_website,freshwater_strategy
+Good Growth Foundation,Kai Hain,07584-479 647,True,False,False,bpc_website,good_growth_foundation
+Ipsos,Gideon Skinner,020-7347 3000,True,True,True,bpc_website,ipsos
+J.L. Partners,James Johnson,07826-714 286,True,False,True,bpc_website,j_l__partners
+LucidTalk,Bill White,07711-450 545,True,False,True,bpc_website,lucidtalk
+Merlin Strategy,Scarlett Maguire,07876-555 010,True,False,False,bpc_website,merlin_strategy
+More in Common,Ed Hodgson,07307-195-938,True,False,False,bpc_website,more_in_common
+Mortar Research,Tony Meenaghan,020-3941 8330,True,False,True,bpc_website,mortar_research
+Norstat,Ivor Knox,01434-611 160,True,False,True,bpc_website,norstat
+Obsurvant,Alex Morrison,07973-279 376,True,False,True,bpc_website,obsurvant
+OnePoll,Steve McGee,020-7138 3041,True,False,True,bpc_website,onepoll
+Opinium,James Endersby,020-7566 3197,True,False,True,bpc_website,opinium
+ORB,Johnny Heald,020-7611 5275,True,False,True,bpc_website,orb
+Portland Communications,Gabriel Milland,020-7554 1600,True,False,False,bpc_website,portland_communications
+Prolific,Andrew Gordon,07735-852 136,True,False,False,bpc_website,prolific
+Public First,Seb Wilde,020-3687 2761,True,False,True,bpc_website,public_first
+Redfield and Wilton Strategies,Philip van Scheltinga,020-7097 1329,True,False,True,bpc_website,redfield_and_wilton_strategies
+Savanta,Chris Hopkins,07971-003 726,True,False,True,bpc_website,savanta
+Shared Voice,Michael Hantman,07492-900 011,True,False,False,bpc_website,shared_voice
+Stack Data Strategy,Kieran Kumaria,020-3870 1117,True,False,True,bpc_website,stack_data_strategy
+Strand Partners,Nick Bonstow,07922-591 332,True,False,False,bpc_website,strand_partners
+Survation,Damian Lyons Lowe,020-3142 7644,True,False,True,bpc_website,survation
+Techne LtD,Michela Morizzo,020-7952 8744,True,False,True,bpc_website,techne_ltd
+Verian,Luke Taylor,020-7076 1526,True,False,True,bpc_website,verian
+Walnut Unlimited,Gregor Jackson,020-7436 3114,True,False,True,bpc_website,walnut_unlimited
+We Think/Omnisis,Brian Cooper,0161-441 4131,True,False,True,bpc_website,we_think_omnisis
+Whitestone Insight,Andrew Hawkins,07971-209 995,True,False,False,bpc_website,whitestone_insight
+Yonder Consulting,Owen Thomas,020-7253 9900,True,False,True,bpc_website,yonder_consulting
+YouGov,Anthony Wells,020-7012 6000,True,True,True,bpc_website,yougov
