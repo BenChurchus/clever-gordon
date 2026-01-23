@@ -4,22 +4,20 @@
 data_architecture:
   target: dev
   outputs:
+    # DuckDB - local file-based database (recommended for development)
     dev:
-      type: postgres  # or snowflake, bigquery, redshift, etc.
-      host: localhost
-      user: your_username
-      password: your_password
-      port: 5432
-      dbname: your_database
-      schema: dbt_dev
+      type: duckdb
+      path: /path/to/your/project/gordon.duckdb
+      schema: main
       threads: 4
 
-    prod:
-      type: postgres
-      host: prod-host
-      user: "{{ env_var('DBT_USER') }}"
-      password: "{{ env_var('DBT_PASSWORD') }}"
-      port: 5432
-      dbname: production_db
-      schema: dbt_prod
-      threads: 8
+    # PostgreSQL - alternative if you need a server-based database
+    # dev:
+    #   type: postgres
+    #   host: localhost
+    #   user: your_username
+    #   password: your_password
+    #   port: 5432
+    #   dbname: your_database
+    #   schema: dbt_dev
+    #   threads: 4

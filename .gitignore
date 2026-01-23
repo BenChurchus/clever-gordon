@@ -9,6 +9,10 @@ dbt_packages/
 logs/
 profiles.yml
 
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
 # Python
 __pycache__/
 *.py[cod]

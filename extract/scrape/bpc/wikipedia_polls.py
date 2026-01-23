@@ -8,7 +8,7 @@ import re
 from datetime import datetime
 import hashlib
 
-SEEDS_DIR = Path(__file__).parent.parent.parent / "seeds"
+SEEDS_DIR = Path(__file__).parent.parent.parent.parent / "seeds"
 
 WIKI_URL = "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
 
@@ -176,15 +176,14 @@ def normalize_polls(dfs: list[pd.DataFrame]) -> pd.DataFrame:
 
     combined["poll_id"] = combined.apply(generate_poll_id, axis=1)
 
-    # Reorder columns
+    # Only keep standard columns (drop messy extra columns like "Don't know", etc.)
     first_cols = ["poll_id", "date_conducted", "pollster", "client", "area", "sample_size"]
     party_cols = ["lab_pct", "con_pct", "ref_pct", "ld_pct", "grn_pct", "snp_pct", "pc_pct", "others_pct", "lead"]
 
-    ordered_cols = [c for c in first_cols if c in combined.columns]
-    ordered_cols += [c for c in party_cols if c in combined.columns]
-    ordered_cols += [c for c in combined.columns if c not in ordered_cols]
+    keep_cols = [c for c in first_cols if c in combined.columns]
+    keep_cols += [c for c in party_cols if c in combined.columns]
 
-    combined = combined[ordered_cols]
+    combined = combined[keep_cols]
 
     return combined
 
@@ -200,6 +199,10 @@ def extract_and_save():
 
     # Filter out invalid rows
     df = df[df["pollster"].notna() & (df["pollster"] != "")]
+
+    # Clean client column - replace N/A with empty (will become NULL in DB)
+    if "client" in df.columns:
+        df["client"] = df["client"].replace(["N/A", "n/a", "NA", "–", "—"], "")
 
     output_path = SEEDS_DIR / "raw_wikipedia_polls.csv"
     df.to_csv(output_path, index=False)
