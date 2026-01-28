@@ -16,6 +16,19 @@ WIKI_URL = "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Ki
 PARTY_COLUMNS = ["Lab", "Con", "Ref", "LD", "Grn", "SNP", "PC", "Others"]
 
 
+def build_citation_map(soup) -> dict:
+    """Build a map of citation IDs to their source URLs."""
+    cite_map = {}
+    # Wikipedia footnotes are in <ol class="references"> with <li id="cite_note-...">
+    for li in soup.find_all("li", id=lambda x: x and x.startswith("cite_note")):
+        cite_id = li.get("id", "")
+        # Find the external link in the citation
+        link = li.find("a", class_="external")
+        if link and link.get("href"):
+            cite_map[cite_id] = link["href"]
+    return cite_map
+
+
 def fetch_polls_tables() -> list[pd.DataFrame]:
     """Fetch all polling tables from Wikipedia."""
     headers = {"User-Agent": "Mozilla/5.0 (compatible; CleverGordon/1.0)"}
@@ -25,10 +38,13 @@ def fetch_polls_tables() -> list[pd.DataFrame]:
     soup = BeautifulSoup(response.text, "html.parser")
     tables = soup.find_all("table", class_="wikitable")
 
+    # Build citation reference map for resolving source URLs
+    cite_map = build_citation_map(soup)
+
     dfs = []
     for table in tables:
         try:
-            df = parse_poll_table(table)
+            df = parse_poll_table(table, cite_map)
             if df is not None and len(df) > 0:
                 dfs.append(df)
         except Exception as e:
@@ -38,8 +54,11 @@ def fetch_polls_tables() -> list[pd.DataFrame]:
     return dfs
 
 
-def parse_poll_table(table) -> pd.DataFrame | None:
+def parse_poll_table(table, cite_map: dict = None) -> pd.DataFrame | None:
     """Parse a single polling table into a DataFrame."""
+    if cite_map is None:
+        cite_map = {}
+
     rows = table.find_all("tr")
     if len(rows) < 2:
         return None
@@ -59,16 +78,27 @@ def parse_poll_table(table) -> pd.DataFrame | None:
 
     # Parse data rows
     data = []
+    source_urls = []
     for row in rows[1:]:
         cells = row.find_all(["td", "th"])
         if len(cells) < 5:  # Skip rows with too few cells
             continue
 
         row_data = []
+        row_source_url = ""
         for cell in cells:
             text = cell.get_text(strip=True)
             text = re.sub(r"\[.*?\]", "", text)  # Remove citations
             row_data.append(text)
+
+        # Extract source URL from citation references in the row
+        # Look for citation links like <a href="#cite_note-123">
+        if not row_source_url:
+            for ref in row.find_all("a", href=lambda h: h and "cite_note" in h):
+                cite_id = ref["href"].lstrip("#")
+                if cite_id in cite_map:
+                    row_source_url = cite_map[cite_id]
+                    break
 
         # Pad or trim to match headers
         while len(row_data) < len(headers):
@@ -76,11 +106,13 @@ def parse_poll_table(table) -> pd.DataFrame | None:
         row_data = row_data[: len(headers)]
 
         data.append(row_data)
+        source_urls.append(row_source_url)
 
     if not data:
         return None
 
     df = pd.DataFrame(data, columns=headers)
+    df["source_url"] = source_urls
     return df
 
 
@@ -177,7 +209,7 @@ def normalize_polls(dfs: list[pd.DataFrame]) -> pd.DataFrame:
     combined["poll_id"] = combined.apply(generate_poll_id, axis=1)
 
     # Only keep standard columns (drop messy extra columns like "Don't know", etc.)
-    first_cols = ["poll_id", "date_conducted", "pollster", "client", "area", "sample_size"]
+    first_cols = ["poll_id", "date_conducted", "pollster", "client", "area", "sample_size", "source_url"]
     party_cols = ["lab_pct", "con_pct", "ref_pct", "ld_pct", "grn_pct", "snp_pct", "pc_pct", "others_pct", "lead"]
 
     keep_cols = [c for c in first_cols if c in combined.columns]
@@ -199,6 +231,16 @@ def extract_and_save():
 
     # Filter out invalid rows
     df = df[df["pollster"].notna() & (df["pollster"] != "")]
+
+    # Remove rows where pollster looks like a percentage or election result
+    df = df[~df["pollster"].str.contains("%", na=False)]
+    df = df[~df["pollster"].str.contains("election", case=False, na=False)]
+
+    # Remove MRP seat projection tables (values > 100 are seat counts, not vote %)
+    pct_cols = ["lab_pct", "con_pct", "ref_pct", "ld_pct", "grn_pct"]
+    for col in pct_cols:
+        if col in df.columns:
+            df = df[(df[col].isna()) | (df[col] <= 100)]
 
     # Clean client column - replace N/A with empty (will become NULL in DB)
     if "client" in df.columns:

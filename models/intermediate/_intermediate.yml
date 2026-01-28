@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: int_fact_polls
+    description: >
+      Fact table for polling data, unpivoted to party-level grain.
+      Each row represents one party's vote share from one poll for one demographic subgroup.
+    columns:
+      - name: fact_poll_key
+        description: Surrogate key (poll_id + party_code + subgroup)
+        tests:
+          - unique
+          - not_null
+      - name: poll_id
+        description: Foreign key to the source poll
+        tests:
+          - not_null
+      - name: party_code
+        description: Standard party code (LAB, CON, REF, LD, GRN, SNP, PC, OTH)
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['LAB', 'CON', 'REF', 'LD', 'GRN', 'SNP', 'PC', 'OTH']
+      - name: subgroup
+        description: Demographic subgroup (all_adults, 18-24, etc.)
+        tests:
+          - not_null
+      - name: vote_share_pct
+        description: Vote share percentage for this party in this poll
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: pollster
+        description: Polling company name
+      - name: sample_size
+        description: Number of respondents

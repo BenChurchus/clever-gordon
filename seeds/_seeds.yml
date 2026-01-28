@@ -151,6 +151,56 @@ seeds:
       - name: url
         description: Department website URL
 
+  - name: raw_wikipedia_polls
+    description: UK opinion polling data scraped from Wikipedia
+    columns:
+      - name: poll_id
+        description: Hash of date/pollster/client
+      - name: date_conducted
+        description: Date(s) the poll was conducted
+      - name: pollster
+        description: Polling company name
+      - name: client
+        description: Commissioning client (e.g. The Times)
+      - name: area
+        description: Geographic area (GB or UK)
+      - name: sample_size
+        description: Number of respondents
+      - name: source_url
+        description: URL to original poll data (xlsx, pdf, or webpage)
+      - name: lab_pct
+        description: Labour vote share percentage
+      - name: con_pct
+        description: Conservative vote share percentage
+      - name: ref_pct
+        description: Reform UK vote share percentage
+      - name: ld_pct
+        description: Liberal Democrat vote share percentage
+      - name: grn_pct
+        description: Green Party vote share percentage
+      - name: snp_pct
+        description: SNP vote share percentage
+      - name: pc_pct
+        description: Plaid Cymru vote share percentage
+      - name: others_pct
+        description: Other parties vote share percentage
+      - name: lead
+        description: Lead of first party over second
+
+  - name: raw_data_table_index
+    description: Index of downloaded pollster data tables (xlsx sheets)
+    columns:
+      - name: poll_id
+        description: Links to raw_wikipedia_polls.poll_id
+      - name: pollster
+        description: Polling company name
+      - name: date_conducted
+        description: Date(s) the poll was conducted
+      - name: sheet_name
+        description: Excel sheet name within the file
+      - name: file_path
+        description: Relative path to the xlsx file
+
   - name: raw_bpc_pollsters
     description: British Polling Council member pollsters
     columns:
